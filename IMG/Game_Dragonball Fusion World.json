@@ -32,7 +32,7 @@
   "gameplay": {
     "Classic": {
       "mulligan": {
-        "info": "You may shuffle your hand back into your deck and draw 6 new cards once per game.",
+        "info": "You can mulligan once per game.",
         "startingHandSize": "6",
         "drawNewHand": true,
         "putSelectionAtBottom": false,
@@ -45,108 +45,93 @@
         "drawPerTurn": 1
       },
       "defaultNotes": "",
-      "tokens": [
-        {
-          "name": "EnergyMarker",
-          "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/E-104.webp",
-          "isUnique": false,
-          "leavesAtEndOfTurn": false
-        },
-        {
-          "name": "Energy Marker",
-          "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/E-104.webp",
-          "isUnique": false,
-          "leavesAtEndOfTurn": false
-        },
-        {
-          "name": "EnergyMarkerJPG",
-          "image": "https://redriotgames.ca/cdn/shop/files/543934.jpg",
-          "isUnique": false,
-          "leavesAtEndOfTurn": false
-        }
-      ],
+      "tokens": [],
       "countersStartingValues": [
-        "0"
+        0
       ],
-      "hideFacedDownCards": true,
+      "hideFacedDownCards": false,
       "sections": {
         "customSections": [
           "Leader",
-          "BattleArea",
-          "Energy",
           "Life",
-          "Life1-4",
-          "Life5-8",
-          "ComboArea"
+          "Battle",
+          "Combo",
+          "Energy"
         ],
         "layout": {
           "direction": "row",
-          "isSymetricalForOpponents": true,
+          "isSymetricalForOpponents": false,
           "content": [
+            {
+              "direction": "column",
+              "style": {
+                "width": "22vh"
+              },
+              "content": [
+                {
+                  "section": "Leader",
+                  "style": false
+                },
+                {
+                  "section": "Life",
+                  "style": {
+                    "align-self": "center",
+                    "margin-bottom": "10px"
+                  }
+                }
+              ],
+              "isSymetricalForOpponents": false
+            },
             {
               "direction": "column",
               "style": false,
               "content": [
                 {
                   "direction": "row",
-                  "style": false,
+                  "style": {
+                    "height": "12vh"
+                  },
                   "content": [
                     {
-                      "section": "Leader",
+                      "section": "Battle",
                       "style": {
-                        "width": "15vh"
+                        "width": "70%"
                       }
                     },
                     {
-                      "section": "BattleArea",
-                      "style": false
-                    }
-                  ],
-                  "isSymetricalForOpponents": false
-                },
-                {
-                  "direction": "row",
-                  "style": false,
-                  "content": [
-                    {
-                      "section": "Life",
+                      "section": "Combo",
                       "style": {
-                        "width": "15vh"
+                        "width": "30%"
                       }
-                    },
-                    {
-                      "section": "ComboArea",
-                      "style": false
                     }
                   ],
                   "isSymetricalForOpponents": false
                 },
                 {
                   "section": "Energy",
-                  "style": false
+                  "style": {
+                    "align-self": "center",
+                    "margin-bottom": "30px"
+                  }
                 }
               ],
               "isSymetricalForOpponents": false
-            },
-            {
-              "section": "Life1-4",
-              "style": {
-                "width": "15vh"
-              }
-            },
-            {
-              "section": "Life5-8",
-              "style": {
-                "width": "15vh"
-              }
             }
           ]
         },
         "categoriesAlreadyOnBoard": [
           "Leader"
         ],
-        "autoPlayFromHand": {},
-        "autoPlayFromStack": {},
+        "autoPlayFromHand": {
+          "Battle": "Battle",
+          "Energy Marker": "Energy",
+          "Extra": "Stack"
+        },
+        "autoPlayFromStack": {
+          "Battle": "Battle",
+          "Extra": "Discard",
+          "Energy Marker": "Energy"
+        },
         "sectionsDict": {
           "Hand": {
             "isDefaultSection": true,
@@ -275,8 +260,8 @@
             "alignment": "CENTER",
             "opponentAlignment": false,
             "noAutoPayTo": true,
-            "isHorizontalAllowed": true,
-            "displayedTitle": "",
+            "isHorizontalAllowed": false,
+            "displayedTitle": "Leader Area",
             "noQuickActions": false,
             "enterTapped": false,
             "enterSpun": false,
@@ -284,15 +269,47 @@
             "keepTappedNewTurn": false,
             "showHiddenCardInHistory": false
           },
-          "BattleArea": {
-            "title": "BattleArea",
+          "Life": {
+            "title": "Life",
+            "isHidden": "yes",
+            "height": "18",
+            "alignment": "DECK",
+            "opponentAlignment": false,
+            "noAutoPayTo": true,
+            "isHorizontalAllowed": false,
+            "displayedTitle": "Life",
+            "enterTapped": false,
+            "enterSpun": false,
+            "isGroupForbidden": false,
+            "keepTappedNewTurn": false,
+            "showHiddenCardInHistory": false,
+            "noQuickActions": true
+          },
+          "Battle": {
+            "title": "Battle",
             "isHidden": "no",
             "height": "SMALL",
             "alignment": "CENTER",
             "opponentAlignment": false,
-            "noAutoPayTo": false,
-            "isHorizontalAllowed": true,
-            "displayedTitle": "",
+            "noAutoPayTo": true,
+            "isHorizontalAllowed": false,
+            "displayedTitle": "Battle Area",
+            "noQuickActions": false,
+            "enterTapped": false,
+            "enterSpun": false,
+            "isGroupForbidden": false,
+            "keepTappedNewTurn": false,
+            "showHiddenCardInHistory": false
+          },
+          "Combo": {
+            "title": "Combo",
+            "isHidden": "no",
+            "height": "SMALL",
+            "alignment": "CENTER",
+            "opponentAlignment": false,
+            "noAutoPayTo": true,
+            "isHorizontalAllowed": false,
+            "displayedTitle": "Combo Area",
             "noQuickActions": false,
             "enterTapped": false,
             "enterSpun": false,
@@ -308,74 +325,10 @@
             "opponentAlignment": false,
             "noAutoPayTo": true,
             "isHorizontalAllowed": true,
-            "displayedTitle": "",
+            "displayedTitle": "Energy Area",
             "noQuickActions": false,
             "enterTapped": false,
             "enterSpun": true,
-            "isGroupForbidden": false,
-            "keepTappedNewTurn": false,
-            "showHiddenCardInHistory": false
-          },
-          "Life1-4": {
-            "title": "Life1-4",
-            "isHidden": "yes",
-            "height": "SMALL",
-            "alignment": "CENTER",
-            "opponentAlignment": false,
-            "noAutoPayTo": false,
-            "isHorizontalAllowed": true,
-            "displayedTitle": "",
-            "noQuickActions": false,
-            "enterTapped": false,
-            "enterSpun": false,
-            "isGroupForbidden": false,
-            "keepTappedNewTurn": false,
-            "showHiddenCardInHistory": false
-          },
-          "Life5-8": {
-            "title": "Life5-8",
-            "isHidden": "yes",
-            "height": "SMALL",
-            "alignment": "CENTER",
-            "opponentAlignment": false,
-            "noAutoPayTo": false,
-            "isHorizontalAllowed": true,
-            "displayedTitle": "",
-            "noQuickActions": false,
-            "enterTapped": false,
-            "enterSpun": false,
-            "isGroupForbidden": false,
-            "keepTappedNewTurn": false,
-            "showHiddenCardInHistory": false
-          },
-          "Life": {
-            "title": "Life",
-            "isHidden": "yes",
-            "height": "SMALL",
-            "alignment": "CENTER",
-            "opponentAlignment": false,
-            "noAutoPayTo": false,
-            "isHorizontalAllowed": true,
-            "displayedTitle": "",
-            "noQuickActions": false,
-            "enterTapped": false,
-            "enterSpun": false,
-            "isGroupForbidden": false,
-            "keepTappedNewTurn": false,
-            "showHiddenCardInHistory": false
-          },
-          "ComboArea": {
-            "title": "ComboArea",
-            "isHidden": "no",
-            "height": "SMALL",
-            "alignment": "CENTER",
-            "opponentAlignment": false,
-            "noAutoPayTo": false,
-            "isHorizontalAllowed": true,
-            "displayedTitle": "",
-            "noQuickActions": false,
-            "enterTapped": false,
-            "enterSpun": false,
             "isGroupForbidden": false,
             "keepTappedNewTurn": false,
             "showHiddenCardInHistory": false
