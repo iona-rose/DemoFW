@@ -29,7 +29,7 @@
       }
     ]
   },
-  "gameplay": {
+ "gameplay": {
     "Classic": {
       "mulligan": {
         "info": "You can mulligan once per game.",
@@ -37,6 +37,15 @@
         "drawNewHand": true,
         "putSelectionAtBottom": false,
         "drawNewSelectedCards": false
+      },
+      "beforeGameStart": {
+        "initialBoardSetup": [
+          {
+            "drawFromTop": "Deck",
+            "count": 8,
+            "destination": "Life"
+          }
+        ]
       },
       "newTurn": {
         "drawOnStart": false,
