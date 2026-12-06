@@ -14079,7 +14079,7 @@
         "name": "Trunks : Future",
         "type": "Character ",
         "cost": "4",
-        "image": "https://cdn.discordapp.com/attachments/1215006008531750922/1441030001007923304/image0.jpg?ex=69239b05&is=69224985&hm=fe82aa4757d853309d89ec7eaaba57d1b85193f0de83695c68b58e887aa88562",
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FP-068.webp",
         "isHorizontal": false
       }
     },
@@ -14145,6 +14145,32 @@
     "cost": "2",
     "Type line": "Character",
     "race": "",
+    "archetype": ""
+  },
+   "FB09-001": {
+    "id": "FB09-001",
+    "isToken": false,
+    "face": {
+      "front": {
+        "name": "Gogeta : BR",
+        "type": "Leader",
+        "cost": 0,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB09-001_f.webp",
+        "isHorizontal": false
+      },
+      "back": {
+        "name": "Gogeta : BR (FB09-001)",
+        "type": "Leader",
+        "cost": 0,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB09-001_b.webp",
+        "isHorizontal": false
+      }
+    },
+    "name": "Gogeta : BR (FB09-001)",
+    "type": "Leader",
+    "cost": 0,
+    "Type line": "Leader",
+    "race": "Saiyan",
     "archetype": ""
   }
 }
