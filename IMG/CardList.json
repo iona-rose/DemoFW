@@ -13142,5 +13142,1269 @@
     "type": "Character",
     "cost": 2,
     "race": "Saiyan/Universe 7/Tournament of Power"
+  },
+  "FB09-035": {
+    "id": "FB09-035",
+    "face": {
+      "front": {
+        "name": "Son Goku FB09-035",
+        "type": "Character",
+        "cost": 4,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB09-035.webp?v1"
+      }
+    },
+    "name": "Son Goku FB09-035",
+    "type": "Character",
+    "cost": 4
+  },
+  "FB09-036": {
+    "id": "FB09-036",
+    "face": {
+      "front": {
+        "name": "Son Goku FB09-036",
+        "type": "Character",
+        "cost": 5,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB09-036.webp?v1"
+      }
+    },
+    "name": "Son Goku FB09-036",
+    "type": "Character",
+    "cost": 5
+  },
+  "FB09-037": {
+    "id": "FB09-037",
+    "face": {
+      "front": {
+        "name": "Son Goku FB09-037",
+        "type": "Character",
+        "cost": 6,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB09-037.webp?v1"
+      }
+    },
+    "name": "Son Goku FB09-037",
+    "type": "Character",
+    "cost": 6
+  },
+  "FB09-038": {
+    "id": "FB09-038",
+    "face": {
+      "front": {
+        "name": "Great Priest FB09-038",
+        "type": "Character",
+        "cost": 1,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB09-038.webp?v1"
+      }
+    },
+    "name": "Great Priest FB09-038",
+    "type": "Character",
+    "cost": 1
+  },
+  "FB09-039": {
+    "id": "FB09-039",
+    "face": {
+      "front": {
+        "name": "Hit FB09-039",
+        "type": "Character",
+        "cost": 2,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB09-039.webp?v1"
+      }
+    },
+    "name": "Hit FB09-039",
+    "type": "Character",
+    "cost": 2
+  },
+  "FB09-040": {
+    "id": "FB09-040",
+    "face": {
+      "front": {
+        "name": "Frieza FB09-040",
+        "type": "Character",
+        "cost": 2,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB09-040.webp?v1"
+      }
+    },
+    "name": "Frieza FB09-040",
+    "type": "Character",
+    "cost": 2
+  },
+  "FB09-041": {
+    "id": "FB09-041",
+    "face": {
+      "front": {
+        "name": "Vegeta FB09-041",
+        "type": "Character",
+        "cost": 2,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB09-041.webp?v1"
+      }
+    },
+    "name": "Vegeta FB09-041",
+    "type": "Character",
+    "cost": 2
+  },
+  "FB09-042": {
+    "id": "FB09-042",
+    "face": {
+      "front": {
+        "name": "Vegeta FB09-042",
+        "type": "Character",
+        "cost": 2,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB09-042.webp?v1"
+      }
+    },
+    "name": "Vegeta FB09-042",
+    "type": "Character",
+    "cost": 2
+  },
+  "FB09-043": {
+    "id": "FB09-043",
+    "face": {
+      "front": {
+        "name": "Vegeta FB09-043",
+        "type": "Character",
+        "cost": 2,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB09-043.webp?v1"
+      }
+    },
+    "name": "Vegeta FB09-043",
+    "type": "Character",
+    "cost": 2
+  },
+  "FB09-044": {
+    "id": "FB09-044",
+    "face": {
+      "front": {
+        "name": "Vegeta FB09-044",
+        "type": "Character",
+        "cost": 2,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB09-044.webp?v1"
+      }
+    },
+    "name": "Vegeta FB09-044",
+    "type": "Character",
+    "cost": 2
+  },
+  "FB09-045": {
+    "id": "FB09-045",
+    "face": {
+      "front": {
+        "name": "Vegeta FB09-045",
+        "type": "Character",
+        "cost": 5,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB09-045.webp?v1"
+      }
+    },
+    "name": "Vegeta FB09-045",
+    "type": "Character",
+    "cost": 5
+  },
+  "FB09-046": {
+    "id": "FB09-046",
+    "face": {
+      "front": {
+        "name": "Vegito FB09-046",
+        "type": "Character",
+        "cost": 4,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB09-046.webp?v1"
+      }
+    },
+    "name": "Vegito FB09-046",
+    "type": "Character",
+    "cost": 4
+  },
+  "FB09-047": {
+    "id": "FB09-047",
+    "face": {
+      "front": {
+        "name": "Divine Domain",
+        "type": "Extra",
+        "cost": 0,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB09-047.webp?v1"
+      }
+    },
+    "name": "Divine Domain",
+    "type": "Extra",
+    "cost": 0
+  },
+  "FB09-048": {
+    "id": "FB09-048",
+    "face": {
+      "front": {
+        "name": "A Pride Entrusted",
+        "type": "Extra",
+        "cost": 3,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB09-048.webp?v1"
+      }
+    },
+    "name": "A Pride Entrusted",
+    "type": "Extra",
+    "cost": 3
+  },
+  "FB09-049": {
+    "id": "FB09-049",
+    "face": {
+      "front": {
+        "name": "Son Gohan : SH FB09-049",
+        "type": "Leader",
+        "cost": 0,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB09-049_f.webp"
+      },
+      "back": {
+        "name": "Son Gohan : SH FB09-049",
+        "type": "Leader",
+        "cost": 0,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB09-049_b.webp"
+      }
+    },
+    "name": "Son Gohan : SH FB09-049",
+    "type": "Leader",
+    "cost": 0
+  },
+  "FB09-050": {
+    "id": "FB09-050",
+    "face": {
+      "front": {
+        "name": "Gamma 1 : SH FB09-050",
+        "type": "Character",
+        "cost": 2,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB09-050.webp?v1"
+      }
+    },
+    "name": "Gamma 1 : SH FB09-050",
+    "type": "Character",
+    "cost": 2
+  },
+  "FB09-051": {
+    "id": "FB09-051",
+    "face": {
+      "front": {
+        "name": "Gamma 1 : SH/Gamma 2 : SH FB09-051",
+        "type": "Character",
+        "cost": 3,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB09-051.webp?v1"
+      }
+    },
+    "name": "Gamma 1 : SH/Gamma 2 : SH FB09-051",
+    "type": "Character",
+    "cost": 3
+  },
+  "FB09-052": {
+    "id": "FB09-052",
+    "face": {
+      "front": {
+        "name": "Gamma 2 : SH FB09-052",
+        "type": "Character",
+        "cost": 4,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB09-052.webp?v1"
+      }
+    },
+    "name": "Gamma 2 : SH FB09-052",
+    "type": "Character",
+    "cost": 4
+  },
+  "FB09-053": {
+    "id": "FB09-053",
+    "face": {
+      "front": {
+        "name": "Krillin : SH FB09-053",
+        "type": "Character",
+        "cost": 3,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB09-053.webp?v1"
+      }
+    },
+    "name": "Krillin : SH FB09-053",
+    "type": "Character",
+    "cost": 3
+  },
+  "FB09-054": {
+    "id": "FB09-054",
+    "face": {
+      "front": {
+        "name": "Kefla FB09-054",
+        "type": "Character",
+        "cost": 3,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB09-054.webp?v1"
+      }
+    },
+    "name": "Kefla FB09-054",
+    "type": "Character",
+    "cost": 3
+  },
+  "FB09-055": {
+    "id": "FB09-055",
+    "face": {
+      "front": {
+        "name": "Gotenks : SH FB09-055",
+        "type": "Character",
+        "cost": 2,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB09-055.webp?v1"
+      }
+    },
+    "name": "Gotenks : SH FB09-055",
+    "type": "Character",
+    "cost": 2
+  },
+  "FB09-056": {
+    "id": "FB09-056",
+    "face": {
+      "front": {
+        "name": "Android 18 : SH FB09-056",
+        "type": "Character",
+        "cost": 1,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB09-056.webp?v1"
+      }
+    },
+    "name": "Android 18 : SH FB09-056",
+    "type": "Character",
+    "cost": 1
+  },
+  "FB09-057": {
+    "id": "FB09-057",
+    "face": {
+      "front": {
+        "name": "Son Goten : SH FB09-057",
+        "type": "Character",
+        "cost": 1,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB09-057.webp?v1"
+      }
+    },
+    "name": "Son Goten : SH FB09-057",
+    "type": "Character",
+    "cost": 1
+  },
+  "FB09-058": {
+    "id": "FB09-058",
+    "face": {
+      "front": {
+        "name": "Son Gohan : SH FB09-058",
+        "type": "Character",
+        "cost": 4,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB09-058.webp"
+      }
+    },
+    "name": "Son Gohan : SH FB09-058",
+    "type": "Character",
+    "cost": 4
+  },
+  "FB09-059": {
+    "id": "FB09-059",
+    "face": {
+      "front": {
+        "name": "Son Gohan : SH FB09-059",
+        "type": "Character",
+        "cost": 5,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB09-059.webp?v1"
+      }
+    },
+    "name": "Son Gohan : SH FB09-059",
+    "type": "Character",
+    "cost": 5
+  },
+  "FB09-060": {
+    "id": "FB09-060",
+    "face": {
+      "front": {
+        "name": "Son Gohan : SH FB09-060",
+        "type": "Character",
+        "cost": 8,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB09-060.webp?v1"
+      }
+    },
+    "name": "Son Gohan : SH FB09-060",
+    "type": "Character",
+    "cost": 8
+  },
+  "FB09-061": {
+    "id": "FB09-061",
+    "face": {
+      "front": {
+        "name": "DR. Hedo : SH",
+        "type": "Character",
+        "cost": 1,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB09-061.webp?v1"
+      }
+    },
+    "name": "DR. Hedo : SH",
+    "type": "Character",
+    "cost": 1
+  },
+  "FB09-062": {
+    "id": "FB09-062",
+    "face": {
+      "front": {
+        "name": "Trunks : SH FB09-062",
+        "type": "Character",
+        "cost": 1,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB09-062.webp?v1"
+      }
+    },
+    "name": "Trunks : SH FB09-062",
+    "type": "Character",
+    "cost": 1
+  },
+  "FB09-063": {
+    "id": "FB09-063",
+    "face": {
+      "front": {
+        "name": "Pan : SH FB09-063",
+        "type": "Character",
+        "cost": 3,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB09-063.webp?v1"
+      }
+    },
+    "name": "Pan : SH FB09-063",
+    "type": "Character",
+    "cost": 3
+  },
+  "FB09-064": {
+    "id": "FB09-064",
+    "face": {
+      "front": {
+        "name": "Pan : SH FB09-064",
+        "type": "Character",
+        "cost": 7,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB09-064.webp?v1"
+      }
+    },
+    "name": "Pan : SH FB09-064",
+    "type": "Character",
+    "cost": 7
+  },
+  "FB09-065": {
+    "id": "FB09-065",
+    "face": {
+      "front": {
+        "name": "Videl : SH FB09-065",
+        "type": "Character",
+        "cost": 2,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB09-065.webp?v1"
+      }
+    },
+    "name": "Videl : SH FB09-065",
+    "type": "Character",
+    "cost": 2
+  },
+  "FB09-066": {
+    "id": "FB09-066",
+    "face": {
+      "front": {
+        "name": "Piccolo : SH FB09-066",
+        "type": "Character",
+        "cost": 3,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB09-066.webp?v1"
+      }
+    },
+    "name": "Piccolo : SH FB09-066",
+    "type": "Character",
+    "cost": 3
+  },
+  "FB09-067": {
+    "id": "FB09-067",
+    "face": {
+      "front": {
+        "name": "Piccolo : SH FB09-067",
+        "type": "Character",
+        "cost": 3,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB09-067.webp?v1"
+      }
+    },
+    "name": "Piccolo : SH FB09-067",
+    "type": "Character",
+    "cost": 3
+  },
+  "FB09-068": {
+    "id": "FB09-068",
+    "face": {
+      "front": {
+        "name": "Piccolo : SH FB09-068",
+        "type": "Character",
+        "cost": 4,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB09-068.webp?v1"
+      }
+    },
+    "name": "Piccolo : SH FB09-068",
+    "type": "Character",
+    "cost": 4
+  },
+  "FB09-069": {
+    "id": "FB09-069",
+    "face": {
+      "front": {
+        "name": "Broly FB09-069",
+        "type": "Character",
+        "cost": 2,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB09-069.webp?v1"
+      }
+    },
+    "name": "Broly FB09-069",
+    "type": "Character",
+    "cost": 2
+  },
+  "FB09-070": {
+    "id": "FB09-070",
+    "face": {
+      "front": {
+        "name": "Vegeta FB09-070",
+        "type": "Character",
+        "cost": 2,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB09-070.webp?v1"
+      }
+    },
+    "name": "Vegeta FB09-070",
+    "type": "Character",
+    "cost": 2
+  },
+  "FB09-071": {
+    "id": "FB09-071",
+    "face": {
+      "front": {
+        "name": "Shenron's Extra",
+        "type": "Extra",
+        "cost": 5,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB09-071.webp?v1"
+      }
+    },
+    "name": "Shenron's Extra",
+    "type": "Extra",
+    "cost": 5
+  },
+  "FB09-072": {
+    "id": "FB09-072",
+    "face": {
+      "front": {
+        "name": "Special Beam Cannon FB09-072",
+        "type": "Extra",
+        "cost": 1,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB09-072.webp?v1"
+      }
+    },
+    "name": "Special Beam Cannon FB09-072",
+    "type": "Extra",
+    "cost": 1
+  },
+  "FB09-073": {
+    "id": "FB09-073",
+    "face": {
+      "front": {
+        "name": "Son Goku/Vegeta FB09-073",
+        "type": "Leader",
+        "cost": 0,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB09-073_f.webp"
+      },
+      "back": {
+        "name": "Gogeta FB09-073",
+        "type": "Leader",
+        "cost": 0,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB09-073_b.webp"
+      }
+    },
+    "name": "Son Goku/Vegeta FB09-073",
+    "type": "Leader",
+    "cost": 0
+  },
+  "FB09-074": {
+    "id": "FB09-074",
+    "face": {
+      "front": {
+        "name": "North Kai FB09-074",
+        "type": "Character",
+        "cost": 1,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB09-074.webp?v1"
+      }
+    },
+    "name": "North Kai FB09-074",
+    "type": "Character",
+    "cost": 1
+  },
+  "FB09-075": {
+    "id": "FB09-075",
+    "face": {
+      "front": {
+        "name": "Gotenks FB09-075",
+        "type": "Character",
+        "cost": 4,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB09-075.webp?v1"
+      }
+    },
+    "name": "Gotenks FB09-075",
+    "type": "Character",
+    "cost": 4
+  },
+  "FB09-076": {
+    "id": "FB09-076",
+    "face": {
+      "front": {
+        "name": "Saike Demon FB09-076",
+        "type": "Character",
+        "cost": 1,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB09-076.webp?v1"
+      }
+    },
+    "name": "Saike Demon FB09-076",
+    "type": "Character",
+    "cost": 1
+  },
+  "FB09-077": {
+    "id": "FB09-077",
+    "face": {
+      "front": {
+        "name": "Janemba FB09-077",
+        "type": "Character",
+        "cost": 2,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB09-077.webp?v1"
+      }
+    },
+    "name": "Janemba FB09-077",
+    "type": "Character",
+    "cost": 2
+  },
+  "FB09-078": {
+    "id": "FB09-078",
+    "face": {
+      "front": {
+        "name": "Janemba FB09-078",
+        "type": "Character",
+        "cost": 3,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB09-078.webp?v1"
+      }
+    },
+    "name": "Janemba FB09-078",
+    "type": "Character",
+    "cost": 3
+  },
+  "FB09-079": {
+    "id": "FB09-079",
+    "face": {
+      "front": {
+        "name": "Son Goku FB09-079",
+        "type": "Character",
+        "cost": 1,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB09-079.webp?v1"
+      }
+    },
+    "name": "Son Goku FB09-079",
+    "type": "Character",
+    "cost": 1
+  },
+  "FB09-080": {
+    "id": "FB09-080",
+    "face": {
+      "front": {
+        "name": "Son Goku FB09-080",
+        "type": "Character",
+        "cost": 1,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB09-080.webp?v1"
+      }
+    },
+    "name": "Son Goku FB09-080",
+    "type": "Character",
+    "cost": 1
+  },
+  "FB09-081": {
+    "id": "FB09-081",
+    "face": {
+      "front": {
+        "name": "Son Goku FB09-081",
+        "type": "Character",
+        "cost": 5,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB09-081.webp?v1"
+      }
+    },
+    "name": "Son Goku FB09-081",
+    "type": "Character",
+    "cost": 5
+  },
+  "FB09-082": {
+    "id": "FB09-082",
+    "face": {
+      "front": {
+        "name": "Son Goku/Vegeta",
+        "type": "Character",
+        "cost": 2,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB09-082.webp?v1"
+      }
+    },
+    "name": "Son Goku/Vegeta",
+    "type": "Character",
+    "cost": 2
+  },
+  "FB09-083": {
+    "id": "FB09-083",
+    "face": {
+      "front": {
+        "name": "Son Goten FB09-083",
+        "type": "Character",
+        "cost": 2,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB09-083.webp?v1"
+      }
+    },
+    "name": "Son Goten FB09-083",
+    "type": "Character",
+    "cost": 2
+  },
+  "FB09-084": {
+    "id": "FB09-084",
+    "face": {
+      "front": {
+        "name": "Son Gohan : Adolescence FB09-084",
+        "type": "Character",
+        "cost": 3,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB09-084.webp?v1"
+      }
+    },
+    "name": "Son Gohan : Adolescence FB09-084",
+    "type": "Character",
+    "cost": 3
+  },
+  "FB09-085": {
+    "id": "FB09-085",
+    "face": {
+      "front": {
+        "name": "Grand Kai FB09-085",
+        "type": "Character",
+        "cost": 1,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB09-085.webp?v1"
+      }
+    },
+    "name": "Grand Kai FB09-085",
+    "type": "Character",
+    "cost": 1
+  },
+  "FB09-086": {
+    "id": "FB09-086",
+    "face": {
+      "front": {
+        "name": "Trunks : Youth FB09-086",
+        "type": "Character",
+        "cost": 2,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB09-086.webp?v1"
+      }
+    },
+    "name": "Trunks : Youth FB09-086",
+    "type": "Character",
+    "cost": 2
+  },
+  "FB09-087": {
+    "id": "FB09-087",
+    "face": {
+      "front": {
+        "name": "West Kai FB09-087",
+        "type": "Character",
+        "cost": 1,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB09-087.webp?v1"
+      }
+    },
+    "name": "West Kai FB09-087",
+    "type": "Character",
+    "cost": 1
+  },
+  "FB09-088": {
+    "id": "FB09-088",
+    "face": {
+      "front": {
+        "name": "Paikuhan FB09-088",
+        "type": "Character",
+        "cost": 7,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB09-088.webp?v1"
+      }
+    },
+    "name": "Paikuhan FB09-088",
+    "type": "Character",
+    "cost": 7
+  },
+  "FB09-089": {
+    "id": "FB09-089",
+    "face": {
+      "front": {
+        "name": "Paikuhan FB09-089",
+        "type": "Character",
+        "cost": 3,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB09-089.webp?v1"
+      }
+    },
+    "name": "Paikuhan FB09-089",
+    "type": "Character",
+    "cost": 3
+  },
+  "FB09-090": {
+    "id": "FB09-090",
+    "face": {
+      "front": {
+        "name": "East Kai FB09-090",
+        "type": "Character",
+        "cost": 1,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB09-090.webp?v1"
+      }
+    },
+    "name": "East Kai FB09-090",
+    "type": "Character",
+    "cost": 1
+  },
+  "FB09-091": {
+    "id": "FB09-091",
+    "face": {
+      "front": {
+        "name": "Veku",
+        "type": "Character",
+        "cost": 3,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB09-091.webp?v1"
+      }
+    },
+    "name": "Veku",
+    "type": "Character",
+    "cost": 3
+  },
+  "FB09-092": {
+    "id": "FB09-092",
+    "face": {
+      "front": {
+        "name": "Vegeta FB09-092",
+        "type": "Character",
+        "cost": 1,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB09-092.webp?v1"
+      }
+    },
+    "name": "Vegeta FB09-092",
+    "type": "Character",
+    "cost": 1
+  },
+  "FB09-093": {
+    "id": "FB09-093",
+    "face": {
+      "front": {
+        "name": "Vegeta FB09-093",
+        "type": "Character",
+        "cost": 4,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB09-093.webp?v1"
+      }
+    },
+    "name": "Vegeta FB09-093",
+    "type": "Character",
+    "cost": 4
+  },
+  "FB09-094": {
+    "id": "FB09-094",
+    "face": {
+      "front": {
+        "name": "South Kai FB09-094",
+        "type": "Character",
+        "cost": 1,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB09-094.webp?v1"
+      }
+    },
+    "name": "South Kai FB09-094",
+    "type": "Character",
+    "cost": 1
+  },
+  "FB09-095": {
+    "id": "FB09-095",
+    "face": {
+      "front": {
+        "name": "Enma's Palace",
+        "type": "Extra",
+        "cost": 2,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB09-095.webp?v1"
+      }
+    },
+    "name": "Enma's Palace",
+    "type": "Extra",
+    "cost": 2
+  },
+  "FB09-096": {
+    "id": "FB09-096",
+    "face": {
+      "front": {
+        "name": "Warrior Who Defeats the Evil Demon",
+        "type": "Extra",
+        "cost": 1,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB09-096.webp?v1"
+      }
+    },
+    "name": "Warrior Who Defeats the Evil Demon",
+    "type": "Extra",
+    "cost": 1
+  },
+  "FB09-097": {
+    "id": "FB09-097",
+    "face": {
+      "front": {
+        "name": "Gogeta : GT FB09-097",
+        "type": "Leader",
+        "cost": 0,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB09-097_f.webp"
+      },
+      "back": {
+        "name": "Gogeta : GT FB09-097",
+        "type": "",
+        "cost": 0,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB09-097_b.webp"
+      }
+    },
+    "name": "Gogeta : GT FB09-097",
+    "type": "Leader",
+    "cost": 0
+  },
+  "FB09-098": {
+    "id": "FB09-098",
+    "face": {
+      "front": {
+        "name": "Gotenks FB09-098",
+        "type": "Character",
+        "cost": 6,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB09-098.webp?v1"
+      }
+    },
+    "name": "Gotenks FB09-098",
+    "type": "Character",
+    "cost": 6
+  },
+  "FB09-099": {
+    "id": "FB09-099",
+    "face": {
+      "front": {
+        "name": "Son Goku : GT FB09-099",
+        "type": "Character",
+        "cost": 3,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB09-099.webp?v1"
+      }
+    },
+    "name": "Son Goku : GT FB09-099",
+    "type": "Character",
+    "cost": 3
+  },
+  "FB09-100": {
+    "id": "FB09-100",
+    "face": {
+      "front": {
+        "name": "Son Goku : GT FB09-100",
+        "type": "Character",
+        "cost": 4,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB09-100.webp?v1"
+      }
+    },
+    "name": "Son Goku : GT FB09-100",
+    "type": "Character",
+    "cost": 4
+  },
+  "FB09-101": {
+    "id": "FB09-101",
+    "face": {
+      "front": {
+        "name": "Son Goten : GT FB09-101",
+        "type": "Character",
+        "cost": 1,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB09-101.webp?v1"
+      }
+    },
+    "name": "Son Goten : GT FB09-101",
+    "type": "Character",
+    "cost": 1
+  },
+  "FB09-102": {
+    "id": "FB09-102",
+    "face": {
+      "front": {
+        "name": "Son Goten : GT FB09-102",
+        "type": "Character",
+        "cost": 3,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB09-102.webp?v1"
+      }
+    },
+    "name": "Son Goten : GT FB09-102",
+    "type": "Character",
+    "cost": 3
+  },
+  "FB09-103": {
+    "id": "FB09-103",
+    "face": {
+      "front": {
+        "name": "Son Gohan : GT FB09-103",
+        "type": "Character",
+        "cost": 1,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB09-103.webp?v1"
+      }
+    },
+    "name": "Son Gohan : GT FB09-103",
+    "type": "Character",
+    "cost": 1
+  },
+  "FB09-104": {
+    "id": "FB09-104",
+    "face": {
+      "front": {
+        "name": "Son Gohan : GT FB09-104",
+        "type": "Character",
+        "cost": 3,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB09-104.webp?v1"
+      }
+    },
+    "name": "Son Gohan : GT FB09-104",
+    "type": "Character",
+    "cost": 3
+  },
+  "FB09-105": {
+    "id": "FB09-105",
+    "face": {
+      "front": {
+        "name": "Son Gohan : GT FB09-105",
+        "type": "Character",
+        "cost": 3,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB09-105.webp?v1"
+      }
+    },
+    "name": "Son Gohan : GT FB09-105",
+    "type": "Character",
+    "cost": 3
+  },
+  "FB09-106": {
+    "id": "FB09-106",
+    "face": {
+      "front": {
+        "name": "Son Gohan : Future FB09-106",
+        "type": "Character",
+        "cost": 6,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB09-106.webp?v1"
+      }
+    },
+    "name": "Son Gohan : Future FB09-106",
+    "type": "Character",
+    "cost": 6
+  },
+  "FB09-107": {
+    "id": "FB09-107",
+    "face": {
+      "front": {
+        "name": "Chi-Chi : GT FB09-107",
+        "type": "Character",
+        "cost": 1,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB09-107.webp?v1"
+      }
+    },
+    "name": "Chi-Chi : GT FB09-107",
+    "type": "Character",
+    "cost": 1
+  },
+  "FB09-108": {
+    "id": "FB09-108",
+    "face": {
+      "front": {
+        "name": "Trunks : GT FB09-108",
+        "type": "Character",
+        "cost": 1,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB09-108.webp?v1"
+      }
+    },
+    "name": "Trunks : GT FB09-108",
+    "type": "Character",
+    "cost": 1
+  },
+  "FB09-109": {
+    "id": "FB09-109",
+    "face": {
+      "front": {
+        "name": "Trunks : GT FB09-109",
+        "type": "Character",
+        "cost": 1,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB09-109.webp?v1"
+      }
+    },
+    "name": "Trunks : GT FB09-109",
+    "type": "Character",
+    "cost": 1
+  },
+  "FB09-110": {
+    "id": "FB09-110",
+    "face": {
+      "front": {
+        "name": "Trunks : GT FB09-110",
+        "type": "Character",
+        "cost": 7,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB09-110.webp?v1"
+      }
+    },
+    "name": "Trunks : GT FB09-110",
+    "type": "Character",
+    "cost": 7
+  },
+  "FB09-111": {
+    "id": "FB09-111",
+    "face": {
+      "front": {
+        "name": "Trunks : Future FB09-111",
+        "type": "Character",
+        "cost": 0,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB09-111.webp?v1"
+      }
+    },
+    "name": "Trunks : Future FB09-111",
+    "type": "Character",
+    "cost": 0
+  },
+  "FB09-112": {
+    "id": "FB09-112",
+    "face": {
+      "front": {
+        "name": "Pan : GT FB09-112",
+        "type": "Character",
+        "cost": 2,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB09-112.webp?v1"
+      }
+    },
+    "name": "Pan : GT FB09-112",
+    "type": "Character",
+    "cost": 2
+  },
+  "FB09-113": {
+    "id": "FB09-113",
+    "face": {
+      "front": {
+        "name": "Videl : GT FB09-113",
+        "type": "Character",
+        "cost": 1,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB09-113.webp?v1"
+      }
+    },
+    "name": "Videl : GT FB09-113",
+    "type": "Character",
+    "cost": 1
+  },
+  "FB09-114": {
+    "id": "FB09-114",
+    "face": {
+      "front": {
+        "name": "Bulla : GT FB09-114",
+        "type": "Character",
+        "cost": 1,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB09-114.webp?v1"
+      }
+    },
+    "name": "Bulla : GT FB09-114",
+    "type": "Character",
+    "cost": 1
+  },
+  "FB09-115": {
+    "id": "FB09-115",
+    "face": {
+      "front": {
+        "name": "Bulma : GT FB09-115",
+        "type": "Character",
+        "cost": 1,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB09-115.webp?v1"
+      }
+    },
+    "name": "Bulma : GT FB09-115",
+    "type": "Character",
+    "cost": 1
+  },
+  "FB09-116": {
+    "id": "FB09-116",
+    "face": {
+      "front": {
+        "name": "Vegeta : GT FB09-116",
+        "type": "Character",
+        "cost": 3,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB09-116.webp?v1"
+      }
+    },
+    "name": "Vegeta : GT FB09-116",
+    "type": "Character",
+    "cost": 3
+  },
+  "FB09-117": {
+    "id": "FB09-117",
+    "face": {
+      "front": {
+        "name": "Vegeta : GT FB09-117",
+        "type": "Character",
+        "cost": 4,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB09-117.webp?v1"
+      }
+    },
+    "name": "Vegeta : GT FB09-117",
+    "type": "Character",
+    "cost": 4
+  },
+  "FB09-118": {
+    "id": "FB09-118",
+    "face": {
+      "front": {
+        "name": "Hercule : GT FB09-118",
+        "type": "Character",
+        "cost": 1,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB09-118.webp?v1"
+      }
+    },
+    "name": "Hercule : GT FB09-118",
+    "type": "Character",
+    "cost": 1
+  },
+  "FB09-119": {
+    "id": "FB09-119",
+    "face": {
+      "front": {
+        "name": "Pinnacle of Strength",
+        "type": "Extra",
+        "cost": 0,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB09-119.webp?v1"
+      }
+    },
+    "name": "Pinnacle of Strength",
+    "type": "Extra",
+    "cost": 0
+  },
+  "FB09-120": {
+    "id": "FB09-120",
+    "face": {
+      "front": {
+        "name": "Big Bang Kamehameha",
+        "type": "Extra",
+        "cost": 2,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB09-120.webp?v1"
+      }
+    },
+    "name": "Big Bang Kamehameha",
+    "type": "Extra",
+    "cost": 2
+  },
+  "FB09-121": {
+    "id": "FB09-121",
+    "face": {
+      "front": {
+        "name": "Gotega : BR FB09-121",
+        "type": "Character",
+        "cost": 6,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB09-121.webp?v1"
+      }
+    },
+    "name": "Gotega : BR FB09-121",
+    "type": "Character",
+    "cost": 6
+  },
+  "FB09-122": {
+    "id": "FB09-122",
+    "face": {
+      "front": {
+        "name": "Gogeta FB09-122",
+        "type": "Character",
+        "cost": 6,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB09-122.webp?v1"
+      }
+    },
+    "name": "Gogeta FB09-122",
+    "type": "Character",
+    "cost": 6
+  },
+  "FB09-123": {
+    "id": "FB09-123",
+    "face": {
+      "front": {
+        "name": "Gogeta : GT FB09-123",
+        "type": "Character",
+        "cost": 6,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB09-123.webp?v1"
+      }
+    },
+    "name": "Gogeta : GT FB09-123",
+    "type": "Character",
+    "cost": 6
   }
 }
