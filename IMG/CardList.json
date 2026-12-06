@@ -4758,7 +4758,7 @@
         "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB02-071.webp?v1"
       }
     },
-    "name": "Kami (FB01-071)",
+    "name": "Kami (FB02-071)",
     "type": "Character ",
     "cost": "1",
     "Type line": "Character",
@@ -6192,7 +6192,7 @@
     "id": "FS05-15",
     "face": {
       "front": {
-        "name": "Resisting Destiny",
+        "name": "Resisting Destiny FS05-15",
         "type": "Extra",
         "cost": "1",
         "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FS05-15.webp?v1"
@@ -6209,13 +6209,13 @@
     "id": "FS05-16",
     "face": {
       "front": {
-        "name": "A Lonesome, Final Battle",
+        "name": "A Lonesome, Final Battle FS05-16",
         "type": "Extra",
         "cost": "1",
         "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FS05-16.webp?v1"
       }
     },
-    "name": "A Lonesome, Final Battle",
+    "name": "A Lonesome, Final Battle FS05-16",
     "type": "Extra",
     "cost": "1",
     "Type line": "Extra",
@@ -7048,13 +7048,13 @@
     "id": "FS09-18",
     "face": {
       "front": {
-        "name": "I'm Gonna End You!",
+        "name": "I'm Gonna End You! FS09-18",
         "type": "Extra",
         "cost": 1,
         "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FS09-18.webp?v1"
       }
     },
-    "name": "I'm Gonna End You!",
+    "name": "I'm Gonna End You! FS09-18",
     "type": "Extra",
     "cost": 1
   },
@@ -7292,13 +7292,13 @@
     "id": "FS10-17",
     "face": {
       "front": {
-        "name": "Saiyan Born of Fury and Hate",
+        "name": "Saiyan Born of Fury and Hate FS10-17",
         "type": "Extra",
         "cost": 1,
         "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FS10-17.webp?v1"
       }
     },
-    "name": "Saiyan Born of Fury and Hate",
+    "name": "Saiyan Born of Fury and Hate FS10-17",
     "type": "Extra",
     "cost": 1
   },
@@ -7306,13 +7306,13 @@
     "id": "FS10-18",
     "face": {
       "front": {
-        "name": "Twisted Morality",
+        "name": "Twisted Morality FS10-18",
         "type": "Extra",
         "cost": 2,
         "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FS10-18.webp?v1"
       }
     },
-    "name": "Twisted Morality",
+    "name": "Twisted Morality FS10-18",
     "type": "Extra",
     "cost": 2
   },
@@ -7564,13 +7564,13 @@
     "id": "FS11-18",
     "face": {
       "front": {
-        "name": "Long-Awaited Battle to the Death",
+        "name": "Long-Awaited Battle to the Death FS11-18",
         "type": "Extra",
         "cost": 3,
         "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FS11-18.webp?v1"
       }
     },
-    "name": "Long-Awaited Battle to the Death",
+    "name": "Long-Awaited Battle to the Death FS11-18",
     "type": "Extra",
     "cost": 3
   },
@@ -8066,13 +8066,13 @@
     "id": "FS13-17",
     "face": {
       "front": {
-        "name": "Most Heinous, Most Evil Emperor",
+        "name": "Most Heinous, Most Evil Emperor FS13-17",
         "type": "Extra",
         "cost": 2,
         "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FS13-17.webp?v1"
       }
     },
-    "name": "Most Heinous, Most Evil Emperor",
+    "name": "Most Heinous, Most Evil Emperor FS13-17",
     "type": "Extra",
     "cost": 2
   },
@@ -8080,13 +8080,13 @@
     "id": "FS13-18",
     "face": {
       "front": {
-        "name": "Broken Shell of Potential",
+        "name": "Broken Shell of Potential FS13-18",
         "type": "Extra",
         "cost": 1,
         "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FS13-18.webp?v1"
       }
     },
-    "name": "Broken Shell of Potential",
+    "name": "Broken Shell of Potential FS13-18",
     "type": "Extra",
     "cost": 1
   },
@@ -8324,13 +8324,13 @@
     "id": "FS14-17",
     "face": {
       "front": {
-        "name": "Father-Son Galick Gun",
+        "name": "Father-Son Galick Gun FS14-17",
         "type": "Extra",
         "cost": 3,
         "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FS14-17.webp?v1"
       }
     },
-    "name": "Father-Son Galick Gun",
+    "name": "Father-Son Galick Gun FS14-17",
     "type": "Extra",
     "cost": 3
   },
@@ -8338,13 +8338,13 @@
     "id": "FS14-18",
     "face": {
       "front": {
-        "name": "Evolution of Pride and Promise",
+        "name": "Evolution of Pride and Promise FS14-18",
         "type": "Extra",
         "cost": 3,
         "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FS14-18.webp?v1"
       }
     },
-    "name": "Evolution of Pride and Promise",
+    "name": "Evolution of Pride and Promise FS14-18",
     "type": "Extra",
     "cost": 3
   },
