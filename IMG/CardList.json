@@ -18922,5 +18922,1827 @@
     "name": "Bardock FB11-123",
     "type": "Character",
     "cost": 3
+  },
+  "FB12-001": {
+    "id": "FB12-001",
+    "face": {
+      "front": {
+        "name": "Vegeta FB12-001",
+        "type": "Leader",
+        "cost": 0,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB12-001_f.webp"
+      },
+      "back": {
+        "name": "Vegeta FB12-001",
+        "type": "Leader",
+        "cost": 0,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB12-001_b.webp"
+      }
+    },
+    "name": "Vegeta FB12-001",
+    "type": "Leader",
+    "cost": 0
+  },
+  "FB12-002": {
+    "id": "FB12-002",
+    "face": {
+      "front": {
+        "name": "Master Roshi FB12-002",
+        "type": "Character",
+        "cost": 1,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB12-002.webp?v1"
+      }
+    },
+    "name": "Master Roshi FB12-002",
+    "type": "Character",
+    "cost": 1
+  },
+  "FB12-003": {
+    "id": "FB12-003",
+    "face": {
+      "front": {
+        "name": "Krillin FB12-003",
+        "type": "Character",
+        "cost": 2,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB12-003.webp?v1"
+      }
+    },
+    "name": "Krillin FB12-003",
+    "type": "Character",
+    "cost": 2
+  },
+  "FB12-004": {
+    "id": "FB12-004",
+    "face": {
+      "front": {
+        "name": "",
+        "type": "",
+        "cost": 0,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB12-004.webp?v1"
+      }
+    },
+    "name": "",
+    "type": "",
+    "cost": 0
+  },
+  "FB12-005": {
+    "id": "FB12-005",
+    "face": {
+      "front": {
+        "name": "Son Goku FB12-005",
+        "type": "Character",
+        "cost": 1,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB12-005.webp?v1"
+      }
+    },
+    "name": "Son Goku FB12-005",
+    "type": "Character",
+    "cost": 1
+  },
+  "FB12-006": {
+    "id": "FB12-006",
+    "face": {
+      "front": {
+        "name": "Son Goku FB12-006",
+        "type": "Character",
+        "cost": 1,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB12-006.webp?v1"
+      }
+    },
+    "name": "Son Goku FB12-006",
+    "type": "Character",
+    "cost": 1
+  },
+  "FB12-007": {
+    "id": "FB12-007",
+    "face": {
+      "front": {
+        "name": "Son Goku FB12-007",
+        "type": "Character",
+        "cost": 1,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB12-007.webp?v1"
+      }
+    },
+    "name": "Son Goku FB12-007",
+    "type": "Character",
+    "cost": 1
+  },
+  "FB12-008": {
+    "id": "FB12-008",
+    "face": {
+      "front": {
+        "name": "Son Goku FB12-008",
+        "type": "Character",
+        "cost": 4,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB12-008.webp?v1"
+      }
+    },
+    "name": "Son Goku FB12-008",
+    "type": "Character",
+    "cost": 4
+  },
+  "FB12-009": {
+    "id": "FB12-009",
+    "face": {
+      "front": {
+        "name": "Son Goku FB12-009",
+        "type": "Character",
+        "cost": 5,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB12-009.webp?v1"
+      }
+    },
+    "name": "Son Goku FB12-009",
+    "type": "Character",
+    "cost": 5
+  },
+  "FB12-010": {
+    "id": "FB12-010",
+    "face": {
+      "front": {
+        "name": "Son Goten FB12-010",
+        "type": "Character",
+        "cost": 2,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB12-010.webp?v1"
+      }
+    },
+    "name": "Son Goten FB12-010",
+    "type": "Character",
+    "cost": 2
+  },
+  "FB12-011": {
+    "id": "FB12-011",
+    "face": {
+      "front": {
+        "name": "Son Gohan : Adolescence FB12-011",
+        "type": "Character",
+        "cost": 2,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB12-011.webp?v1"
+      }
+    },
+    "name": "Son Gohan : Adolescence FB12-011",
+    "type": "Character",
+    "cost": 2
+  },
+  "FB12-012": {
+    "id": "FB12-012",
+    "face": {
+      "front": {
+        "name": "Son Gohan : Adolescence FB12-012",
+        "type": "Character",
+        "cost": 3,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB12-012.webp?v1"
+      }
+    },
+    "name": "Son Gohan : Adolescence FB12-012",
+    "type": "Character",
+    "cost": 3
+  },
+  "FB12-013": {
+    "id": "FB12-013",
+    "face": {
+      "front": {
+        "name": "Tien Shinhan FB12-013",
+        "type": "Character",
+        "cost": 1,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB12-013.webp?v1"
+      }
+    },
+    "name": "Tien Shinhan FB12-013",
+    "type": "Character",
+    "cost": 1
+  },
+  "FB12-014": {
+    "id": "FB12-014",
+    "face": {
+      "front": {
+        "name": "Trunks : Youth FB12-014",
+        "type": "Character",
+        "cost": 1,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB12-014.webp?v1"
+      }
+    },
+    "name": "Trunks : Youth FB12-014",
+    "type": "Character",
+    "cost": 1
+  },
+  "FB12-015": {
+    "id": "FB12-015",
+    "face": {
+      "front": {
+        "name": "Piccolo FB12-015",
+        "type": "Character",
+        "cost": 3,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB12-015.webp?v1"
+      }
+    },
+    "name": "Piccolo FB12-015",
+    "type": "Character",
+    "cost": 3
+  },
+  "FB12-016": {
+    "id": "FB12-016",
+    "face": {
+      "front": {
+        "name": "Bulma FB12-016",
+        "type": "Character",
+        "cost": 1,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB12-016.webp?v1"
+      }
+    },
+    "name": "Bulma FB12-016",
+    "type": "Character",
+    "cost": 1
+  },
+  "FB12-017": {
+    "id": "FB12-017",
+    "face": {
+      "front": {
+        "name": "Bulma FB12-017",
+        "type": "Character",
+        "cost": 1,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB12-017.webp?v1"
+      }
+    },
+    "name": "Bulma FB12-017",
+    "type": "Character",
+    "cost": 1
+  },
+  "FB12-018": {
+    "id": "FB12-018",
+    "face": {
+      "front": {
+        "name": "Vegeta FB12-018",
+        "type": "Character",
+        "cost": 2,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB12-018.webp?v1"
+      }
+    },
+    "name": "Vegeta FB12-018",
+    "type": "Character",
+    "cost": 2
+  },
+  "FB12-019": {
+    "id": "FB12-019",
+    "face": {
+      "front": {
+        "name": "Vegeta FB12-019",
+        "type": "Character",
+        "cost": 2,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB12-019.webp?v1"
+      }
+    },
+    "name": "Vegeta FB12-019",
+    "type": "Character",
+    "cost": 2
+  },
+  "FB12-020": {
+    "id": "FB12-020",
+    "face": {
+      "front": {
+        "name": "Vegeta FB12-020",
+        "type": "Character",
+        "cost": 1,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB12-020.webp?v1"
+      }
+    },
+    "name": "Vegeta FB12-020",
+    "type": "Character",
+    "cost": 1
+  },
+  "FB12-021": {
+    "id": "FB12-021",
+    "face": {
+      "front": {
+        "name": "Vegeta FB12-021",
+        "type": "Character",
+        "cost": 1,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB12-021.webp?v1"
+      }
+    },
+    "name": "Vegeta FB12-021",
+    "type": "Character",
+    "cost": 1
+  },
+  "FB12-022": {
+    "id": "FB12-022",
+    "face": {
+      "front": {
+        "name": "Vegeta FB12-022",
+        "type": "Character",
+        "cost": 5,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB12-022.webp?v1"
+      }
+    },
+    "name": "Vegeta FB12-022",
+    "type": "Character",
+    "cost": 5
+  },
+  "FB12-023": {
+    "id": "FB12-023",
+    "face": {
+      "front": {
+        "name": "Vegeta FB12-023",
+        "type": "Character",
+        "cost": 7,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB12-023.webp?v1"
+      }
+    },
+    "name": "Vegeta FB12-023",
+    "type": "Character",
+    "cost": 7
+  },
+  "FB12-024": {
+    "id": "FB12-024",
+    "face": {
+      "front": {
+        "name": "Another Blue Warrior",
+        "type": "Extra",
+        "cost": 3,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB12-024.webp?v1"
+      }
+    },
+    "name": "Another Blue Warrior",
+    "type": "Extra",
+    "cost": 3
+  },
+  "FB12-025": {
+    "id": "FB12-025",
+    "face": {
+      "front": {
+        "name": "Son Goku FB12-025",
+        "type": "Leader",
+        "cost": 0,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB12-025_f.webp"
+      },
+      "back": {
+        "name": "Son Goku FB12-025",
+        "type": "Leader",
+        "cost": 0,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB12-025_b.webp"
+      }
+    },
+    "name": "Son Goku FB12-025",
+    "type": "Leader",
+    "cost": 0
+  },
+  "FB12-026": {
+    "id": "FB12-026",
+    "face": {
+      "front": {
+        "name": "Gotenks FB12-026",
+        "type": "Character",
+        "cost": 4,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB12-026.webp?v1"
+      }
+    },
+    "name": "Gotenks FB12-026",
+    "type": "Character",
+    "cost": 4
+  },
+  "FB12-027": {
+    "id": "FB12-027",
+    "face": {
+      "front": {
+        "name": "Gotenks FB12-027",
+        "type": "Character",
+        "cost": 4,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB12-027.webp?v1"
+      }
+    },
+    "name": "Gotenks FB12-027",
+    "type": "Character",
+    "cost": 4
+  },
+  "FB12-028": {
+    "id": "FB12-028",
+    "face": {
+      "front": {
+        "name": "Son Goku FB12-028",
+        "type": "Character",
+        "cost": 1,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB12-028.webp?v1"
+      }
+    },
+    "name": "Son Goku FB12-028",
+    "type": "Character",
+    "cost": 1
+  },
+  "FB12-029": {
+    "id": "FB12-029",
+    "face": {
+      "front": {
+        "name": "Son Goku FB12-029",
+        "type": "Character",
+        "cost": 1,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB12-029.webp?v1"
+      }
+    },
+    "name": "Son Goku FB12-029",
+    "type": "Character",
+    "cost": 1
+  },
+  "FB12-030": {
+    "id": "FB12-030",
+    "face": {
+      "front": {
+        "name": "Son Goku FB12-030",
+        "type": "Character",
+        "cost": 4,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB12-030.webp?v1"
+      }
+    },
+    "name": "Son Goku FB12-030",
+    "type": "Character",
+    "cost": 4
+  },
+  "FB12-031": {
+    "id": "FB12-031",
+    "face": {
+      "front": {
+        "name": "Son Goku FB12-031",
+        "type": "Character",
+        "cost": 1,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB12-031.webp?v1"
+      }
+    },
+    "name": "Son Goku FB12-031",
+    "type": "Character",
+    "cost": 1
+  },
+  "FB12-032": {
+    "id": "FB12-032",
+    "face": {
+      "front": {
+        "name": "Son Goku FB12-032",
+        "type": "Character",
+        "cost": 4,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB12-032.webp?v1"
+      }
+    },
+    "name": "Son Goku FB12-032",
+    "type": "Character",
+    "cost": 4
+  },
+  "FB12-033": {
+    "id": "FB12-033",
+    "face": {
+      "front": {
+        "name": "Son Goku FB12-033",
+        "type": "Character",
+        "cost": 7,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB12-033.webp?v1"
+      }
+    },
+    "name": "Son Goku FB12-033",
+    "type": "Character",
+    "cost": 7
+  },
+  "FB12-034": {
+    "id": "FB12-034",
+    "face": {
+      "front": {
+        "name": "Son Goku FB12-034",
+        "type": "Character",
+        "cost": 1,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB12-034.webp?v1"
+      }
+    },
+    "name": "Son Goku FB12-034",
+    "type": "Character",
+    "cost": 1
+  },
+  "FB12-035": {
+    "id": "FB12-035",
+    "face": {
+      "front": {
+        "name": "Son Goten/Trunks : Youth FB12-035",
+        "type": "Character",
+        "cost": 1,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB12-035.webp?v1"
+      }
+    },
+    "name": "Son Goten/Trunks : Youth FB12-035",
+    "type": "Character",
+    "cost": 1
+  },
+  "FB12-036": {
+    "id": "FB12-036",
+    "face": {
+      "front": {
+        "name": "Son Goten/Trunks : Youth FB12-036",
+        "type": "Character",
+        "cost": 2,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB12-036.webp?v1"
+      }
+    },
+    "name": "Son Goten/Trunks : Youth FB12-036",
+    "type": "Character",
+    "cost": 2
+  },
+  "FB12-037": {
+    "id": "FB12-037",
+    "face": {
+      "front": {
+        "name": "Son Gohan : Adolescence FB12-037",
+        "type": "Character",
+        "cost": 1,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB12-037.webp?v1"
+      }
+    },
+    "name": "Son Gohan : Adolescence FB12-037",
+    "type": "Character",
+    "cost": 1
+  },
+  "FB12-038": {
+    "id": "FB12-038",
+    "face": {
+      "front": {
+        "name": "Son Gohan : Adolescence FB12-038",
+        "type": "Character",
+        "cost": 2,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB12-038.webp?v1"
+      }
+    },
+    "name": "Son Gohan : Adolescence FB12-038",
+    "type": "Character",
+    "cost": 2
+  },
+  "FB12-039": {
+    "id": "FB12-039",
+    "face": {
+      "front": {
+        "name": "Chi-Chi FB12-039",
+        "type": "Character",
+        "cost": 1,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB12-039.webp?v1"
+      }
+    },
+    "name": "Chi-Chi FB12-039",
+    "type": "Character",
+    "cost": 1
+  },
+  "FB12-040": {
+    "id": "FB12-040",
+    "face": {
+      "front": {
+        "name": "Videl FB12-040",
+        "type": "Character",
+        "cost": 2,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB12-040.webp?v1"
+      }
+    },
+    "name": "Videl FB12-040",
+    "type": "Character",
+    "cost": 2
+  },
+  "FB12-041": {
+    "id": "FB12-041",
+    "face": {
+      "front": {
+        "name": "Videl FB12-041",
+        "type": "Character",
+        "cost": 1,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB12-041.webp?v1"
+      }
+    },
+    "name": "Videl FB12-041",
+    "type": "Character",
+    "cost": 1
+  },
+  "FB12-042": {
+    "id": "FB12-042",
+    "face": {
+      "front": {
+        "name": "Bulma FB12-042",
+        "type": "Character",
+        "cost": 1,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB12-042.webp?v1"
+      }
+    },
+    "name": "Bulma FB12-042",
+    "type": "Character",
+    "cost": 1
+  },
+  "FB12-043": {
+    "id": "FB12-043",
+    "face": {
+      "front": {
+        "name": "Vegeta FB12-043",
+        "type": "Character",
+        "cost": 3,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB12-043.webp?v1"
+      }
+    },
+    "name": "Vegeta FB12-043",
+    "type": "Character",
+    "cost": 3
+  },
+  "FB12-044": {
+    "id": "FB12-044",
+    "face": {
+      "front": {
+        "name": "Vegeta FB12-044",
+        "type": "Character",
+        "cost": 2,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB12-044.webp?v1"
+      }
+    },
+    "name": "Vegeta FB12-044",
+    "type": "Character",
+    "cost": 2
+  },
+  "FB12-045": {
+    "id": "FB12-045",
+    "face": {
+      "front": {
+        "name": "Vegeta FB12-045",
+        "type": "Character",
+        "cost": 2,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB12-045.webp?v1"
+      }
+    },
+    "name": "Vegeta FB12-045",
+    "type": "Character",
+    "cost": 2
+  },
+  "FB12-046": {
+    "id": "FB12-046",
+    "face": {
+      "front": {
+        "name": "Vegeta FB12-046",
+        "type": "Character",
+        "cost": 1,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB12-046.webp?v1"
+      }
+    },
+    "name": "Vegeta FB12-046",
+    "type": "Character",
+    "cost": 1
+  },
+  "FB12-047": {
+    "id": "FB12-047",
+    "face": {
+      "front": {
+        "name": "Vegito FB12-047",
+        "type": "Character",
+        "cost": 5,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB12-047.webp?v1"
+      }
+    },
+    "name": "Vegito FB12-047",
+    "type": "Character",
+    "cost": 5
+  },
+  "FB12-048": {
+    "id": "FB12-048",
+    "face": {
+      "front": {
+        "name": "Legend of the Super Saiyan God",
+        "type": "Extra",
+        "cost": 1,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB12-048.webp?v1"
+      }
+    },
+    "name": "Legend of the Super Saiyan God",
+    "type": "Extra",
+    "cost": 1
+  },
+  "FB12-049": {
+    "id": "FB12-049",
+    "face": {
+      "front": {
+        "name": "Beerus FB12-049",
+        "type": "Leader",
+        "cost": 0,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB12-049_f.webp"
+      },
+      "back": {
+        "name": "Beerus FB12-049",
+        "type": "Leader",
+        "cost": 0,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB12-049_b.webp"
+      }
+    },
+    "name": "Beerus FB12-049",
+    "type": "Leader",
+    "cost": 0
+  },
+  "FB12-050": {
+    "id": "FB12-050",
+    "face": {
+      "front": {
+        "name": "Arack FB12-050",
+        "type": "Character",
+        "cost": 3,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB12-050.webp?v1"
+      }
+    },
+    "name": "Arack FB12-050",
+    "type": "Character",
+    "cost": 3
+  },
+  "FB12-051": {
+    "id": "FB12-051",
+    "face": {
+      "front": {
+        "name": "Iwne FB12-051",
+        "type": "Character",
+        "cost": 2,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB12-051.webp?v1"
+      }
+    },
+    "name": "Iwne FB12-051",
+    "type": "Character",
+    "cost": 2
+  },
+  "FB12-052": {
+    "id": "FB12-052",
+    "face": {
+      "front": {
+        "name": "Whis FB12-052",
+        "type": "Character",
+        "cost": 1,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB12-052.webp?v1"
+      }
+    },
+    "name": "Whis FB12-052",
+    "type": "Character",
+    "cost": 1
+  },
+  "FB12-053": {
+    "id": "FB12-053",
+    "face": {
+      "front": {
+        "name": "Whis FB12-053",
+        "type": "Character",
+        "cost": 2,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB12-053.webp?v1"
+      }
+    },
+    "name": "Whis FB12-053",
+    "type": "Character",
+    "cost": 2
+  },
+  "FB12-054": {
+    "id": "FB12-054",
+    "face": {
+      "front": {
+        "name": "Quitela FB12-054",
+        "type": "Character",
+        "cost": 1,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB12-054.webp?v1"
+      }
+    },
+    "name": "Quitela FB12-054",
+    "type": "Character",
+    "cost": 1
+  },
+  "FB12-055": {
+    "id": "FB12-055",
+    "face": {
+      "front": {
+        "name": "Geene FB12-055",
+        "type": "Character",
+        "cost": 1,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB12-055.webp?v1"
+      }
+    },
+    "name": "Geene FB12-055",
+    "type": "Character",
+    "cost": 1
+  },
+  "FB12-056": {
+    "id": "FB12-056",
+    "face": {
+      "front": {
+        "name": "Shenron FB12-056",
+        "type": "Character",
+        "cost": 5,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB12-056.webp?v1"
+      }
+    },
+    "name": "Shenron FB12-056",
+    "type": "Character",
+    "cost": 5
+  },
+  "FB12-057": {
+    "id": "FB12-057",
+    "face": {
+      "front": {
+        "name": "Sidra FB12-057",
+        "type": "Character",
+        "cost": 4,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB12-057.webp?v1"
+      }
+    },
+    "name": "Sidra FB12-057",
+    "type": "Character",
+    "cost": 4
+  },
+  "FB12-058": {
+    "id": "FB12-058",
+    "face": {
+      "front": {
+        "name": "Champa FB12-058",
+        "type": "Character",
+        "cost": 2,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB12-058.webp?v1"
+      }
+    },
+    "name": "Champa FB12-058",
+    "type": "Character",
+    "cost": 2
+  },
+  "FB12-059": {
+    "id": "FB12-059",
+    "face": {
+      "front": {
+        "name": "Beerus FB12-059",
+        "type": "Character",
+        "cost": 1,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB12-059.webp?v1"
+      }
+    },
+    "name": "Beerus FB12-059",
+    "type": "Character",
+    "cost": 1
+  },
+  "FB12-060": {
+    "id": "FB12-060",
+    "face": {
+      "front": {
+        "name": "Beerus FB12-060",
+        "type": "Character",
+        "cost": 2,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB12-060.webp?v1"
+      }
+    },
+    "name": "Beerus FB12-060",
+    "type": "Character",
+    "cost": 2
+  },
+  "FB12-061": {
+    "id": "FB12-061",
+    "face": {
+      "front": {
+        "name": "Beerus FB12-061",
+        "type": "Character",
+        "cost": 7,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB12-061.webp?v1"
+      }
+    },
+    "name": "Beerus FB12-061",
+    "type": "Character",
+    "cost": 7
+  },
+  "FB12-062": {
+    "id": "FB12-062",
+    "face": {
+      "front": {
+        "name": "Beerus FB12-062",
+        "type": "Character",
+        "cost": 3,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB12-062.webp?v1"
+      }
+    },
+    "name": "Beerus FB12-062",
+    "type": "Character",
+    "cost": 3
+  },
+  "FB12-063": {
+    "id": "FB12-063",
+    "face": {
+      "front": {
+        "name": "Beerus FB12-063",
+        "type": "Character",
+        "cost": 4,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB12-063.webp?v1"
+      }
+    },
+    "name": "Beerus FB12-063",
+    "type": "Character",
+    "cost": 4
+  },
+  "FB12-064": {
+    "id": "FB12-064",
+    "face": {
+      "front": {
+        "name": "Belmond FB12-064",
+        "type": "Character",
+        "cost": 5,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB12-064.webp?v1"
+      }
+    },
+    "name": "Belmond FB12-064",
+    "type": "Character",
+    "cost": 5
+  },
+  "FB12-065": {
+    "id": "FB12-065",
+    "face": {
+      "front": {
+        "name": "Heles FB12-065",
+        "type": "Character",
+        "cost": 2,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB12-065.webp?v1"
+      }
+    },
+    "name": "Heles FB12-065",
+    "type": "Character",
+    "cost": 2
+  },
+  "FB12-066": {
+    "id": "FB12-066",
+    "face": {
+      "front": {
+        "name": "Majin Buu : Evil FB12-066",
+        "type": "Character",
+        "cost": 2,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB12-066.webp?v1"
+      }
+    },
+    "name": "Majin Buu : Evil FB12-066",
+    "type": "Character",
+    "cost": 2
+  },
+  "FB12-067": {
+    "id": "FB12-067",
+    "face": {
+      "front": {
+        "name": "Majin Buu : Evil FB12-067",
+        "type": "Character",
+        "cost": 4,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB12-067.webp?v1"
+      }
+    },
+    "name": "Majin Buu : Evil FB12-067",
+    "type": "Character",
+    "cost": 4
+  },
+  "FB12-068": {
+    "id": "FB12-068",
+    "face": {
+      "front": {
+        "name": "Majin Buu : Kid FB12-068",
+        "type": "Character",
+        "cost": 6,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB12-068.webp?v1"
+      }
+    },
+    "name": "Majin Buu : Kid FB12-068",
+    "type": "Character",
+    "cost": 6
+  },
+  "FB12-069": {
+    "id": "FB12-069",
+    "face": {
+      "front": {
+        "name": "Mosco FB12-069",
+        "type": "Character",
+        "cost": 3,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB12-069.webp?v1"
+      }
+    },
+    "name": "Mosco FB12-069",
+    "type": "Character",
+    "cost": 3
+  },
+  "FB12-070": {
+    "id": "FB12-070",
+    "face": {
+      "front": {
+        "name": "Rumsshi FB12-070",
+        "type": "Character",
+        "cost": 2,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB12-070.webp?v1"
+      }
+    },
+    "name": "Rumsshi FB12-070",
+    "type": "Character",
+    "cost": 2
+  },
+  "FB12-071": {
+    "id": "FB12-071",
+    "face": {
+      "front": {
+        "name": "Liquiir FB12-071",
+        "type": "Character",
+        "cost": 4,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB12-071.webp?v1"
+      }
+    },
+    "name": "Liquiir FB12-071",
+    "type": "Character",
+    "cost": 4
+  },
+  "FB12-072": {
+    "id": "FB12-072",
+    "face": {
+      "front": {
+        "name": "God of Destruction's Judgement",
+        "type": "Extra",
+        "cost": 3,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB12-072.webp?v1"
+      }
+    },
+    "name": "God of Destruction's Judgement",
+    "type": "Extra",
+    "cost": 3
+  },
+  "FB12-073": {
+    "id": "FB12-073",
+    "face": {
+      "front": {
+        "name": "Whis FB12-073",
+        "type": "Leader",
+        "cost": 0,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB12-073_f.webp"
+      },
+      "back": {
+        "name": "Whis FB12-073",
+        "type": "Leader",
+        "cost": 0,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB12-073_b.webp"
+      }
+    },
+    "name": "Whis FB12-073",
+    "type": "Leader",
+    "cost": 0
+  },
+  "FB12-074": {
+    "id": "FB12-074",
+    "face": {
+      "front": {
+        "name": "Awamo FB12-074",
+        "type": "Character",
+        "cost": 1,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB12-074.webp?v1"
+      }
+    },
+    "name": "Awamo FB12-074",
+    "type": "Character",
+    "cost": 1
+  },
+  "FB12-075": {
+    "id": "FB12-075",
+    "face": {
+      "front": {
+        "name": "Vados FB12-075",
+        "type": "Character",
+        "cost": 1,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB12-075.webp?v1"
+      }
+    },
+    "name": "Vados FB12-075",
+    "type": "Character",
+    "cost": 1
+  },
+  "FB12-076": {
+    "id": "FB12-076",
+    "face": {
+      "front": {
+        "name": "Whis FB12-076",
+        "type": "Character",
+        "cost": 5,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB12-076.webp?v1"
+      }
+    },
+    "name": "Whis FB12-076",
+    "type": "Character",
+    "cost": 5
+  },
+  "FB12-077": {
+    "id": "FB12-077",
+    "face": {
+      "front": {
+        "name": "Whis FB12-077",
+        "type": "Character",
+        "cost": 2,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB12-077.webp?v1"
+      }
+    },
+    "name": "Whis FB12-077",
+    "type": "Character",
+    "cost": 2
+  },
+  "FB12-078": {
+    "id": "FB12-078",
+    "face": {
+      "front": {
+        "name": "Kampari FB12-078",
+        "type": "Character",
+        "cost": 3,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB12-078.webp?v1"
+      }
+    },
+    "name": "Kampari FB12-078",
+    "type": "Character",
+    "cost": 3
+  },
+  "FB12-079": {
+    "id": "FB12-079",
+    "face": {
+      "front": {
+        "name": "Cucatail FB12-079",
+        "type": "Character",
+        "cost": 2,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB12-079.webp?v1"
+      }
+    },
+    "name": "Cucatail FB12-079",
+    "type": "Character",
+    "cost": 2
+  },
+  "FB12-080": {
+    "id": "FB12-080",
+    "face": {
+      "front": {
+        "name": "Kusu FB12-080",
+        "type": "Character",
+        "cost": 7,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB12-080.webp?v1"
+      }
+    },
+    "name": "Kusu FB12-080",
+    "type": "Character",
+    "cost": 7
+  },
+  "FB12-081": {
+    "id": "FB12-081",
+    "face": {
+      "front": {
+        "name": "Conic FB12-081",
+        "type": "Character",
+        "cost": 2,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB12-081.webp?v1"
+      }
+    },
+    "name": "Conic FB12-081",
+    "type": "Character",
+    "cost": 2
+  },
+  "FB12-082": {
+    "id": "FB12-082",
+    "face": {
+      "front": {
+        "name": "Korun FB12-082",
+        "type": "Character",
+        "cost": 1,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB12-082.webp?v1"
+      }
+    },
+    "name": "Korun FB12-082",
+    "type": "Character",
+    "cost": 1
+  },
+  "FB12-083": {
+    "id": "FB12-083",
+    "face": {
+      "front": {
+        "name": "Sawar FB12-083",
+        "type": "Character",
+        "cost": 3,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB12-083.webp?v1"
+      }
+    },
+    "name": "Sawar FB12-083",
+    "type": "Character",
+    "cost": 3
+  },
+  "FB12-084": {
+    "id": "FB12-084",
+    "face": {
+      "front": {
+        "name": "Son Goku FB12-084",
+        "type": "Character",
+        "cost": 1,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB12-084.webp?v1"
+      }
+    },
+    "name": "Son Goku FB12-084",
+    "type": "Character",
+    "cost": 1
+  },
+  "FB12-085": {
+    "id": "FB12-085",
+    "face": {
+      "front": {
+        "name": "Son Goku/Vegeta FB12-085",
+        "type": "Character",
+        "cost": 4,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB12-085.webp?v1"
+      }
+    },
+    "name": "Son Goku/Vegeta FB12-085",
+    "type": "Character",
+    "cost": 4
+  },
+  "FB12-086": {
+    "id": "FB12-086",
+    "face": {
+      "front": {
+        "name": "Great Priest FB12-086",
+        "type": "Character",
+        "cost": 2,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB12-086.webp?v1"
+      }
+    },
+    "name": "Great Priest FB12-086",
+    "type": "Character",
+    "cost": 2
+  },
+  "FB12-087": {
+    "id": "FB12-087",
+    "face": {
+      "front": {
+        "name": "Paikuhan FB12-087",
+        "type": "Character",
+        "cost": 3,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB12-087.webp?v1"
+      }
+    },
+    "name": "Paikuhan FB12-087",
+    "type": "Character",
+    "cost": 3
+  },
+  "FB12-088": {
+    "id": "FB12-088",
+    "face": {
+      "front": {
+        "name": "Martinne FB12-088",
+        "type": "Character",
+        "cost": 3,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB12-088.webp?v1"
+      }
+    },
+    "name": "Martinne FB12-088",
+    "type": "Character",
+    "cost": 3
+  },
+  "FB12-089": {
+    "id": "FB12-089",
+    "face": {
+      "front": {
+        "name": "Marcarita FB12-089",
+        "type": "Character",
+        "cost": 1,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB12-089.webp?v1"
+      }
+    },
+    "name": "Marcarita FB12-089",
+    "type": "Character",
+    "cost": 1
+  },
+  "FB12-090": {
+    "id": "FB12-090",
+    "face": {
+      "front": {
+        "name": "Mohito FB12-090",
+        "type": "Character",
+        "cost": 3,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB12-090.webp?v1"
+      }
+    },
+    "name": "Mohito FB12-090",
+    "type": "Character",
+    "cost": 3
+  },
+  "FB12-091": {
+    "id": "FB12-091",
+    "face": {
+      "front": {
+        "name": "Oracle Fish FB12-091",
+        "type": "Character",
+        "cost": 1,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB12-091.webp?v1"
+      }
+    },
+    "name": "Oracle Fish FB12-091",
+    "type": "Character",
+    "cost": 1
+  },
+  "FB12-092": {
+    "id": "FB12-092",
+    "face": {
+      "front": {
+        "name": "",
+        "type": "",
+        "cost": 0,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB12-092.webp?v1"
+      }
+    },
+    "name": "",
+    "type": "",
+    "cost": 0
+  },
+  "FB12-093": {
+    "id": "FB12-093",
+    "face": {
+      "front": {
+        "name": "Overwhelming Foresight",
+        "type": "Extra",
+        "cost": 4,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB12-093.webp?v1"
+      }
+    },
+    "name": "Overwhelming Foresight",
+    "type": "Extra",
+    "cost": 4
+  },
+  "FB12-094": {
+    "id": "FB12-094",
+    "face": {
+      "front": {
+        "name": "Travel Between Universes FB12-094",
+        "type": "Character",
+        "cost": 1,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB12-094.webp?v1"
+      }
+    },
+    "name": "Travel Between Universes FB12-094",
+    "type": "Character",
+    "cost": 1
+  },
+  "FB12-095": {
+    "id": "FB12-095",
+    "face": {
+      "front": {
+        "name": "Embodiment of Divine Techniques",
+        "type": "Extra",
+        "cost": 3,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB12-095.webp?v1"
+      }
+    },
+    "name": "Embodiment of Divine Techniques",
+    "type": "Extra",
+    "cost": 3
+  },
+  "FB12-096": {
+    "id": "FB12-096",
+    "face": {
+      "front": {
+        "name": "God of Destruction's Mentor",
+        "type": "Extra",
+        "cost": 2,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB12-096.webp?v1"
+      }
+    },
+    "name": "God of Destruction's Mentor",
+    "type": "Extra",
+    "cost": 2
+  },
+  "FB12-097": {
+    "id": "FB12-097",
+    "face": {
+      "front": {
+        "name": "Sorbet FB12-097",
+        "type": "Leader",
+        "cost": 0,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB12-097_f.webp"
+      },
+      "back": {
+        "name": "Golden Frieza FB12-097",
+        "type": "Leader",
+        "cost": 0,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB12-097_b.webp"
+      }
+    },
+    "name": "Sorbet FB12-097",
+    "type": "Leader",
+    "cost": 0
+  },
+  "FB12-098": {
+    "id": "FB12-098",
+    "face": {
+      "front": {
+        "name": "Golden Frieza FB12-098",
+        "type": "Character",
+        "cost": 6,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB12-098.webp?v1"
+      }
+    },
+    "name": "Golden Frieza FB12-098",
+    "type": "Character",
+    "cost": 6
+  },
+  "FB12-099": {
+    "id": "FB12-099",
+    "face": {
+      "front": {
+        "name": "Golden Frieza FB12-099",
+        "type": "Character",
+        "cost": 6,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB12-099.webp?v1"
+      }
+    },
+    "name": "Golden Frieza FB12-099",
+    "type": "Character",
+    "cost": 6
+  },
+  "FB12-100": {
+    "id": "FB12-100",
+    "face": {
+      "front": {
+        "name": "",
+        "type": "",
+        "cost": 0,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB12-100.webp?v1"
+      }
+    },
+    "name": "",
+    "type": "",
+    "cost": 0
+  },
+  "FB12-101": {
+    "id": "FB12-101",
+    "face": {
+      "front": {
+        "name": "Shisami FB12-101",
+        "type": "Character",
+        "cost": 1,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB12-101.webp?v1"
+      }
+    },
+    "name": "Shisami FB12-101",
+    "type": "Character",
+    "cost": 1
+  },
+  "FB12-102": {
+    "id": "FB12-102",
+    "face": {
+      "front": {
+        "name": "",
+        "type": "",
+        "cost": 0,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB12-102.webp?v1"
+      }
+    },
+    "name": "",
+    "type": "",
+    "cost": 0
+  },
+  "FB12-103": {
+    "id": "FB12-103",
+    "face": {
+      "front": {
+        "name": "",
+        "type": "",
+        "cost": 0,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB12-103.webp?v1"
+      }
+    },
+    "name": "",
+    "type": "",
+    "cost": 0
+  },
+  "FB12-104": {
+    "id": "FB12-104",
+    "face": {
+      "front": {
+        "name": "Sorbet FB12-104",
+        "type": "Character",
+        "cost": 1,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB12-104.webp?v1"
+      }
+    },
+    "name": "Sorbet FB12-104",
+    "type": "Character",
+    "cost": 1
+  },
+  "FB12-105": {
+    "id": "FB12-105",
+    "face": {
+      "front": {
+        "name": "Sorbet FB12-105",
+        "type": "Character",
+        "cost": 7,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB12-105.webp?v1"
+      }
+    },
+    "name": "Sorbet FB12-105",
+    "type": "Character",
+    "cost": 7
+  },
+  "FB12-106": {
+    "id": "FB12-106",
+    "face": {
+      "front": {
+        "name": "",
+        "type": "",
+        "cost": 0,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB12-106.webp?v1"
+      }
+    },
+    "name": "",
+    "type": "",
+    "cost": 0
+  },
+  "FB12-107": {
+    "id": "FB12-107",
+    "face": {
+      "front": {
+        "name": "",
+        "type": "",
+        "cost": 0,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB12-107.webp?v1"
+      }
+    },
+    "name": "",
+    "type": "",
+    "cost": 0
+  },
+  "FB12-108": {
+    "id": "FB12-108",
+    "face": {
+      "front": {
+        "name": "Trunks : Youth FB12-108",
+        "type": "Character",
+        "cost": 1,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB12-108.webp?v1"
+      }
+    },
+    "name": "Trunks : Youth FB12-108",
+    "type": "Character",
+    "cost": 1
+  },
+  "FB12-109": {
+    "id": "FB12-109",
+    "face": {
+      "front": {
+        "name": "Babidi FB12-109",
+        "type": "Character",
+        "cost": 1,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB12-109.webp?v1"
+      }
+    },
+    "name": "Babidi FB12-109",
+    "type": "Character",
+    "cost": 1
+  },
+  "FB12-110": {
+    "id": "FB12-110",
+    "face": {
+      "front": {
+        "name": "Pilaf/Shu/Mai FB12-110",
+        "type": "Character",
+        "cost": 1,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB12-110.webp?v1"
+      }
+    },
+    "name": "Pilaf/Shu/Mai FB12-110",
+    "type": "Character",
+    "cost": 1
+  },
+  "FB12-111": {
+    "id": "FB12-111",
+    "face": {
+      "front": {
+        "name": "Frieza FB12-111",
+        "type": "Character",
+        "cost": 1,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB12-111.webp?v1"
+      }
+    },
+    "name": "Frieza FB12-111",
+    "type": "Character",
+    "cost": 1
+  },
+  "FB12-112": {
+    "id": "FB12-112",
+    "face": {
+      "front": {
+        "name": "",
+        "type": "",
+        "cost": 0,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB12-112.webp?v1"
+      }
+    },
+    "name": "",
+    "type": "",
+    "cost": 0
+  },
+  "FB12-113": {
+    "id": "FB12-113",
+    "face": {
+      "front": {
+        "name": "Frieza FB12-113",
+        "type": "Character",
+        "cost": 1,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB12-113.webp?v1"
+      }
+    },
+    "name": "Frieza FB12-113",
+    "type": "Character",
+    "cost": 1
+  },
+  "FB12-114": {
+    "id": "FB12-114",
+    "face": {
+      "front": {
+        "name": "Frieza FB12-114",
+        "type": "Character",
+        "cost": 1,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB12-114.webp?v1"
+      }
+    },
+    "name": "Frieza FB12-114",
+    "type": "Character",
+    "cost": 1
+  },
+  "FB12-115": {
+    "id": "FB12-115",
+    "face": {
+      "front": {
+        "name": "Frieza FB12-115",
+        "type": "Character",
+        "cost": 5,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB12-115.webp?v1"
+      }
+    },
+    "name": "Frieza FB12-115",
+    "type": "Character",
+    "cost": 5
+  },
+  "FB12-116": {
+    "id": "FB12-116",
+    "face": {
+      "front": {
+        "name": "Frieza FB12-116",
+        "type": "Character",
+        "cost": 5,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB12-116.webp?v1"
+      }
+    },
+    "name": "Frieza FB12-116",
+    "type": "Character",
+    "cost": 5
+  },
+  "FB12-117": {
+    "id": "FB12-117",
+    "face": {
+      "front": {
+        "name": "Frieza FB12-117",
+        "type": "Character",
+        "cost": 5,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB12-117.webp?v1"
+      }
+    },
+    "name": "Frieza FB12-117",
+    "type": "Character",
+    "cost": 5
+  },
+  "FB12-118": {
+    "id": "FB12-118",
+    "face": {
+      "front": {
+        "name": "Vegeta FB12-118",
+        "type": "Character",
+        "cost": 2,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB12-118.webp?v1"
+      }
+    },
+    "name": "Vegeta FB12-118",
+    "type": "Character",
+    "cost": 2
+  },
+  "FB12-119": {
+    "id": "FB12-119",
+    "face": {
+      "front": {
+        "name": "Dragon Ball FB12-119",
+        "type": "Character",
+        "cost": 0,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB12-119.webp?v1"
+      }
+    },
+    "name": "Dragon Ball FB12-119",
+    "type": "Character",
+    "cost": 0
+  },
+  "FB12-120": {
+    "id": "FB12-120",
+    "face": {
+      "front": {
+        "name": "",
+        "type": "",
+        "cost": 0,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB12-120.webp?v1"
+      }
+    },
+    "name": "",
+    "type": "",
+    "cost": 0
+  },
+  "FB12-121": {
+    "id": "FB12-121",
+    "face": {
+      "front": {
+        "name": "Vegeta FB12-121",
+        "type": "Character",
+        "cost": 5,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB12-121.webp?v1"
+      }
+    },
+    "name": "Vegeta FB12-121",
+    "type": "Character",
+    "cost": 5
+  },
+  "FB12-122": {
+    "id": "FB12-122",
+    "face": {
+      "front": {
+        "name": "Son Goku FB12-122",
+        "type": "Character",
+        "cost": 6,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB12-122.webp?v1"
+      }
+    },
+    "name": "Son Goku FB12-122",
+    "type": "Character",
+    "cost": 6
+  },
+  "FB12-123": {
+    "id": "FB12-123",
+    "face": {
+      "front": {
+        "name": "Beerus FB12-123",
+        "type": "Character",
+        "cost": 10,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB12-123.webp?v1"
+      }
+    },
+    "name": "Beerus FB12-123",
+    "type": "Character",
+    "cost": 10
+  },
+  "FP-108": {
+    "id": "FP-108",
+    "face": {
+      "front": {
+        "name": "Vegeta FP-108",
+        "type": "Character",
+        "cost": 1,
+        "image": "https://www.dbs-cardgame.com/fw/bccard/en/news/2026/11/25/Rsh1ZAgoKZJWbEmQ/EN_FW_FP-108_Battle_PR_dummy.webp"
+      }
+    },
+    "name": "Vegeta FP-108",
+    "type": "Character",
+    "cost": 1
+  },
+  "FP-109": {
+    "id": "FP-109",
+    "face": {
+      "front": {
+        "name": "Son Goku FP-109",
+        "type": "Character",
+        "cost": 4,
+        "image": "https://www.dbs-cardgame.com/fw/bccard/en/news/2026/11/25/9OHOnkAU56kX2C76/EN_FW_FP-109_Battle_PR_dummy.webp"
+      }
+    },
+    "name": "Son Goku FP-109",
+    "type": "Character",
+    "cost": 4
+  },
+  "FP-110": {
+    "id": "FP-110",
+    "face": {
+      "front": {
+        "name": "Beerus FP-110",
+        "type": "Character",
+        "cost": 3,
+        "image": "https://www.dbs-cardgame.com/fw/bccard/en/news/2026/11/25/yEBZnLhhBBYCV5aa/EN_FW_FP-110_Battle_PR_dummy.webp"
+      }
+    },
+    "name": "Beerus FP-110",
+    "type": "Character",
+    "cost": 3
+  },
+  "FP-111": {
+    "id": "FP-111",
+    "face": {
+      "front": {
+        "name": "Angel's Teachings FP-111",
+        "type": "Extra",
+        "cost": 0,
+        "image": "https://www.dbs-cardgame.com/fw/bccard/en/news/2026/11/25/0EzgSXMGEBPY3zO7/EN_FW_FP-111_Extra_PR_dummy.webp"
+      }
+    },
+    "name": "Angel's Teachings FP-111",
+    "type": "Extra",
+    "cost": 0
+  },
+  "FP-112": {
+    "id": "FP-112",
+    "face": {
+      "front": {
+        "name": "Frieza FP-112",
+        "type": "Character",
+        "cost": 5,
+        "image": "https://www.dbs-cardgame.com/fw/bccard/en/news/2026/11/25/wYVUyr196S2OTFxF/EN_FW_FP-112_Battle_PR_dummy.webp"
+      }
+    },
+    "name": "Frieza FP-112",
+    "type": "Character",
+    "cost": 5
   }
 }
