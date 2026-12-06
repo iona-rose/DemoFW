@@ -14406,5 +14406,1757 @@
     "name": "Gogeta : GT FB09-123",
     "type": "Character",
     "cost": 6
+  },
+  "FB10-001": {
+    "id": "FB10-001",
+    "face": {
+      "front": {
+        "name": "Son Goku FB10-001",
+        "type": "Leader",
+        "cost": 0,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB10-001_f.webp"
+      },
+      "back": {
+        "name": "Son Goku FB10-001",
+        "type": "",
+        "cost": 0,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB10-001_b.webp"
+      }
+    },
+    "name": "Son Goku FB10-001",
+    "type": "Leader",
+    "cost": 0
+  },
+  "FB10-002": {
+    "id": "FB10-002",
+    "face": {
+      "front": {
+        "name": "Upa FB10-002",
+        "type": "Character",
+        "cost": 2,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB10-002.webp?v1"
+      }
+    },
+    "name": "Upa FB10-002",
+    "type": "Character",
+    "cost": 2
+  },
+  "FB10-003": {
+    "id": "FB10-003",
+    "face": {
+      "front": {
+        "name": "King Yemma FB10-003",
+        "type": "Character",
+        "cost": 1,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB10-003.webp?v1"
+      }
+    },
+    "name": "King Yemma FB10-003",
+    "type": "Character",
+    "cost": 1
+  },
+  "FB10-004": {
+    "id": "FB10-004",
+    "face": {
+      "front": {
+        "name": "North Kai FB10-004",
+        "type": "Character",
+        "cost": 1,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB10-004.webp?v1"
+      }
+    },
+    "name": "North Kai FB10-004",
+    "type": "Character",
+    "cost": 1
+  },
+  "FB10-005": {
+    "id": "FB10-005",
+    "face": {
+      "front": {
+        "name": "Krillin FB10-005",
+        "type": "Character",
+        "cost": 2,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB10-005.webp?v1"
+      }
+    },
+    "name": "Krillin FB10-005",
+    "type": "Character",
+    "cost": 2
+  },
+  "FB10-006": {
+    "id": "FB10-006",
+    "face": {
+      "front": {
+        "name": "Krillin FB10-006",
+        "type": "Character",
+        "cost": 2,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB10-006.webp?v1"
+      }
+    },
+    "name": "Krillin FB10-006",
+    "type": "Character",
+    "cost": 2
+  },
+  "FB10-007": {
+    "id": "FB10-007",
+    "face": {
+      "front": {
+        "name": "Android 8 FB10-007",
+        "type": "Character",
+        "cost": 1,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB10-007.webp?v1"
+      }
+    },
+    "name": "Android 8 FB10-007",
+    "type": "Character",
+    "cost": 1
+  },
+  "FB10-008": {
+    "id": "FB10-008",
+    "face": {
+      "front": {
+        "name": "Android 17 FB10-008",
+        "type": "Character",
+        "cost": 3,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB10-008.webp?v1"
+      }
+    },
+    "name": "Android 17 FB10-008",
+    "type": "Character",
+    "cost": 3
+  },
+  "FB10-009": {
+    "id": "FB10-009",
+    "face": {
+      "front": {
+        "name": "Suno FB10-009",
+        "type": "Character",
+        "cost": 2,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB10-009.webp?v1"
+      }
+    },
+    "name": "Suno FB10-009",
+    "type": "Character",
+    "cost": 2
+  },
+  "FB10-010": {
+    "id": "FB10-010",
+    "face": {
+      "front": {
+        "name": "Son Goku FB10-010",
+        "type": "Character",
+        "cost": 3,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB10-010.webp?v1"
+      }
+    },
+    "name": "Son Goku FB10-010",
+    "type": "Character",
+    "cost": 3
+  },
+  "FB10-011": {
+    "id": "FB10-011",
+    "face": {
+      "front": {
+        "name": "Son Goku FB10-011",
+        "type": "Character",
+        "cost": 2,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB10-011.webp?v1"
+      }
+    },
+    "name": "Son Goku FB10-011",
+    "type": "Character",
+    "cost": 2
+  },
+  "FB10-012": {
+    "id": "FB10-012",
+    "face": {
+      "front": {
+        "name": "Son Goku : BR FB10-012",
+        "type": "Character",
+        "cost": 2,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB10-012.webp?v1"
+      }
+    },
+    "name": "Son Goku : BR FB10-012",
+    "type": "Character",
+    "cost": 2
+  },
+  "FB10-013": {
+    "id": "FB10-013",
+    "face": {
+      "front": {
+        "name": "Son Gohan : Youth FB10-013",
+        "type": "Character",
+        "cost": 7,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB10-013.webp?v1"
+      }
+    },
+    "name": "Son Gohan : Youth FB10-013",
+    "type": "Character",
+    "cost": 7
+  },
+  "FB10-014": {
+    "id": "FB10-014",
+    "face": {
+      "front": {
+        "name": "Everyone on Earth FB10-014",
+        "type": "Character",
+        "cost": 2,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB10-014.webp?v1"
+      }
+    },
+    "name": "Everyone on Earth FB10-014",
+    "type": "Character",
+    "cost": 2
+  },
+  "FB10-015": {
+    "id": "FB10-015",
+    "face": {
+      "front": {
+        "name": "Dende FB10-015",
+        "type": "Character",
+        "cost": 2,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB10-015.webp?v1"
+      }
+    },
+    "name": "Dende FB10-015",
+    "type": "Character",
+    "cost": 2
+  },
+  "FB10-016": {
+    "id": "FB10-016",
+    "face": {
+      "front": {
+        "name": "Vegeta FB10-016",
+        "type": "Character",
+        "cost": 1,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB10-016.webp?v1"
+      }
+    },
+    "name": "Vegeta FB10-016",
+    "type": "Character",
+    "cost": 1
+  },
+  "FB10-017": {
+    "id": "FB10-017",
+    "face": {
+      "front": {
+        "name": "Vegeta : BR FB10-017",
+        "type": "Character",
+        "cost": 2,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB10-017.webp?v1"
+      }
+    },
+    "name": "Vegeta : BR FB10-017",
+    "type": "Character",
+    "cost": 2
+  },
+  "FB10-018": {
+    "id": "FB10-018",
+    "face": {
+      "front": {
+        "name": "Bora FB10-018",
+        "type": "Character",
+        "cost": 2,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB10-018.webp?v1"
+      }
+    },
+    "name": "Bora FB10-018",
+    "type": "Character",
+    "cost": 2
+  },
+  "FB10-019": {
+    "id": "FB10-019",
+    "face": {
+      "front": {
+        "name": "Majin Buu : Good FB10-019",
+        "type": "Character",
+        "cost": 3,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB10-019.webp?v1"
+      }
+    },
+    "name": "Majin Buu : Good FB10-019",
+    "type": "Character",
+    "cost": 3
+  },
+  "FB10-020": {
+    "id": "FB10-020",
+    "face": {
+      "front": {
+        "name": "Hercule FB10-020",
+        "type": "Character",
+        "cost": 3,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB10-020.webp?v1"
+      }
+    },
+    "name": "Hercule FB10-020",
+    "type": "Character",
+    "cost": 3
+  },
+  "FB10-021": {
+    "id": "FB10-021",
+    "face": {
+      "front": {
+        "name": "Hercule FB10-021",
+        "type": "Character",
+        "cost": 3,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB10-021.webp?v1"
+      }
+    },
+    "name": "Hercule FB10-021",
+    "type": "Character",
+    "cost": 3
+  },
+  "FB10-022": {
+    "id": "FB10-022",
+    "face": {
+      "front": {
+        "name": "The Savior's Roar",
+        "type": "Extra",
+        "cost": 1,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB10-022.webp?v1"
+      }
+    },
+    "name": "The Savior's Roar",
+    "type": "Extra",
+    "cost": 1
+  },
+  "FB10-023": {
+    "id": "FB10-023",
+    "face": {
+      "front": {
+        "name": "Thanks, Dragon Ball!!!",
+        "type": "Extra",
+        "cost": 1,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB10-023.webp?v1"
+      }
+    },
+    "name": "Thanks, Dragon Ball!!!",
+    "type": "Extra",
+    "cost": 1
+  },
+  "FB10-024": {
+    "id": "FB10-024",
+    "face": {
+      "front": {
+        "name": "Super Genki-Dama",
+        "type": "Extra",
+        "cost": 1,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB10-024.webp?v1"
+      }
+    },
+    "name": "Super Genki-Dama",
+    "type": "Extra",
+    "cost": 1
+  },
+  "FB10-025": {
+    "id": "FB10-025",
+    "face": {
+      "front": {
+        "name": "Vegito FB10-025",
+        "type": "Leader",
+        "cost": 0,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB10-025_f.webp"
+      },
+      "back": {
+        "name": "Vegito FB10-025",
+        "type": "Leader",
+        "cost": 0,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB10-025_b.webp"
+      }
+    },
+    "name": "Vegito FB10-025",
+    "type": "Leader",
+    "cost": 0
+  },
+  "FB10-026": {
+    "id": "FB10-026",
+    "face": {
+      "front": {
+        "name": "Syn Shenron FB10-026",
+        "type": "Character",
+        "cost": 5,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB10-026.webp?v1"
+      }
+    },
+    "name": "Syn Shenron FB10-026",
+    "type": "Character",
+    "cost": 5
+  },
+  "FB10-027": {
+    "id": "FB10-027",
+    "face": {
+      "front": {
+        "name": "Gowasu FB10-027",
+        "type": "Character",
+        "cost": 1,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB10-027.webp?v1"
+      }
+    },
+    "name": "Gowasu FB10-027",
+    "type": "Character",
+    "cost": 1
+  },
+  "FB10-028": {
+    "id": "FB10-028",
+    "face": {
+      "front": {
+        "name": "Shin FB10-028",
+        "type": "Character",
+        "cost": 2,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB10-028.webp?v1"
+      }
+    },
+    "name": "Shin FB10-028",
+    "type": "Character",
+    "cost": 2
+  },
+  "FB10-029": {
+    "id": "FB10-029",
+    "face": {
+      "front": {
+        "name": "Omega Shenron FB10-029",
+        "type": "Character",
+        "cost": 7,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB10-029.webp?v1"
+      }
+    },
+    "name": "Omega Shenron FB10-029",
+    "type": "Character",
+    "cost": 7
+  },
+  "FB10-030": {
+    "id": "FB10-030",
+    "face": {
+      "front": {
+        "name": "Son Goku FB10-030",
+        "type": "Character",
+        "cost": 1,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB10-030.webp?v1"
+      }
+    },
+    "name": "Son Goku FB10-030",
+    "type": "Character",
+    "cost": 1
+  },
+  "FB10-031": {
+    "id": "FB10-031",
+    "face": {
+      "front": {
+        "name": "Son Goku FB10-031",
+        "type": "Character",
+        "cost": 1,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB10-031.webp?v1"
+      }
+    },
+    "name": "Son Goku FB10-031",
+    "type": "Character",
+    "cost": 1
+  },
+  "FB10-032": {
+    "id": "FB10-032",
+    "face": {
+      "front": {
+        "name": "Son Goku FB10-032",
+        "type": "Character",
+        "cost": 4,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB10-032.webp?v1"
+      }
+    },
+    "name": "Son Goku FB10-032",
+    "type": "Character",
+    "cost": 4
+  },
+  "FB10-033": {
+    "id": "FB10-033",
+    "face": {
+      "front": {
+        "name": "Trunks : Future FB10-033",
+        "type": "Character",
+        "cost": 1,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB10-033.webp?v1"
+      }
+    },
+    "name": "Trunks : Future FB10-033",
+    "type": "Character",
+    "cost": 1
+  },
+  "FB10-034": {
+    "id": "FB10-034",
+    "face": {
+      "front": {
+        "name": "Trunks : Future FB10-034",
+        "type": "Character",
+        "cost": 3,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB10-034.webp?v1"
+      }
+    },
+    "name": "Trunks : Future FB10-034",
+    "type": "Character",
+    "cost": 3
+  },
+  "FB10-035": {
+    "id": "FB10-035",
+    "face": {
+      "front": {
+        "name": "Trunks : Future FB10-035",
+        "type": "Character",
+        "cost": 4,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB10-035.webp?v1"
+      }
+    },
+    "name": "Trunks : Future FB10-035",
+    "type": "Character",
+    "cost": 4
+  },
+  "FB10-036": {
+    "id": "FB10-036",
+    "face": {
+      "front": {
+        "name": "Bulma FB10-036",
+        "type": "Character",
+        "cost": 1,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB10-036.webp?v1"
+      }
+    },
+    "name": "Bulma FB10-036",
+    "type": "Character",
+    "cost": 1
+  },
+  "FB10-037": {
+    "id": "FB10-037",
+    "face": {
+      "front": {
+        "name": "Vegeta FB10-037",
+        "type": "Character",
+        "cost": 1,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB10-037.webp?v1"
+      }
+    },
+    "name": "Vegeta FB10-037",
+    "type": "Character",
+    "cost": 1
+  },
+  "FB10-038": {
+    "id": "FB10-038",
+    "face": {
+      "front": {
+        "name": "Vegeta FB10-038",
+        "type": "Character",
+        "cost": 1,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB10-038.webp?v1"
+      }
+    },
+    "name": "Vegeta FB10-038",
+    "type": "Character",
+    "cost": 1
+  },
+  "FB10-039": {
+    "id": "FB10-039",
+    "face": {
+      "front": {
+        "name": "Vegeta FB10-039",
+        "type": "Character",
+        "cost": 4,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB10-039.webp?v1"
+      }
+    },
+    "name": "Vegeta FB10-039",
+    "type": "Character",
+    "cost": 4
+  },
+  "FB10-040": {
+    "id": "FB10-040",
+    "face": {
+      "front": {
+        "name": "Vegito FB10-040",
+        "type": "Character",
+        "cost": 5,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB10-040.webp?v1"
+      }
+    },
+    "name": "Vegito FB10-040",
+    "type": "Character",
+    "cost": 5
+  },
+  "FB10-041": {
+    "id": "FB10-041",
+    "face": {
+      "front": {
+        "name": "Vegito FB10-041",
+        "type": "Character",
+        "cost": 7,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB10-041.webp?v1"
+      }
+    },
+    "name": "Vegito FB10-041",
+    "type": "Character",
+    "cost": 7
+  },
+  "FB10-042": {
+    "id": "FB10-042",
+    "face": {
+      "front": {
+        "name": "Mai : Future FB10-042",
+        "type": "Character",
+        "cost": 1,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB10-042.webp?v1"
+      }
+    },
+    "name": "Mai : Future FB10-042",
+    "type": "Character",
+    "cost": 1
+  },
+  "FB10-043": {
+    "id": "FB10-043",
+    "face": {
+      "front": {
+        "name": "Mai Future FB10-043",
+        "type": "Character",
+        "cost": 1,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB10-043.webp?v1"
+      }
+    },
+    "name": "Mai Future FB10-043",
+    "type": "Character",
+    "cost": 1
+  },
+  "FB10-044": {
+    "id": "FB10-044",
+    "face": {
+      "front": {
+        "name": "Saiyan Prince",
+        "type": "Extra",
+        "cost": 2,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB10-044.webp?v1"
+      }
+    },
+    "name": "Saiyan Prince",
+    "type": "Extra",
+    "cost": 2
+  },
+  "FB10-045": {
+    "id": "FB10-045",
+    "face": {
+      "front": {
+        "name": "Final Kamehameha",
+        "type": "Extra",
+        "cost": 4,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB10-045.webp?v1"
+      }
+    },
+    "name": "Final Kamehameha",
+    "type": "Extra",
+    "cost": 4
+  },
+  "FB10-046": {
+    "id": "FB10-046",
+    "face": {
+      "front": {
+        "name": "Vegito Blue's Arrival",
+        "type": "Extra",
+        "cost": 1,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB10-046.webp?v1"
+      }
+    },
+    "name": "Vegito Blue's Arrival",
+    "type": "Extra",
+    "cost": 1
+  },
+  "FB10-047": {
+    "id": "FB10-047",
+    "face": {
+      "front": {
+        "name": "Potara",
+        "type": "Extra",
+        "cost": 1,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB10-047.webp?v1"
+      }
+    },
+    "name": "Potara",
+    "type": "Extra",
+    "cost": 1
+  },
+  "FB10-048": {
+    "id": "FB10-048",
+    "face": {
+      "front": {
+        "name": "Ice Ray",
+        "type": "Extra",
+        "cost": 1,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB10-048.webp?v1"
+      }
+    },
+    "name": "Ice Ray",
+    "type": "Extra",
+    "cost": 1
+  },
+  "FB10-049": {
+    "id": "FB10-049",
+    "face": {
+      "front": {
+        "name": "Son Gohan : Youth/Piccolo FB10-049",
+        "type": "Leader",
+        "cost": 0,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB10-049_f.webp"
+      },
+      "back": {
+        "name": "Son Gohan : Adolescence/Piccolo FB10-049",
+        "type": "Leader",
+        "cost": 0,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB10-049_b.webp"
+      }
+    },
+    "name": "Son Gohan : Youth/Piccolo FB10-049",
+    "type": "Leader",
+    "cost": 0
+  },
+  "FB10-050": {
+    "id": "FB10-050",
+    "face": {
+      "front": {
+        "name": "Son Gohan (Great Ape)",
+        "type": "Character",
+        "cost": 4,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB10-050.webp?v1"
+      }
+    },
+    "name": "Son Gohan (Great Ape)",
+    "type": "Character",
+    "cost": 4
+  },
+  "FB10-051": {
+    "id": "FB10-051",
+    "face": {
+      "front": {
+        "name": "Kami FB10-051",
+        "type": "Character",
+        "cost": 1,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB10-051.webp?v1"
+      }
+    },
+    "name": "Kami FB10-051",
+    "type": "Character",
+    "cost": 1
+  },
+  "FB10-052": {
+    "id": "FB10-052",
+    "face": {
+      "front": {
+        "name": "Son Goku FB10-052",
+        "type": "Character",
+        "cost": 7,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB10-052.webp?v1"
+      }
+    },
+    "name": "Son Goku FB10-052",
+    "type": "Character",
+    "cost": 7
+  },
+  "FB10-053": {
+    "id": "FB10-053",
+    "face": {
+      "front": {
+        "name": "Son Gohan : Childhood FB10-053",
+        "type": "Character",
+        "cost": 2,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB10-053.webp?v1"
+      }
+    },
+    "name": "Son Gohan : Childhood FB10-053",
+    "type": "Character",
+    "cost": 2
+  },
+  "FB10-054": {
+    "id": "FB10-054",
+    "face": {
+      "front": {
+        "name": "Son Gohan : Childhood FB10-054",
+        "type": "Character",
+        "cost": 3,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB10-054.webp?v1"
+      }
+    },
+    "name": "Son Gohan : Childhood FB10-054",
+    "type": "Character",
+    "cost": 3
+  },
+  "FB10-055": {
+    "id": "FB10-055",
+    "face": {
+      "front": {
+        "name": "Son Gohan : Childhood FB10-055",
+        "type": "Character",
+        "cost": 3,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB10-055.webp?v1"
+      }
+    },
+    "name": "Son Gohan : Childhood FB10-055",
+    "type": "Character",
+    "cost": 3
+  },
+  "FB10-056": {
+    "id": "FB10-056",
+    "face": {
+      "front": {
+        "name": "",
+        "type": "",
+        "cost": 0,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB10-056.webp?v1"
+      }
+    },
+    "name": "",
+    "type": "",
+    "cost": 0
+  },
+  "FB10-057": {
+    "id": "FB10-057",
+    "face": {
+      "front": {
+        "name": "",
+        "type": "",
+        "cost": 0,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB10-057.webp?v1"
+      }
+    },
+    "name": "",
+    "type": "",
+    "cost": 0
+  },
+  "FB10-058": {
+    "id": "FB10-058",
+    "face": {
+      "front": {
+        "name": "",
+        "type": "",
+        "cost": 0,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB10-058.webp?v1"
+      }
+    },
+    "name": "",
+    "type": "",
+    "cost": 0
+  },
+  "FB10-059": {
+    "id": "FB10-059",
+    "face": {
+      "front": {
+        "name": "",
+        "type": "",
+        "cost": 0,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB10-059.webp?v1"
+      }
+    },
+    "name": "",
+    "type": "",
+    "cost": 0
+  },
+  "FB10-060": {
+    "id": "FB10-060",
+    "face": {
+      "front": {
+        "name": "",
+        "type": "",
+        "cost": 0,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB10-060.webp?v1"
+      }
+    },
+    "name": "",
+    "type": "",
+    "cost": 0
+  },
+  "FB10-061": {
+    "id": "FB10-061",
+    "face": {
+      "front": {
+        "name": "",
+        "type": "",
+        "cost": 0,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB10-061.webp?v1"
+      }
+    },
+    "name": "",
+    "type": "",
+    "cost": 0
+  },
+  "FB10-062": {
+    "id": "FB10-062",
+    "face": {
+      "front": {
+        "name": "",
+        "type": "",
+        "cost": 0,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB10-062.webp?v1"
+      }
+    },
+    "name": "",
+    "type": "",
+    "cost": 0
+  },
+  "FB10-063": {
+    "id": "FB10-063",
+    "face": {
+      "front": {
+        "name": "",
+        "type": "",
+        "cost": 0,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB10-063.webp?v1"
+      }
+    },
+    "name": "",
+    "type": "",
+    "cost": 0
+  },
+  "FB10-064": {
+    "id": "FB10-064",
+    "face": {
+      "front": {
+        "name": "",
+        "type": "",
+        "cost": 0,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB10-064.webp?v1"
+      }
+    },
+    "name": "",
+    "type": "",
+    "cost": 0
+  },
+  "FB10-065": {
+    "id": "FB10-065",
+    "face": {
+      "front": {
+        "name": "",
+        "type": "",
+        "cost": 0,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB10-065.webp?v1"
+      }
+    },
+    "name": "",
+    "type": "",
+    "cost": 0
+  },
+  "FB10-066": {
+    "id": "FB10-066",
+    "face": {
+      "front": {
+        "name": "",
+        "type": "",
+        "cost": 0,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB10-066.webp?v1"
+      }
+    },
+    "name": "",
+    "type": "",
+    "cost": 0
+  },
+  "FB10-067": {
+    "id": "FB10-067",
+    "face": {
+      "front": {
+        "name": "",
+        "type": "",
+        "cost": 0,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB10-067.webp?v1"
+      }
+    },
+    "name": "",
+    "type": "",
+    "cost": 0
+  },
+  "FB10-068": {
+    "id": "FB10-068",
+    "face": {
+      "front": {
+        "name": "",
+        "type": "",
+        "cost": 0,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB10-068.webp?v1"
+      }
+    },
+    "name": "",
+    "type": "",
+    "cost": 0
+  },
+  "FB10-069": {
+    "id": "FB10-069",
+    "face": {
+      "front": {
+        "name": "",
+        "type": "",
+        "cost": 0,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB10-069.webp?v1"
+      }
+    },
+    "name": "",
+    "type": "",
+    "cost": 0
+  },
+  "FB10-070": {
+    "id": "FB10-070",
+    "face": {
+      "front": {
+        "name": "",
+        "type": "",
+        "cost": 0,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB10-070.webp?v1"
+      }
+    },
+    "name": "",
+    "type": "",
+    "cost": 0
+  },
+  "FB10-071": {
+    "id": "FB10-071",
+    "face": {
+      "front": {
+        "name": "",
+        "type": "",
+        "cost": 0,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB10-071.webp?v1"
+      }
+    },
+    "name": "",
+    "type": "",
+    "cost": 0
+  },
+  "FB10-072": {
+    "id": "FB10-072",
+    "face": {
+      "front": {
+        "name": "",
+        "type": "",
+        "cost": 0,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB10-072.webp?v1"
+      }
+    },
+    "name": "",
+    "type": "",
+    "cost": 0
+  },
+  "FB10-073": {
+    "id": "FB10-073",
+    "face": {
+      "front": {
+        "name": "",
+        "type": "Leader",
+        "cost": 0,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB10-073_f.webp"
+      },
+      "back": {
+        "name": "",
+        "type": "",
+        "cost": 0,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB10-073_b.webp"
+      }
+    },
+    "name": "",
+    "type": "Leader",
+    "cost": 0
+  },
+  "FB10-074": {
+    "id": "FB10-074",
+    "face": {
+      "front": {
+        "name": "",
+        "type": "",
+        "cost": 0,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB10-074.webp?v1"
+      }
+    },
+    "name": "",
+    "type": "",
+    "cost": 0
+  },
+  "FB10-075": {
+    "id": "FB10-075",
+    "face": {
+      "front": {
+        "name": "",
+        "type": "",
+        "cost": 0,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB10-075.webp?v1"
+      }
+    },
+    "name": "",
+    "type": "",
+    "cost": 0
+  },
+  "FB10-076": {
+    "id": "FB10-076",
+    "face": {
+      "front": {
+        "name": "",
+        "type": "",
+        "cost": 0,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB10-076.webp?v1"
+      }
+    },
+    "name": "",
+    "type": "",
+    "cost": 0
+  },
+  "FB10-077": {
+    "id": "FB10-077",
+    "face": {
+      "front": {
+        "name": "",
+        "type": "",
+        "cost": 0,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB10-077.webp?v1"
+      }
+    },
+    "name": "",
+    "type": "",
+    "cost": 0
+  },
+  "FB10-078": {
+    "id": "FB10-078",
+    "face": {
+      "front": {
+        "name": "",
+        "type": "",
+        "cost": 0,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB10-078.webp?v1"
+      }
+    },
+    "name": "",
+    "type": "",
+    "cost": 0
+  },
+  "FB10-079": {
+    "id": "FB10-079",
+    "face": {
+      "front": {
+        "name": "",
+        "type": "",
+        "cost": 0,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB10-079.webp?v1"
+      }
+    },
+    "name": "",
+    "type": "",
+    "cost": 0
+  },
+  "FB10-080": {
+    "id": "FB10-080",
+    "face": {
+      "front": {
+        "name": "",
+        "type": "",
+        "cost": 0,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB10-080.webp?v1"
+      }
+    },
+    "name": "",
+    "type": "",
+    "cost": 0
+  },
+  "FB10-081": {
+    "id": "FB10-081",
+    "face": {
+      "front": {
+        "name": "",
+        "type": "",
+        "cost": 0,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB10-081.webp?v1"
+      }
+    },
+    "name": "",
+    "type": "",
+    "cost": 0
+  },
+  "FB10-082": {
+    "id": "FB10-082",
+    "face": {
+      "front": {
+        "name": "",
+        "type": "",
+        "cost": 0,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB10-082.webp?v1"
+      }
+    },
+    "name": "",
+    "type": "",
+    "cost": 0
+  },
+  "FB10-083": {
+    "id": "FB10-083",
+    "face": {
+      "front": {
+        "name": "",
+        "type": "",
+        "cost": 0,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB10-083.webp?v1"
+      }
+    },
+    "name": "",
+    "type": "",
+    "cost": 0
+  },
+  "FB10-084": {
+    "id": "FB10-084",
+    "face": {
+      "front": {
+        "name": "",
+        "type": "",
+        "cost": 0,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB10-084.webp?v1"
+      }
+    },
+    "name": "",
+    "type": "",
+    "cost": 0
+  },
+  "FB10-085": {
+    "id": "FB10-085",
+    "face": {
+      "front": {
+        "name": "",
+        "type": "",
+        "cost": 0,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB10-085.webp?v1"
+      }
+    },
+    "name": "",
+    "type": "",
+    "cost": 0
+  },
+  "FB10-086": {
+    "id": "FB10-086",
+    "face": {
+      "front": {
+        "name": "",
+        "type": "",
+        "cost": 0,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB10-086.webp?v1"
+      }
+    },
+    "name": "",
+    "type": "",
+    "cost": 0
+  },
+  "FB10-087": {
+    "id": "FB10-087",
+    "face": {
+      "front": {
+        "name": "",
+        "type": "",
+        "cost": 0,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB10-087.webp?v1"
+      }
+    },
+    "name": "",
+    "type": "",
+    "cost": 0
+  },
+  "FB10-088": {
+    "id": "FB10-088",
+    "face": {
+      "front": {
+        "name": "",
+        "type": "",
+        "cost": 0,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB10-088.webp?v1"
+      }
+    },
+    "name": "",
+    "type": "",
+    "cost": 0
+  },
+  "FB10-089": {
+    "id": "FB10-089",
+    "face": {
+      "front": {
+        "name": "",
+        "type": "",
+        "cost": 0,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB10-089.webp?v1"
+      }
+    },
+    "name": "",
+    "type": "",
+    "cost": 0
+  },
+  "FB10-090": {
+    "id": "FB10-090",
+    "face": {
+      "front": {
+        "name": "",
+        "type": "",
+        "cost": 0,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB10-090.webp?v1"
+      }
+    },
+    "name": "",
+    "type": "",
+    "cost": 0
+  },
+  "FB10-091": {
+    "id": "FB10-091",
+    "face": {
+      "front": {
+        "name": "",
+        "type": "",
+        "cost": 0,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB10-091.webp?v1"
+      }
+    },
+    "name": "",
+    "type": "",
+    "cost": 0
+  },
+  "FB10-092": {
+    "id": "FB10-092",
+    "face": {
+      "front": {
+        "name": "",
+        "type": "",
+        "cost": 0,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB10-092.webp?v1"
+      }
+    },
+    "name": "",
+    "type": "",
+    "cost": 0
+  },
+  "FB10-093": {
+    "id": "FB10-093",
+    "face": {
+      "front": {
+        "name": "",
+        "type": "",
+        "cost": 0,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB10-093.webp?v1"
+      }
+    },
+    "name": "",
+    "type": "",
+    "cost": 0
+  },
+  "FB10-094": {
+    "id": "FB10-094",
+    "face": {
+      "front": {
+        "name": "",
+        "type": "",
+        "cost": 0,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB10-094.webp?v1"
+      }
+    },
+    "name": "",
+    "type": "",
+    "cost": 0
+  },
+  "FB10-095": {
+    "id": "FB10-095",
+    "face": {
+      "front": {
+        "name": "",
+        "type": "",
+        "cost": 0,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB10-095.webp?v1"
+      }
+    },
+    "name": "",
+    "type": "",
+    "cost": 0
+  },
+  "FB10-096": {
+    "id": "FB10-096",
+    "face": {
+      "front": {
+        "name": "",
+        "type": "",
+        "cost": 0,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB10-096.webp?v1"
+      }
+    },
+    "name": "",
+    "type": "",
+    "cost": 0
+  },
+  "FB10-097": {
+    "id": "FB10-097",
+    "face": {
+      "front": {
+        "name": "Cell",
+        "type": "Leader",
+        "cost": 0,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB10-097_f.webp"
+      },
+      "back": {
+        "name": "Cell",
+        "type": "Leader",
+        "cost": 0,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB10-097_f.webp"
+      }
+    },
+    "name": "Cell",
+    "type": "Leader",
+    "cost": 0
+  },
+  "FB10-098": {
+    "id": "FB10-098",
+    "face": {
+      "front": {
+        "name": "",
+        "type": "",
+        "cost": 0,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB10-098.webp?v1"
+      }
+    },
+    "name": "",
+    "type": "",
+    "cost": 0
+  },
+  "FB10-099": {
+    "id": "FB10-099",
+    "face": {
+      "front": {
+        "name": "",
+        "type": "",
+        "cost": 0,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB10-099.webp?v1"
+      }
+    },
+    "name": "",
+    "type": "",
+    "cost": 0
+  },
+  "FB10-100": {
+    "id": "FB10-100",
+    "face": {
+      "front": {
+        "name": "",
+        "type": "",
+        "cost": 0,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB10-100.webp?v1"
+      }
+    },
+    "name": "",
+    "type": "",
+    "cost": 0
+  },
+  "FB10-101": {
+    "id": "FB10-101",
+    "face": {
+      "front": {
+        "name": "",
+        "type": "",
+        "cost": 0,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB10-101.webp?v1"
+      }
+    },
+    "name": "",
+    "type": "",
+    "cost": 0
+  },
+  "FB10-102": {
+    "id": "FB10-102",
+    "face": {
+      "front": {
+        "name": "",
+        "type": "",
+        "cost": 0,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB10-102.webp?v1"
+      }
+    },
+    "name": "",
+    "type": "",
+    "cost": 0
+  },
+  "FB10-103": {
+    "id": "FB10-103",
+    "face": {
+      "front": {
+        "name": "",
+        "type": "",
+        "cost": 0,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB10-103.webp?v1"
+      }
+    },
+    "name": "",
+    "type": "",
+    "cost": 0
+  },
+  "FB10-104": {
+    "id": "FB10-104",
+    "face": {
+      "front": {
+        "name": "",
+        "type": "",
+        "cost": 0,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB10-104.webp?v1"
+      }
+    },
+    "name": "",
+    "type": "",
+    "cost": 0
+  },
+  "FB10-105": {
+    "id": "FB10-105",
+    "face": {
+      "front": {
+        "name": "",
+        "type": "",
+        "cost": 0,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB10-105.webp?v1"
+      }
+    },
+    "name": "",
+    "type": "",
+    "cost": 0
+  },
+  "FB10-106": {
+    "id": "FB10-106",
+    "face": {
+      "front": {
+        "name": "",
+        "type": "",
+        "cost": 0,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB10-106.webp?v1"
+      }
+    },
+    "name": "",
+    "type": "",
+    "cost": 0
+  },
+  "FB10-107": {
+    "id": "FB10-107",
+    "face": {
+      "front": {
+        "name": "",
+        "type": "",
+        "cost": 0,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB10-107.webp?v1"
+      }
+    },
+    "name": "",
+    "type": "",
+    "cost": 0
+  },
+  "FB10-108": {
+    "id": "FB10-108",
+    "face": {
+      "front": {
+        "name": "",
+        "type": "",
+        "cost": 0,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB10-108.webp?v1"
+      }
+    },
+    "name": "",
+    "type": "",
+    "cost": 0
+  },
+  "FB10-109": {
+    "id": "FB10-109",
+    "face": {
+      "front": {
+        "name": "",
+        "type": "",
+        "cost": 0,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB10-109.webp?v1"
+      }
+    },
+    "name": "",
+    "type": "",
+    "cost": 0
+  },
+  "FB10-110": {
+    "id": "FB10-110",
+    "face": {
+      "front": {
+        "name": "",
+        "type": "",
+        "cost": 0,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB10-110.webp?v1"
+      }
+    },
+    "name": "",
+    "type": "",
+    "cost": 0
+  },
+  "FB10-111": {
+    "id": "FB10-111",
+    "face": {
+      "front": {
+        "name": "",
+        "type": "",
+        "cost": 0,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB10-111.webp?v1"
+      }
+    },
+    "name": "",
+    "type": "",
+    "cost": 0
+  },
+  "FB10-112": {
+    "id": "FB10-112",
+    "face": {
+      "front": {
+        "name": "",
+        "type": "",
+        "cost": 0,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB10-112.webp?v1"
+      }
+    },
+    "name": "",
+    "type": "",
+    "cost": 0
+  },
+  "FB10-113": {
+    "id": "FB10-113",
+    "face": {
+      "front": {
+        "name": "",
+        "type": "",
+        "cost": 0,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB10-113.webp?v1"
+      }
+    },
+    "name": "",
+    "type": "",
+    "cost": 0
+  },
+  "FB10-114": {
+    "id": "FB10-114",
+    "face": {
+      "front": {
+        "name": "",
+        "type": "",
+        "cost": 0,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB10-114.webp?v1"
+      }
+    },
+    "name": "",
+    "type": "",
+    "cost": 0
+  },
+  "FB10-115": {
+    "id": "FB10-115",
+    "face": {
+      "front": {
+        "name": "",
+        "type": "",
+        "cost": 0,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB10-115.webp?v1"
+      }
+    },
+    "name": "",
+    "type": "",
+    "cost": 0
+  },
+  "FB10-116": {
+    "id": "FB10-116",
+    "face": {
+      "front": {
+        "name": "",
+        "type": "",
+        "cost": 0,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB10-116.webp?v1"
+      }
+    },
+    "name": "",
+    "type": "",
+    "cost": 0
+  },
+  "FB10-117": {
+    "id": "FB10-117",
+    "face": {
+      "front": {
+        "name": "",
+        "type": "",
+        "cost": 0,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB10-117.webp?v1"
+      }
+    },
+    "name": "",
+    "type": "",
+    "cost": 0
+  },
+  "FB10-118": {
+    "id": "FB10-118",
+    "face": {
+      "front": {
+        "name": "",
+        "type": "",
+        "cost": 0,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB10-118.webp?v1"
+      }
+    },
+    "name": "",
+    "type": "",
+    "cost": 0
+  },
+  "FB10-119": {
+    "id": "FB10-119",
+    "face": {
+      "front": {
+        "name": "",
+        "type": "",
+        "cost": 0,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB10-119.webp?v1"
+      }
+    },
+    "name": "",
+    "type": "",
+    "cost": 0
+  },
+  "FB10-120": {
+    "id": "FB10-120",
+    "face": {
+      "front": {
+        "name": "",
+        "type": "",
+        "cost": 0,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB10-120.webp?v1"
+      }
+    },
+    "name": "",
+    "type": "",
+    "cost": 0
+  },
+  "FB10-121": {
+    "id": "FB10-121",
+    "face": {
+      "front": {
+        "name": "",
+        "type": "",
+        "cost": 0,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB10-121.webp?v1"
+      }
+    },
+    "name": "",
+    "type": "",
+    "cost": 0
+  },
+  "FB10-122": {
+    "id": "FB10-122",
+    "face": {
+      "front": {
+        "name": "",
+        "type": "",
+        "cost": 0,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB10-122.webp?v1"
+      }
+    },
+    "name": "",
+    "type": "",
+    "cost": 0
+  },
+  "FB10-123": {
+    "id": "FB10-123",
+    "face": {
+      "front": {
+        "name": "",
+        "type": "",
+        "cost": 0,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB10-123.webp?v1"
+      }
+    },
+    "name": "",
+    "type": "",
+    "cost": 0
   }
 }
