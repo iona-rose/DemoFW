@@ -12596,6 +12596,76 @@
     "race": "",
     "archetype": ""
   },
+  "FP-063": {
+    "id": "FP-063",
+    "face": {
+      "front": {
+        "name": "Son Gohan : Adolescence FP-063",
+        "type": "Character",
+        "cost": 2,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FP-063.webp?v1"
+      }
+    },
+    "name": "Son Gohan : Adolescence FP-063",
+    "type": "Character",
+    "cost": 2
+  },
+  "FP-064": {
+    "id": "FP-064",
+    "face": {
+      "front": {
+        "name": "Mighty Mask FP-064",
+        "type": "Character",
+        "cost": 2,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FP-064.webp?v1"
+      }
+    },
+    "name": "Mighty Mask FP-064",
+    "type": "Character",
+    "cost": 2
+  },
+  "FP-065": {
+    "id": "FP-065",
+    "face": {
+      "front": {
+        "name": "Cell FP-065",
+        "type": "Character",
+        "cost": 5,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FP-065.webp?v1"
+      }
+    },
+    "name": "Cell FP-065",
+    "type": "Character",
+    "cost": 5
+  },
+  "FP-066": {
+    "id": "FP-066",
+    "face": {
+      "front": {
+        "name": "Broly FP-066",
+        "type": "Character",
+        "cost": 5,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FP-066.webp?v1"
+      }
+    },
+    "name": "Broly FP-066",
+    "type": "Character",
+    "cost": 5
+  },
+  "FP-067": {
+    "id": "FP-067",
+    "face": {
+      "front": {
+        "name": "Son Goku FP-067",
+        "type": "Character",
+        "cost": 4,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FP-067.webp?v1"
+      }
+    },
+    "name": "Son Goku FP-067",
+    "type": "Character",
+    "cost": 4
+  },
   "FP-068": {
     "id": "FP-068",
     "face": {
@@ -12612,6 +12682,552 @@
     "Type line": "Character",
     "race": "",
     "archetype": ""
+  },
+  "FP-069": {
+    "id": "FP-069",
+    "face": {
+      "front": {
+        "name": "Broly FP-069",
+        "type": "Character",
+        "cost": 4,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FP-069.webp?v1"
+      }
+    },
+    "name": "Broly FP-069",
+    "type": "Character",
+    "cost": 4
+  },
+  "FP-070": {
+    "id": "FP-070",
+    "face": {
+      "front": {
+        "name": "Gogeta : BR FP-070",
+        "type": "Character",
+        "cost": 5,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FP-070.webp?v1"
+      }
+    },
+    "name": "Gogeta : BR FP-070",
+    "type": "Character",
+    "cost": 5
+  },
+  "FP-071": {
+    "id": "FP-071",
+    "face": {
+      "front": {
+        "name": "Frieza FP-071",
+        "type": "Character",
+        "cost": 2,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FP-071.webp?v1"
+      }
+    },
+    "name": "Frieza FP-071",
+    "type": "Character",
+    "cost": 2
+  },
+  "FP-072": {
+    "id": "FP-072",
+    "face": {
+      "front": {
+        "name": "Son Gohan : SH FP-072",
+        "type": "Character",
+        "cost": 5,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FP-072.webp?v1"
+      }
+    },
+    "name": "Son Gohan : SH FP-072",
+    "type": "Character",
+    "cost": 5
+  },
+  "FP-073": {
+    "id": "FP-073",
+    "face": {
+      "front": {
+        "name": "Vegeta FP-073",
+        "type": "Character",
+        "cost": 1,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FP-073.webp?v1"
+      }
+    },
+    "name": "Vegeta FP-073",
+    "type": "Character",
+    "cost": 1
+  },
+  "FP-074": {
+    "id": "FP-074",
+    "face": {
+      "front": {
+        "name": "Trunks : GT FP-074",
+        "type": "Character",
+        "cost": 1,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FP-074.webp?v1"
+      }
+    },
+    "name": "Trunks : GT FP-074",
+    "type": "Character",
+    "cost": 1
+  },
+  "FP-075": {
+    "id": "FP-075",
+    "face": {
+      "front": {
+        "name": "Son Goku/Vegeta FP-075",
+        "type": "Character",
+        "cost": 2,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FP-075.webp?v1"
+      }
+    },
+    "name": "Son Goku/Vegeta FP-075",
+    "type": "Character",
+    "cost": 2
+  },
+  "FP-076": {
+    "id": "FP-076",
+    "face": {
+      "front": {
+        "name": "Son Gohan SH/Piccolo : SH FP-076",
+        "type": "Character",
+        "cost": 4,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FP-076.webp?v1"
+      }
+    },
+    "name": "Son Gohan SH/Piccolo : SH FP-076",
+    "type": "Character",
+    "cost": 4
+  },
+  "FP-077": {
+    "id": "FP-077",
+    "face": {
+      "front": {
+        "name": "Son Goku FP-077",
+        "type": "Character",
+        "cost": 4,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FP-077.webp?v1"
+      }
+    },
+    "name": "Son Goku FP-077",
+    "type": "Character",
+    "cost": 4
+  },
+  "FP-078": {
+    "id": "FP-078",
+    "face": {
+      "front": {
+        "name": "Son Goku FP-078",
+        "type": "Character",
+        "cost": 4,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FP-078.webp?v1"
+      }
+    },
+    "name": "Son Goku FP-078",
+    "type": "Character",
+    "cost": 4
+  },
+  "FP-079": {
+    "id": "FP-079",
+    "face": {
+      "front": {
+        "name": "Gogeta : BR FP-079",
+        "type": "Character",
+        "cost": 6,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FP-079.webp?v1"
+      }
+    },
+    "name": "Gogeta : BR FP-079",
+    "type": "Character",
+    "cost": 6
+  },
+  "FP-080": {
+    "id": "FP-080",
+    "face": {
+      "front": {
+        "name": "Gogeta FP-080",
+        "type": "Character",
+        "cost": 6,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FP-080.webp?v1"
+      }
+    },
+    "name": "Gogeta FP-080",
+    "type": "Character",
+    "cost": 6
+  },
+  "FP-081": {
+    "id": "FP-081",
+    "face": {
+      "front": {
+        "name": "Gogeta : GT FP-081",
+        "type": "Character",
+        "cost": 6,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FP-081.webp?v1"
+      }
+    },
+    "name": "Gogeta : GT FP-081",
+    "type": "Character",
+    "cost": 6
+  },
+  "FP-082": {
+    "id": "FP-082",
+    "face": {
+      "front": {
+        "name": "Bulma FP-082",
+        "type": "Character",
+        "cost": 1,
+        "image": "https://i.ebayimg.com/00/s/NTAwWDM1OA==/z/dcwAAeSw2SVpvTL0/$_57.JPG?set_id=8800005007"
+      }
+    },
+    "name": "Bulma FP-082",
+    "type": "Character",
+    "cost": 1
+  },
+  "FP-083": {
+    "id": "FP-083",
+    "face": {
+      "front": {
+        "name": "Gotenks FP-083",
+        "type": "Character",
+        "cost": 4,
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQd59rS6mrGFgFW-Fv_vYO8LsN3BlggLH1S9kFfsr0jN3wxGA-36009b_KD&s=10"
+      }
+    },
+    "name": "Gotenks FP-083",
+    "type": "Character",
+    "cost": 4
+  },
+  "FP-084": {
+    "id": "FP-084",
+    "face": {
+      "front": {
+        "name": "Glorio FP-084",
+        "type": "Character",
+        "cost": 4,
+        "image": "https://cardotaku.com/cdn/shop/files/FP-084.webp?v=1779942691&width=600"
+      }
+    },
+    "name": "Glorio FP-084",
+    "type": "Character",
+    "cost": 4
+  },
+  "FP-085": {
+    "id": "FP-085",
+    "face": {
+      "front": {
+        "name": "Turles FP-085",
+        "type": "Character",
+        "cost": 3,
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRQH5N-zcVXumJmewrxCLqHTZAWxSAkP6t8f9R-fvHdLAn6H7K9c_fV8LaZ&s=10"
+      }
+    },
+    "name": "Turles FP-085",
+    "type": "Character",
+    "cost": 3
+  },
+  "FP-086": {
+    "id": "FP-086",
+    "face": {
+      "front": {
+        "name": "Son Goku FP-086",
+        "type": "Character",
+        "cost": 1,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FP-086.webp?v1"
+      }
+    },
+    "name": "Son Goku FP-086",
+    "type": "Character",
+    "cost": 1
+  },
+  "FP-087": {
+    "id": "FP-087",
+    "face": {
+      "front": {
+        "name": "Vegeta FP-087",
+        "type": "Character",
+        "cost": 1,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FP-087.webp?v1"
+      }
+    },
+    "name": "Vegeta FP-087",
+    "type": "Character",
+    "cost": 1
+  },
+  "FP-088": {
+    "id": "FP-088",
+    "face": {
+      "front": {
+        "name": "Son Gohan : Childhood FP-088",
+        "type": "Character",
+        "cost": 4,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FP-088.webp?v1"
+      }
+    },
+    "name": "Son Gohan : Childhood FP-088",
+    "type": "Character",
+    "cost": 4
+  },
+  "FP-089": {
+    "id": "FP-089",
+    "face": {
+      "front": {
+        "name": "Zangya FP-089",
+        "type": "Character",
+        "cost": 1,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FP-089.webp?v1"
+      }
+    },
+    "name": "Zangya FP-089",
+    "type": "Character",
+    "cost": 1
+  },
+  "FP-090": {
+    "id": "FP-090",
+    "face": {
+      "front": {
+        "name": "Cell FP-090",
+        "type": "Character",
+        "cost": 1,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FP-090.webp?v1"
+      }
+    },
+    "name": "Cell FP-090",
+    "type": "Character",
+    "cost": 1
+  },
+  "FP-091": {
+    "id": "FP-091",
+    "face": {
+      "front": {
+        "name": "Vegito FP-091",
+        "type": "Character",
+        "cost": 5,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FP-091.webp?v1"
+      }
+    },
+    "name": "Vegito FP-091",
+    "type": "Character",
+    "cost": 5
+  },
+  "FP-092": {
+    "id": "FP-092",
+    "face": {
+      "front": {
+        "name": "Son Gohan : SH FP-092",
+        "type": "Character",
+        "cost": 3,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FP-092.webp?v1"
+      }
+    },
+    "name": "Son Gohan : SH FP-092",
+    "type": "Character",
+    "cost": 3
+  },
+  "FP-093": {
+    "id": "FP-093",
+    "face": {
+      "front": {
+        "name": "Kefla FP-093",
+        "type": "Character",
+        "cost": 5,
+        "image": "https://libyvkieaflrnmlsnvlv.supabase.co/storage/v1/object/public/cards-images/jp/FP-093.webp"
+      }
+    },
+    "name": "Kefla FP-093",
+    "type": "Character",
+    "cost": 5
+  },
+  "FP-094": {
+    "id": "FP-094",
+    "face": {
+      "front": {
+        "name": "Vegeta - FP-094",
+        "type": "Character",
+        "cost": 4,
+        "image": "https://www.dbs-cardgame.com/fw/bccard/en/news/2026/11/05/gs9L9bc1waKHwZkE/EN_FW_FP-094_Battle_PR_dummy_s.webp"
+      }
+    },
+    "name": "Vegeta - FP-094",
+    "type": "Character",
+    "cost": 4
+  },
+  "FP-095": {
+    "id": "FP-095",
+    "face": {
+      "front": {
+        "name": "Shallot FP-095",
+        "type": "Character",
+        "cost": 2,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FP-095.webp?v1"
+      }
+    },
+    "name": "Shallot FP-095",
+    "type": "Character",
+    "cost": 2
+  },
+  "FP-096": {
+    "id": "FP-096",
+    "face": {
+      "front": {
+        "name": "Son Goku FP-096",
+        "type": "Character",
+        "cost": 4,
+        "image": "https://japondemande.com/cdn/shop/files/product_cards_dragon-ball-fusion-world_fp-096.jpg?v=1788828016"
+      }
+    },
+    "name": "Son Goku FP-096",
+    "type": "Character",
+    "cost": 4
+  },
+  "FP-097": {
+    "id": "FP-097",
+    "face": {
+      "front": {
+        "name": "Son Goku FP-097",
+        "type": "Character",
+        "cost": 4,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FP-097.webp?v1"
+      }
+    },
+    "name": "Son Goku FP-097",
+    "type": "Character",
+    "cost": 4
+  },
+  "FP-098": {
+    "id": "FP-098",
+    "face": {
+      "front": {
+        "name": "Trunks : Future FP-098",
+        "type": "Character",
+        "cost": 4,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FP-098.webp?v1"
+      }
+    },
+    "name": "Trunks : Future FP-098",
+    "type": "Character",
+    "cost": 4
+  },
+  "FP-099": {
+    "id": "FP-099",
+    "face": {
+      "front": {
+        "name": "Zamasu FP-099",
+        "type": "Character",
+        "cost": 3,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FP-099.webp?v1"
+      }
+    },
+    "name": "Zamasu FP-099",
+    "type": "Character",
+    "cost": 3
+  },
+  "FP-100": {
+    "id": "FP-100",
+    "face": {
+      "front": {
+        "name": "Vegito FP-100",
+        "type": "Character",
+        "cost": 3,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FP-100.webp?v1"
+      }
+    },
+    "name": "Vegito FP-100",
+    "type": "Character",
+    "cost": 3
+  },
+  "FP-101": {
+    "id": "FP-101",
+    "face": {
+      "front": {
+        "name": "Bardock FP-101",
+        "type": "Character",
+        "cost": 3,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FP-101.webp?v1"
+      }
+    },
+    "name": "Bardock FP-101",
+    "type": "Character",
+    "cost": 3
+  },
+  "FP-102": {
+    "id": "FP-102",
+    "face": {
+      "front": {
+        "name": "Son Gohan : Future FP-102",
+        "type": "Character",
+        "cost": 2,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FP-102.webp?v1"
+      }
+    },
+    "name": "Son Gohan : Future FP-102",
+    "type": "Character",
+    "cost": 2
+  },
+  "FP-103": {
+    "id": "FP-103",
+    "face": {
+      "front": {
+        "name": "Bardock FP-103",
+        "type": "Character",
+        "cost": 2,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FP-103.webp?v1"
+      }
+    },
+    "name": "Bardock FP-103",
+    "type": "Character",
+    "cost": 2
+  },
+  "FP-104": {
+    "id": "FP-104",
+    "face": {
+      "front": {
+        "name": "Son Goku FP-104",
+        "type": "Character",
+        "cost": 5,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FP-104.webp?v1"
+      }
+    },
+    "name": "Son Goku FP-104",
+    "type": "Character",
+    "cost": 5
+  },
+  "FP-105": {
+    "id": "FP-105",
+    "face": {
+      "front": {
+        "name": "Goku Black FP-105",
+        "type": "Character",
+        "cost": 3,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FP-105.webp?v1"
+      }
+    },
+    "name": "Goku Black FP-105",
+    "type": "Character",
+    "cost": 3
+  },
+  "FP-106": {
+    "id": "FP-106",
+    "face": {
+      "front": {
+        "name": "Son Gohan : SH FP-106",
+        "type": "Character",
+        "cost": 8,
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRs2uZM_vgLaWoC2N9VbUU6N0iEwl_8b_LDWQr7IPnDYw&s"
+      }
+    },
+    "name": "Son Gohan : SH FP-106",
+    "type": "Character",
+    "cost": 8
+  },
+  "FP-107": {
+    "id": "FP-107",
+    "face": {
+      "front": {
+        "name": "Son Goku FP-107",
+        "type": "Character",
+        "cost": 4,
+        "image": "https://en.dragon-ball-official.com/dragonball/jp/news/2026/11/h261204176-3.jpg?_=1796565600"
+      }
+    },
+    "name": "Son Goku FP-107",
+    "type": "Character",
+    "cost": 4
   },
   "FB08-046": {
     "id": "FB08-046",
@@ -20744,5 +21360,75 @@
     "name": "Frieza FP-112",
     "type": "Character",
     "cost": 5
+  },
+  "FP-113": {
+    "id": "FP-113",
+    "face": {
+      "front": {
+        "name": "Son Goku/Vegeta FP-113",
+        "type": "Character",
+        "cost": 4,
+        "image": "https://eproshopping.cloud/media/051ab1f77112e855a94938a0836b5ea71725b5da/image/a0d24de5271e99dacc80dc47a4f33d9528cdb6cb.webp"
+      }
+    },
+    "name": "Son Goku/Vegeta FP-113",
+    "type": "Character",
+    "cost": 4
+  },
+  "FP-114": {
+    "id": "FP-114",
+    "face": {
+      "front": {
+        "name": "Vegeta FP-114",
+        "type": "Character",
+        "cost": 4,
+        "image": "https://media.discordapp.net/attachments/1215006008531750922/1578271558567206963/t261204138-3.png?ex=6b163a6e&is=6b14e8ee&hm=4fa6ead1404d5629cc07a84470f99f9b32096deb0321b57d76e071d83434c6e8&format=webp&quality=lossless"
+      }
+    },
+    "name": "Vegeta FP-114",
+    "type": "Character",
+    "cost": 4
+  },
+  "FP-115": {
+    "id": "FP-115",
+    "face": {
+      "front": {
+        "name": "Vegeta FP-115",
+        "type": "Character",
+        "cost": 4,
+        "image": "https://media.discordapp.net/attachments/1215006008531750922/1578271756744003645/t261204138-7.png?ex=6b163a9d&is=6b14e91d&hm=014a62b525f7b1c32f3f8750a4063fa15004f06927109a63641bc560d710ea6f&format=webp&quality=lossless"
+      }
+    },
+    "name": "Vegeta FP-115",
+    "type": "Character",
+    "cost": 4
+  },
+  "FP-116": {
+    "id": "FP-116",
+    "face": {
+      "front": {
+        "name": "Son Goku FP-116",
+        "type": "Character",
+        "cost": 6,
+        "image": "https://media.discordapp.net/attachments/1215006008531750922/1578271989213175849/t261204138-9.png?ex=6b163ad5&is=6b14e955&hm=b113cad37a5230be1dec36b220b2d8e09867d92e32d6bcb0940a734b37564750&format=webp&quality=lossless"
+      }
+    },
+    "name": "Son Goku FP-116",
+    "type": "Character",
+    "cost": 6
+  },
+  "FP-117": {
+    "id": "FP-117",
+    "face": {
+      "front": {
+        "name": "Beerus FP-117",
+        "type": "Character",
+        "cost": 7,
+        "image": "https://media.discordapp.net/attachments/1215006008531750922/1578272363038908537/t261204138-11.png?ex=6b163b2e&is=6b14e9ae&hm=e441c3ec4208d23064bd82a45b4385640c32f239e4d7e0959551c21a08ae13da&format=webp&quality=lossless"
+      }
+    },
+    "name": "Beerus FP-117",
+    "type": "Character",
+    "cost": 7
   }
 }
