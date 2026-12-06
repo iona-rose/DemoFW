@@ -12999,19 +12999,19 @@
     "id": "FB09-025",
     "face": {
       "front": {
-        "name": "Son Goku",
+        "name": "Son Goku FB09-025",
         "type": "Leader",
         "cost": 0,
         "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB09-025_f.webp"
       },
       "back": {
-        "name": "Son Goku",
+        "name": "Son Goku FB09-025",
         "type": "Leader",
         "cost": 0,
         "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB09-025_b.webp"
       }
     },
-    "name": "Son Goku",
+    "name": "Son Goku FB09-025",
     "type": "Leader",
     "cost": 0
   },
@@ -16158,5 +16158,1017 @@
     "name": "Cell FB10-123",
     "type": "Character",
     "cost": 6
+  },
+  "ST01-001": {
+    "id": "ST01-001",
+    "face": {
+      "front": {
+        "name": "Son Goten ST01-001",
+        "type": "Leader",
+        "cost": 0,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/ST01-001_f.webp"
+      },
+      "back": {
+        "name": "Son Goten ST01-001",
+        "type": "Leader",
+        "cost": 0,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/ST01-001_b.webp"
+      }
+    },
+    "name": "Son Goten ST01-001",
+    "type": "Leader",
+    "cost": 0
+  },
+  "ST01-002": {
+    "id": "ST01-002",
+    "face": {
+      "front": {
+        "name": "Krillin ST01-002",
+        "type": "Character",
+        "cost": 1,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/ST01-002.webp?v1"
+      }
+    },
+    "name": "Krillin ST01-002",
+    "type": "Character",
+    "cost": 1
+  },
+  "ST01-003": {
+    "id": "ST01-003",
+    "face": {
+      "front": {
+        "name": "Son Goku ST01-003",
+        "type": "Character",
+        "cost": 2,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/ST01-003.webp?v1"
+      }
+    },
+    "name": "Son Goku ST01-003",
+    "type": "Character",
+    "cost": 2
+  },
+  "ST01-004": {
+    "id": "ST01-004",
+    "face": {
+      "front": {
+        "name": "Son Goku ST01-004",
+        "type": "Character",
+        "cost": 2,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/ST01-004.webp?v1"
+      }
+    },
+    "name": "Son Goku ST01-004",
+    "type": "Character",
+    "cost": 2
+  },
+  "ST01-005": {
+    "id": "ST01-005",
+    "face": {
+      "front": {
+        "name": "Son Goten ST01-005",
+        "type": "Character",
+        "cost": 2,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/ST01-005.webp?v1"
+      }
+    },
+    "name": "Son Goten ST01-005",
+    "type": "Character",
+    "cost": 2
+  },
+  "ST01-006": {
+    "id": "ST01-006",
+    "face": {
+      "front": {
+        "name": "Son Goten ST01-006",
+        "type": "Character",
+        "cost": 1,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/ST01-006.webp?v1"
+      }
+    },
+    "name": "Son Goten ST01-006",
+    "type": "Character",
+    "cost": 1
+  },
+  "ST01-007": {
+    "id": "ST01-007",
+    "face": {
+      "front": {
+        "name": "Son Goten ST01-007",
+        "type": "Character",
+        "cost": 7,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/ST01-007.webp?v1"
+      }
+    },
+    "name": "Son Goten ST01-007",
+    "type": "Character",
+    "cost": 7
+  },
+  "ST01-008": {
+    "id": "ST01-008",
+    "face": {
+      "front": {
+        "name": "Son Goten/Son Gohan : Adolescence ST01-008",
+        "type": "Character",
+        "cost": 3,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/ST01-008.webp?v1"
+      }
+    },
+    "name": "Son Goten/Son Gohan : Adolescence ST01-008",
+    "type": "Character",
+    "cost": 3
+  },
+  "ST01-009": {
+    "id": "ST01-009",
+    "face": {
+      "front": {
+        "name": "Son Gohan : Adolescence ST01-009",
+        "type": "Character",
+        "cost": 3,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/ST01-009.webp?v1"
+      }
+    },
+    "name": "Son Gohan : Adolescence ST01-009",
+    "type": "Character",
+    "cost": 3
+  },
+  "ST01-010": {
+    "id": "ST01-010",
+    "face": {
+      "front": {
+        "name": "Son Gohan : Adolescence ST01-010",
+        "type": "Character",
+        "cost": 2,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/ST01-010.webp?v1"
+      }
+    },
+    "name": "Son Gohan : Adolescence ST01-010",
+    "type": "Character",
+    "cost": 2
+  },
+  "ST01-011": {
+    "id": "ST01-011",
+    "face": {
+      "front": {
+        "name": "Son Gohan : Adolescence ST01-011",
+        "type": "Character",
+        "cost": 3,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/ST01-011.webp?v1"
+      }
+    },
+    "name": "Son Gohan : Adolescence ST01-011",
+    "type": "Character",
+    "cost": 3
+  },
+  "ST01-012": {
+    "id": "ST01-012",
+    "face": {
+      "front": {
+        "name": "Trunks : Youth ST01-012",
+        "type": "Character",
+        "cost": 1,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/ST01-012.webp?v1"
+      }
+    },
+    "name": "Trunks : Youth ST01-012",
+    "type": "Character",
+    "cost": 1
+  },
+  "ST01-013": {
+    "id": "ST01-013",
+    "face": {
+      "front": {
+        "name": "Trunks : Youth ST01-013",
+        "type": "Character",
+        "cost": 1,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/ST01-013.webp?v1"
+      }
+    },
+    "name": "Trunks : Youth ST01-013",
+    "type": "Character",
+    "cost": 1
+  },
+  "ST01-014": {
+    "id": "ST01-014",
+    "face": {
+      "front": {
+        "name": "Videl ST01-014",
+        "type": "Character",
+        "cost": 2,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/ST01-014.webp?v1"
+      }
+    },
+    "name": "Videl ST01-014",
+    "type": "Character",
+    "cost": 2
+  },
+  "ST01-015": {
+    "id": "ST01-015",
+    "face": {
+      "front": {
+        "name": "Family Kamehameha ST01-015",
+        "type": "Extra",
+        "cost": 5,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/ST01-015.webp?v1"
+      }
+    },
+    "name": "Family Kamehameha ST01-015",
+    "type": "Extra",
+    "cost": 5
+  },
+  "ST01-016": {
+    "id": "ST01-016",
+    "face": {
+      "front": {
+        "name": "Kamehameha ST01-016",
+        "type": "Extra",
+        "cost": 2,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/ST01-016.webp?v1"
+      }
+    },
+    "name": "Kamehameha ST01-016",
+    "type": "Extra",
+    "cost": 2
+  },
+  "ST01-017": {
+    "id": "ST01-017",
+    "face": {
+      "front": {
+        "name": "Fate Transcending Generations ST01-017",
+        "type": "Extra",
+        "cost": 4,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/ST01-017.webp?v1"
+      }
+    },
+    "name": "Fate Transcending Generations ST01-017",
+    "type": "Extra",
+    "cost": 4
+  },
+  "ST01-018": {
+    "id": "ST01-018",
+    "face": {
+      "front": {
+        "name": "Kibito ST01-018",
+        "type": "Character",
+        "cost": 1,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/ST01-018.webp?v1"
+      }
+    },
+    "name": "Kibito ST01-018",
+    "type": "Character",
+    "cost": 1
+  },
+  "ST01-019": {
+    "id": "ST01-019",
+    "face": {
+      "front": {
+        "name": "Kibito Kai ST01-019",
+        "type": "Character",
+        "cost": 3,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/ST01-019.webp?v1"
+      }
+    },
+    "name": "Kibito Kai ST01-019",
+    "type": "Character",
+    "cost": 3
+  },
+  "ST01-020": {
+    "id": "ST01-020",
+    "face": {
+      "front": {
+        "name": "Gotenks ST01-020",
+        "type": "Character",
+        "cost": 2,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/ST01-020.webp?v1"
+      }
+    },
+    "name": "Gotenks ST01-020",
+    "type": "Character",
+    "cost": 2
+  },
+  "ST01-021": {
+    "id": "ST01-021",
+    "face": {
+      "front": {
+        "name": "Gotenks ST01-021",
+        "type": "Character",
+        "cost": 2,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/ST01-021.webp?v1"
+      }
+    },
+    "name": "Gotenks ST01-021",
+    "type": "Character",
+    "cost": 2
+  },
+  "ST01-022": {
+    "id": "ST01-022",
+    "face": {
+      "front": {
+        "name": "Shin ST01-022",
+        "type": "Character",
+        "cost": 1,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/ST01-022.webp?v1"
+      }
+    },
+    "name": "Shin ST01-022",
+    "type": "Character",
+    "cost": 1
+  },
+  "ST01-023": {
+    "id": "ST01-023",
+    "face": {
+      "front": {
+        "name": "Son Goku ST01-023",
+        "type": "Character",
+        "cost": 1,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/ST01-023.webp?v1"
+      }
+    },
+    "name": "Son Goku ST01-023",
+    "type": "Character",
+    "cost": 1
+  },
+  "ST01-024": {
+    "id": "ST01-024",
+    "face": {
+      "front": {
+        "name": "Son Goku/Vegeta ST01-024",
+        "type": "Character",
+        "cost": 3,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/ST01-024.webp?v1"
+      }
+    },
+    "name": "Son Goku/Vegeta ST01-024",
+    "type": "Character",
+    "cost": 3
+  },
+  "ST01-025": {
+    "id": "ST01-025",
+    "face": {
+      "front": {
+        "name": "Vegito ST01-025",
+        "type": "Character",
+        "cost": 5,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/ST01-025.webp?v1"
+      }
+    },
+    "name": "Vegito ST01-025",
+    "type": "Character",
+    "cost": 5
+  },
+  "ST01-026": {
+    "id": "ST01-026",
+    "face": {
+      "front": {
+        "name": "I Call This Version...Super Vegito!",
+        "type": "Extra",
+        "cost": 1,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/ST01-026.webp?v1"
+      }
+    },
+    "name": "I Call This Version...Super Vegito!",
+    "type": "Extra",
+    "cost": 1
+  },
+  "ST01-027": {
+    "id": "ST01-027",
+    "face": {
+      "front": {
+        "name": "Majin Buu/Majin Buu : Pure Evil ST01-027",
+        "type": "Leader",
+        "cost": 0,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/ST01-027_f.webp"
+      },
+      "back": {
+        "name": "Majin Buu : Evil ST01-027",
+        "type": "Leader",
+        "cost": 0,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/ST01-027_b.webp"
+      }
+    },
+    "name": "Majin Buu/Majin Buu : Pure Evil ST01-027",
+    "type": "Leader",
+    "cost": 0
+  },
+  "ST01-028": {
+    "id": "ST01-028",
+    "face": {
+      "front": {
+        "name": "Majin Buu ST01-028",
+        "type": "Character",
+        "cost": 1,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/ST01-028.webp?v1"
+      }
+    },
+    "name": "Majin Buu ST01-028",
+    "type": "Character",
+    "cost": 1
+  },
+  "ST01-029": {
+    "id": "ST01-029",
+    "face": {
+      "front": {
+        "name": "Majin Buu : Evil ST01-029",
+        "type": "Character",
+        "cost": 2,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/ST01-029.webp?v1"
+      }
+    },
+    "name": "Majin Buu : Evil ST01-029",
+    "type": "Character",
+    "cost": 2
+  },
+  "ST01-030": {
+    "id": "ST01-030",
+    "face": {
+      "front": {
+        "name": "Majin Buu : Evil ST01-030",
+        "type": "Character",
+        "cost": 2,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/ST01-030.webp?v1"
+      }
+    },
+    "name": "Majin Buu : Evil ST01-030",
+    "type": "Character",
+    "cost": 2
+  },
+  "ST01-031": {
+    "id": "ST01-031",
+    "face": {
+      "front": {
+        "name": "Majin Buu : Evil ST01-031",
+        "type": "Character",
+        "cost": 2,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/ST01-031.webp?v1"
+      }
+    },
+    "name": "Majin Buu : Evil ST01-031",
+    "type": "Character",
+    "cost": 2
+  },
+  "ST01-032": {
+    "id": "ST01-032",
+    "face": {
+      "front": {
+        "name": "Majin Buu : Evil ST01-032",
+        "type": "Character",
+        "cost": 7,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/ST01-032.webp?v1"
+      }
+    },
+    "name": "Majin Buu : Evil ST01-032",
+    "type": "Character",
+    "cost": 7
+  },
+  "ST01-033": {
+    "id": "ST01-033",
+    "face": {
+      "front": {
+        "name": "Majin Buu : Evil ST01-033",
+        "type": "Character",
+        "cost": 3,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/ST01-033.webp?v1"
+      }
+    },
+    "name": "Majin Buu : Evil ST01-033",
+    "type": "Character",
+    "cost": 3
+  },
+  "ST01-034": {
+    "id": "ST01-034",
+    "face": {
+      "front": {
+        "name": "Majin Buu : Evil ST01-034",
+        "type": "Character",
+        "cost": 3,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/ST01-034.webp?v1"
+      }
+    },
+    "name": "Majin Buu : Evil ST01-034",
+    "type": "Character",
+    "cost": 3
+  },
+  "ST01-035": {
+    "id": "ST01-035",
+    "face": {
+      "front": {
+        "name": "Majin Buu : Evil ST01-035",
+        "type": "Character",
+        "cost": 4,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/ST01-035.webp?v1"
+      }
+    },
+    "name": "Majin Buu : Evil ST01-035",
+    "type": "Character",
+    "cost": 4
+  },
+  "ST01-036": {
+    "id": "ST01-036",
+    "face": {
+      "front": {
+        "name": "Majin Buu : Evil ST01-036",
+        "type": "Character",
+        "cost": 4,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/ST01-036.webp?v1"
+      }
+    },
+    "name": "Majin Buu : Evil ST01-036",
+    "type": "Character",
+    "cost": 4
+  },
+  "ST01-037": {
+    "id": "ST01-037",
+    "face": {
+      "front": {
+        "name": "Majin Buu : Kid ST01-037",
+        "type": "Character",
+        "cost": 6,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/ST01-037.webp?v1"
+      }
+    },
+    "name": "Majin Buu : Kid ST01-037",
+    "type": "Character",
+    "cost": 6
+  },
+  "ST01-038": {
+    "id": "ST01-038",
+    "face": {
+      "front": {
+        "name": "Majin Buu : Kid ST01-038",
+        "type": "Character",
+        "cost": 6,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/ST01-038.webp?v1"
+      }
+    },
+    "name": "Majin Buu : Kid ST01-038",
+    "type": "Character",
+    "cost": 6
+  },
+  "ST01-039": {
+    "id": "ST01-039",
+    "face": {
+      "front": {
+        "name": "Majin Buu : Kid ST01-039",
+        "type": "Character",
+        "cost": 6,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/ST01-039.webp?v1"
+      }
+    },
+    "name": "Majin Buu : Kid ST01-039",
+    "type": "Character",
+    "cost": 6
+  },
+  "ST01-040": {
+    "id": "ST01-040",
+    "face": {
+      "front": {
+        "name": "Majin Buu : Pure Evil ST01-040",
+        "type": "Character",
+        "cost": 1,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/ST01-040.webp?v1"
+      }
+    },
+    "name": "Majin Buu : Pure Evil ST01-040",
+    "type": "Character",
+    "cost": 1
+  },
+  "ST01-041": {
+    "id": "ST01-041",
+    "face": {
+      "front": {
+        "name": "Majin Buu : Pure Evil ST01-041",
+        "type": "Character",
+        "cost": 1,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/ST01-041.webp?v1"
+      }
+    },
+    "name": "Majin Buu : Pure Evil ST01-041",
+    "type": "Character",
+    "cost": 1
+  },
+  "ST01-042": {
+    "id": "ST01-042",
+    "face": {
+      "front": {
+        "name": "Demonic Maze ST01-042",
+        "type": "Extra",
+        "cost": 4,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/ST01-042.webp?v1"
+      }
+    },
+    "name": "Demonic Maze ST01-042",
+    "type": "Extra",
+    "cost": 4
+  },
+  "ST01-043": {
+    "id": "ST01-043",
+    "face": {
+      "front": {
+        "name": "Irrational Destructive Impulse",
+        "type": "Extra",
+        "cost": 2,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/ST01-043.webp?v1"
+      }
+    },
+    "name": "Irrational Destructive Impulse",
+    "type": "Extra",
+    "cost": 2
+  },
+  "ST01-044": {
+    "id": "ST01-044",
+    "face": {
+      "front": {
+        "name": "Son Goku ST01-044",
+        "type": "Character",
+        "cost": 4,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/ST01-044.webp?v1"
+      }
+    },
+    "name": "Son Goku ST01-044",
+    "type": "Character",
+    "cost": 4
+  },
+  "ST01-045": {
+    "id": "ST01-045",
+    "face": {
+      "front": {
+        "name": "Son Gohan : Adolescence ST01-045",
+        "type": "Character",
+        "cost": 1,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/ST01-045.webp?v1"
+      }
+    },
+    "name": "Son Gohan : Adolescence ST01-045",
+    "type": "Character",
+    "cost": 1
+  },
+  "ST01-046": {
+    "id": "ST01-046",
+    "face": {
+      "front": {
+        "name": "Son Gohan : Adolescence ST01-046",
+        "type": "Character",
+        "cost": 4,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/ST01-046.webp?v1"
+      }
+    },
+    "name": "Son Gohan : Adolescence ST01-046",
+    "type": "Character",
+    "cost": 4
+  },
+  "ST01-047": {
+    "id": "ST01-047",
+    "face": {
+      "front": {
+        "name": "Paragus ST01-047",
+        "type": "Character",
+        "cost": 1,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/ST01-047.webp?v1"
+      }
+    },
+    "name": "Paragus ST01-047",
+    "type": "Character",
+    "cost": 1
+  },
+  "ST01-048": {
+    "id": "ST01-048",
+    "face": {
+      "front": {
+        "name": "Broly ST01-048",
+        "type": "Character",
+        "cost": 2,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/ST01-048.webp?v1"
+      }
+    },
+    "name": "Broly ST01-048",
+    "type": "Character",
+    "cost": 2
+  },
+  "ST01-049": {
+    "id": "ST01-049",
+    "face": {
+      "front": {
+        "name": "Broly ST01-049",
+        "type": "Character",
+        "cost": 2,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/ST01-049.webp?v1"
+      }
+    },
+    "name": "Broly ST01-049",
+    "type": "Character",
+    "cost": 2
+  },
+  "ST01-050": {
+    "id": "ST01-050",
+    "face": {
+      "front": {
+        "name": "Broly ST01-050",
+        "type": "Character",
+        "cost": 6,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/ST01-050.webp?v1"
+      }
+    },
+    "name": "Broly ST01-050",
+    "type": "Character",
+    "cost": 6
+  },
+  "ST01-051": {
+    "id": "ST01-051",
+    "face": {
+      "front": {
+        "name": "Broly ST01-051",
+        "type": "Character",
+        "cost": 5,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/ST01-051.webp?v1"
+      }
+    },
+    "name": "Broly ST01-051",
+    "type": "Character",
+    "cost": 5
+  },
+  "ST01-052": {
+    "id": "ST01-052",
+    "face": {
+      "front": {
+        "name": "Vegeta ST01-052",
+        "type": "Character",
+        "cost": 1,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/ST01-052.webp?v1"
+      }
+    },
+    "name": "Vegeta ST01-052",
+    "type": "Character",
+    "cost": 1
+  },
+  "ST01-053": {
+    "id": "ST01-053",
+    "face": {
+      "front": {
+        "name": "Vegeta ST01-053",
+        "type": "Leader",
+        "cost": 0,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/ST01-053_f.webp"
+      },
+      "back": {
+        "name": "Vegeta ST01-053",
+        "type": "Leader",
+        "cost": 0,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/ST01-053_b.webp"
+      }
+    },
+    "name": "Vegeta ST01-053",
+    "type": "Leader",
+    "cost": 0
+  },
+  "ST01-054": {
+    "id": "ST01-054",
+    "face": {
+      "front": {
+        "name": "Son Goten ST01-054",
+        "type": "Character",
+        "cost": 1,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/ST01-054.webp?v1"
+      }
+    },
+    "name": "Son Goten ST01-054",
+    "type": "Character",
+    "cost": 1
+  },
+  "ST01-055": {
+    "id": "ST01-055",
+    "face": {
+      "front": {
+        "name": "Dabura ST01-055",
+        "type": "Character",
+        "cost": 1,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/ST01-055.webp?v1"
+      }
+    },
+    "name": "Dabura ST01-055",
+    "type": "Character",
+    "cost": 1
+  },
+  "ST01-056": {
+    "id": "ST01-056",
+    "face": {
+      "front": {
+        "name": "Trunks : Youth ST01-056",
+        "type": "Character",
+        "cost": 1,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/ST01-056.webp?v1"
+      }
+    },
+    "name": "Trunks : Youth ST01-056",
+    "type": "Character",
+    "cost": 1
+  },
+  "ST01-057": {
+    "id": "ST01-057",
+    "face": {
+      "front": {
+        "name": "Trunks : Youth ST01-057",
+        "type": "Character",
+        "cost": 1,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/ST01-057.webp?v1"
+      }
+    },
+    "name": "Trunks : Youth ST01-057",
+    "type": "Character",
+    "cost": 1
+  },
+  "ST01-058": {
+    "id": "ST01-058",
+    "face": {
+      "front": {
+        "name": "Trunks : Youth/Son Goten ST01-058",
+        "type": "Character",
+        "cost": 1,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/ST01-058.webp?v1"
+      }
+    },
+    "name": "Trunks : Youth/Son Goten ST01-058",
+    "type": "Character",
+    "cost": 1
+  },
+  "ST01-059": {
+    "id": "ST01-059",
+    "face": {
+      "front": {
+        "name": "Babidi ST01-059",
+        "type": "Character",
+        "cost": 1,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/ST01-059.webp?v1"
+      }
+    },
+    "name": "Babidi ST01-059",
+    "type": "Character",
+    "cost": 1
+  },
+  "ST01-060": {
+    "id": "ST01-060",
+    "face": {
+      "front": {
+        "name": "Babidi ST01-060",
+        "type": "Character",
+        "cost": 1,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/ST01-060.webp?v1"
+      }
+    },
+    "name": "Babidi ST01-060",
+    "type": "Character",
+    "cost": 1
+  },
+  "ST01-061": {
+    "id": "ST01-061",
+    "face": {
+      "front": {
+        "name": "Pui Pui ST01-061",
+        "type": "Character",
+        "cost": 1,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/ST01-061.webp?v1"
+      }
+    },
+    "name": "Pui Pui ST01-061",
+    "type": "Character",
+    "cost": 1
+  },
+  "ST01-062": {
+    "id": "ST01-062",
+    "face": {
+      "front": {
+        "name": "Bulma ST01-062",
+        "type": "Character",
+        "cost": 1,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/ST01-062.webp?v1"
+      }
+    },
+    "name": "Bulma ST01-062",
+    "type": "Character",
+    "cost": 1
+  },
+  "ST01-063": {
+    "id": "ST01-063",
+    "face": {
+      "front": {
+        "name": "Vegeta ST01-063",
+        "type": "Character",
+        "cost": 2,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/ST01-063.webp?v1"
+      }
+    },
+    "name": "Vegeta ST01-063",
+    "type": "Character",
+    "cost": 2
+  },
+  "ST01-064": {
+    "id": "ST01-064",
+    "face": {
+      "front": {
+        "name": "Vegeta ST01-064",
+        "type": "Character",
+        "cost": 2,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/ST01-064.webp?v1"
+      }
+    },
+    "name": "Vegeta ST01-064",
+    "type": "Character",
+    "cost": 2
+  },
+  "ST01-065": {
+    "id": "ST01-065",
+    "face": {
+      "front": {
+        "name": "Vegeta ST01-065",
+        "type": "Character",
+        "cost": 4,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/ST01-065.webp?v1"
+      }
+    },
+    "name": "Vegeta ST01-065",
+    "type": "Character",
+    "cost": 4
+  },
+  "ST01-066": {
+    "id": "ST01-066",
+    "face": {
+      "front": {
+        "name": "Vegeta ST01-066",
+        "type": "Character",
+        "cost": 7,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/ST01-066.webp?v1"
+      }
+    },
+    "name": "Vegeta ST01-066",
+    "type": "Character",
+    "cost": 7
+  },
+  "ST01-067": {
+    "id": "ST01-067",
+    "face": {
+      "front": {
+        "name": "Yakon ST01-067",
+        "type": "Character",
+        "cost": 4,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/ST01-067.webp?v1"
+      }
+    },
+    "name": "Yakon ST01-067",
+    "type": "Character",
+    "cost": 4
+  },
+  "ST01-068": {
+    "id": "ST01-068",
+    "face": {
+      "front": {
+        "name": "Prince of Destruction ST01-068",
+        "type": "Extra",
+        "cost": 1,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/ST01-068.webp?v1"
+      }
+    },
+    "name": "Prince of Destruction ST01-068",
+    "type": "Extra",
+    "cost": 1
+  },
+  "ST01-069": {
+    "id": "ST01-069",
+    "face": {
+      "front": {
+        "name": "Wicked Soul Discovered ST01-069",
+        "type": "Extra",
+        "cost": 4,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/ST01-069.webp?v1"
+      }
+    },
+    "name": "Wicked Soul Discovered ST01-069",
+    "type": "Extra",
+    "cost": 4
+  },
+  "ST01-070": {
+    "id": "ST01-070",
+    "face": {
+      "front": {
+        "name": "Vegito ST01-070",
+        "type": "Character",
+        "cost": 6,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/ST01-070.webp?v1"
+      }
+    },
+    "name": "Vegito ST01-070",
+    "type": "Character",
+    "cost": 6
+  },
+  "ST01-071": {
+    "id": "ST01-071",
+    "face": {
+      "front": {
+        "name": "Vegeta ST01-071",
+        "type": "Character",
+        "cost": 4,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/ST01-071.webp?v1"
+      }
+    },
+    "name": "Vegeta ST01-071",
+    "type": "Character",
+    "cost": 4
   }
 }
