@@ -17170,5 +17170,1757 @@
     "name": "Vegeta ST01-071",
     "type": "Character",
     "cost": 4
+  },
+  "FB11-001": {
+    "id": "FB11-001",
+    "face": {
+      "front": {
+        "name": "Son Goku FB11-001",
+        "type": "Leader",
+        "cost": 0,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB11-001_f.webp"
+      },
+      "back": {
+        "name": "Son Goku FB11-001",
+        "type": "Leader",
+        "cost": 0,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB11-001_b.webp"
+      }
+    },
+    "name": "Son Goku FB11-001",
+    "type": "Leader",
+    "cost": 0
+  },
+  "FB11-002": {
+    "id": "FB11-002",
+    "face": {
+      "front": {
+        "name": "Great Saiyaman FB11-002",
+        "type": "Character",
+        "cost": 3,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB11-002.webp?v1"
+      }
+    },
+    "name": "Great Saiyaman FB11-002",
+    "type": "Character",
+    "cost": 3
+  },
+  "FB11-003": {
+    "id": "FB11-003",
+    "face": {
+      "front": {
+        "name": "Great Saiyaman 2 FB11-003",
+        "type": "Character",
+        "cost": 1,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB11-003.webp?v1"
+      }
+    },
+    "name": "Great Saiyaman 2 FB11-003",
+    "type": "Character",
+    "cost": 1
+  },
+  "FB11-004": {
+    "id": "FB11-004",
+    "face": {
+      "front": {
+        "name": "Great Saiyaman 2 FB11-004",
+        "type": "Character",
+        "cost": 7,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB11-004.webp?v1"
+      }
+    },
+    "name": "Great Saiyaman 2 FB11-004",
+    "type": "Character",
+    "cost": 7
+  },
+  "FB11-005": {
+    "id": "FB11-005",
+    "face": {
+      "front": {
+        "name": "Gogeta : BR FB11-005",
+        "type": "Character",
+        "cost": 5,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB11-005.webp?v1"
+      }
+    },
+    "name": "Gogeta : BR FB11-005",
+    "type": "Character",
+    "cost": 5
+  },
+  "FB11-006": {
+    "id": "FB11-006",
+    "face": {
+      "front": {
+        "name": "Gotenks FB11-006",
+        "type": "Character",
+        "cost": 4,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB11-006.webp?v1"
+      }
+    },
+    "name": "Gotenks FB11-006",
+    "type": "Character",
+    "cost": 4
+  },
+  "FB11-007": {
+    "id": "FB11-007",
+    "face": {
+      "front": {
+        "name": "Son Goku FB11-007",
+        "type": "Character",
+        "cost": 1,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB11-007.webp?v1"
+      }
+    },
+    "name": "Son Goku FB11-007",
+    "type": "Character",
+    "cost": 1
+  },
+  "FB11-008": {
+    "id": "FB11-008",
+    "face": {
+      "front": {
+        "name": "Son Goku FB11-008",
+        "type": "Character",
+        "cost": 1,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB11-008.webp?v1"
+      }
+    },
+    "name": "Son Goku FB11-008",
+    "type": "Character",
+    "cost": 1
+  },
+  "FB11-009": {
+    "id": "FB11-009",
+    "face": {
+      "front": {
+        "name": "Son Goku FB11-009",
+        "type": "Character",
+        "cost": 1,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB11-009.webp?v1"
+      }
+    },
+    "name": "Son Goku FB11-009",
+    "type": "Character",
+    "cost": 1
+  },
+  "FB11-010": {
+    "id": "FB11-010",
+    "face": {
+      "front": {
+        "name": "Son Goku FB11-010",
+        "type": "Character",
+        "cost": 2,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB11-010.webp?v1"
+      }
+    },
+    "name": "Son Goku FB11-010",
+    "type": "Character",
+    "cost": 2
+  },
+  "FB11-011": {
+    "id": "FB11-011",
+    "face": {
+      "front": {
+        "name": "Son Goku FB11-011",
+        "type": "Character",
+        "cost": 4,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB11-011.webp?v1"
+      }
+    },
+    "name": "Son Goku FB11-011",
+    "type": "Character",
+    "cost": 4
+  },
+  "FB11-012": {
+    "id": "FB11-012",
+    "face": {
+      "front": {
+        "name": "Son Goku : Br FB11-012",
+        "type": "Character",
+        "cost": 2,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB11-012.webp?v1"
+      }
+    },
+    "name": "Son Goku : Br FB11-012",
+    "type": "Character",
+    "cost": 2
+  },
+  "FB11-013": {
+    "id": "FB11-013",
+    "face": {
+      "front": {
+        "name": "Son Goten FB11-013",
+        "type": "Character",
+        "cost": 1,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB11-013.webp?v1"
+      }
+    },
+    "name": "Son Goten FB11-013",
+    "type": "Character",
+    "cost": 1
+  },
+  "FB11-014": {
+    "id": "FB11-014",
+    "face": {
+      "front": {
+        "name": "Son Goten FB11-014",
+        "type": "Character",
+        "cost": 3,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB11-014.webp?v1"
+      }
+    },
+    "name": "Son Goten FB11-014",
+    "type": "Character",
+    "cost": 3
+  },
+  "FB11-015": {
+    "id": "FB11-015",
+    "face": {
+      "front": {
+        "name": "Son Gohan : Adolescence FB11-015",
+        "type": "Character",
+        "cost": 1,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB11-015.webp?v1"
+      }
+    },
+    "name": "Son Gohan : Adolescence FB11-015",
+    "type": "Character",
+    "cost": 1
+  },
+  "FB11-016": {
+    "id": "FB11-016",
+    "face": {
+      "front": {
+        "name": "Son Gohan : Adolescence FB11-016",
+        "type": "Character",
+        "cost": 5,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB11-016.webp?v1"
+      }
+    },
+    "name": "Son Gohan : Adolescence FB11-016",
+    "type": "Character",
+    "cost": 5
+  },
+  "FB11-017": {
+    "id": "FB11-017",
+    "face": {
+      "front": {
+        "name": "Trunks : Youth FB11-017",
+        "type": "Character",
+        "cost": 1,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB11-017.webp?v1"
+      }
+    },
+    "name": "Trunks : Youth FB11-017",
+    "type": "Character",
+    "cost": 1
+  },
+  "FB11-018": {
+    "id": "FB11-018",
+    "face": {
+      "front": {
+        "name": "Trunks : Youth FB11-018",
+        "type": "Character",
+        "cost": 2,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB11-018.webp?v1"
+      }
+    },
+    "name": "Trunks : Youth FB11-018",
+    "type": "Character",
+    "cost": 2
+  },
+  "FB11-019": {
+    "id": "FB11-019",
+    "face": {
+      "front": {
+        "name": "Videl FB11-019",
+        "type": "Character",
+        "cost": 1,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB11-019.webp?v1"
+      }
+    },
+    "name": "Videl FB11-019",
+    "type": "Character",
+    "cost": 1
+  },
+  "FB11-020": {
+    "id": "FB11-020",
+    "face": {
+      "front": {
+        "name": "Bulma FB11-020",
+        "type": "Character",
+        "cost": 1,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB11-020.webp?v1"
+      }
+    },
+    "name": "Bulma FB11-020",
+    "type": "Character",
+    "cost": 1
+  },
+  "FB11-021": {
+    "id": "FB11-021",
+    "face": {
+      "front": {
+        "name": "Vegeta FB11-021",
+        "type": "Character",
+        "cost": 1,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB11-021.webp?v1"
+      }
+    },
+    "name": "Vegeta FB11-021",
+    "type": "Character",
+    "cost": 1
+  },
+  "FB11-022": {
+    "id": "FB11-022",
+    "face": {
+      "front": {
+        "name": "Vegeta FB11-022",
+        "type": "Character",
+        "cost": 3,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB11-022.webp?v1"
+      }
+    },
+    "name": "Vegeta FB11-022",
+    "type": "Character",
+    "cost": 3
+  },
+  "FB11-023": {
+    "id": "FB11-023",
+    "face": {
+      "front": {
+        "name": "Vegeta : BR FB11-023",
+        "type": "Character",
+        "cost": 2,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB11-023.webp?v1"
+      }
+    },
+    "name": "Vegeta : BR FB11-023",
+    "type": "Character",
+    "cost": 2
+  },
+  "FB11-024": {
+    "id": "FB11-024",
+    "face": {
+      "front": {
+        "name": "Entrusted Sword",
+        "type": "Extra",
+        "cost": 1,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB11-024.webp?v1"
+      }
+    },
+    "name": "Entrusted Sword",
+    "type": "Extra",
+    "cost": 1
+  },
+  "FB11-025": {
+    "id": "FB11-025",
+    "face": {
+      "front": {
+        "name": "Trunks : Future/Son Gohan : Future FB11-025",
+        "type": "Leader",
+        "cost": 0,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB11-025_f.webp"
+      },
+      "back": {
+        "name": "Trunks : Future FB11-025",
+        "type": "Leader",
+        "cost": 0,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB11-025_b.webp"
+      }
+    },
+    "name": "Trunks : Future/Son Gohan : Future FB11-025",
+    "type": "Leader",
+    "cost": 0
+  },
+  "FB11-026": {
+    "id": "FB11-026",
+    "face": {
+      "front": {
+        "name": "Android 17 FB11-026",
+        "type": "Character",
+        "cost": 2,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB11-026.webp?v1"
+      }
+    },
+    "name": "Android 17 FB11-026",
+    "type": "Character",
+    "cost": 2
+  },
+  "FB11-027": {
+    "id": "FB11-027",
+    "face": {
+      "front": {
+        "name": "Android 18 FB11-027",
+        "type": "Character",
+        "cost": 1,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB11-027.webp?v1"
+      }
+    },
+    "name": "Android 18 FB11-027",
+    "type": "Character",
+    "cost": 1
+  },
+  "FB11-028": {
+    "id": "FB11-028",
+    "face": {
+      "front": {
+        "name": "Son Goku FB11-028",
+        "type": "Character",
+        "cost": 2,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB11-028.webp?v1"
+      }
+    },
+    "name": "Son Goku FB11-028",
+    "type": "Character",
+    "cost": 2
+  },
+  "FB11-029": {
+    "id": "FB11-029",
+    "face": {
+      "front": {
+        "name": "Son Goku FB11-029",
+        "type": "Character",
+        "cost": 3,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB11-029.webp?v1"
+      }
+    },
+    "name": "Son Goku FB11-029",
+    "type": "Character",
+    "cost": 3
+  },
+  "FB11-030": {
+    "id": "FB11-030",
+    "face": {
+      "front": {
+        "name": "Son Gohan : Future FB11-030",
+        "type": "Character",
+        "cost": 2,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB11-030.webp?v1"
+      }
+    },
+    "name": "Son Gohan : Future FB11-030",
+    "type": "Character",
+    "cost": 2
+  },
+  "FB11-031": {
+    "id": "FB11-031",
+    "face": {
+      "front": {
+        "name": "Son Gohan : Future FB11-031",
+        "type": "Character",
+        "cost": 7,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB11-031.webp?v1"
+      }
+    },
+    "name": "Son Gohan : Future FB11-031",
+    "type": "Character",
+    "cost": 7
+  },
+  "FB11-032": {
+    "id": "FB11-032",
+    "face": {
+      "front": {
+        "name": "Son Gohan : Future FB11-032",
+        "type": "Character",
+        "cost": 3,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB11-032.webp?v1"
+      }
+    },
+    "name": "Son Gohan : Future FB11-032",
+    "type": "Character",
+    "cost": 3
+  },
+  "FB11-033": {
+    "id": "FB11-033",
+    "face": {
+      "front": {
+        "name": "Son Gohan : Future FB11-033",
+        "type": "Character",
+        "cost": 3,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB11-033.webp?v1"
+      }
+    },
+    "name": "Son Gohan : Future FB11-033",
+    "type": "Character",
+    "cost": 3
+  },
+  "FB11-034": {
+    "id": "FB11-034",
+    "face": {
+      "front": {
+        "name": "Trunks : Future FB11-034",
+        "type": "Character",
+        "cost": 1,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB11-034.webp?v1"
+      }
+    },
+    "name": "Trunks : Future FB11-034",
+    "type": "Character",
+    "cost": 1
+  },
+  "FB11-035": {
+    "id": "FB11-035",
+    "face": {
+      "front": {
+        "name": "Trunks : Future FB11-035",
+        "type": "Character",
+        "cost": 2,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB11-035.webp?v1"
+      }
+    },
+    "name": "Trunks : Future FB11-035",
+    "type": "Character",
+    "cost": 2
+  },
+  "FB11-036": {
+    "id": "FB11-036",
+    "face": {
+      "front": {
+        "name": "Trunks : Future FB11-036",
+        "type": "Character",
+        "cost": 4,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB11-036.webp?v1"
+      }
+    },
+    "name": "Trunks : Future FB11-036",
+    "type": "Character",
+    "cost": 4
+  },
+  "FB11-037": {
+    "id": "FB11-037",
+    "face": {
+      "front": {
+        "name": "Trunks : Furture FB11-037",
+        "type": "Character",
+        "cost": 5,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB11-037.webp?v1"
+      }
+    },
+    "name": "Trunks : Furture FB11-037",
+    "type": "Character",
+    "cost": 5
+  },
+  "FB11-038": {
+    "id": "FB11-038",
+    "face": {
+      "front": {
+        "name": "Haru/Maki FB11-038",
+        "type": "Character",
+        "cost": 1,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB11-038.webp?v1"
+      }
+    },
+    "name": "Haru/Maki FB11-038",
+    "type": "Character",
+    "cost": 1
+  },
+  "FB11-039": {
+    "id": "FB11-039",
+    "face": {
+      "front": {
+        "name": "Frieza FB11-039",
+        "type": "Character",
+        "cost": 1,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB11-039.webp?v1"
+      }
+    },
+    "name": "Frieza FB11-039",
+    "type": "Character",
+    "cost": 1
+  },
+  "FB11-040": {
+    "id": "FB11-040",
+    "face": {
+      "front": {
+        "name": "Bulma : Future FB11-040",
+        "type": "Character",
+        "cost": 1,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB11-040.webp?v1"
+      }
+    },
+    "name": "Bulma : Future FB11-040",
+    "type": "Character",
+    "cost": 1
+  },
+  "FB11-041": {
+    "id": "FB11-041",
+    "face": {
+      "front": {
+        "name": "Bulma : Future FB11-041",
+        "type": "Character",
+        "cost": 1,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB11-041.webp?v1"
+      }
+    },
+    "name": "Bulma : Future FB11-041",
+    "type": "Character",
+    "cost": 1
+  },
+  "FB11-042": {
+    "id": "FB11-042",
+    "face": {
+      "front": {
+        "name": "Vegeta FB11-042",
+        "type": "Character",
+        "cost": 1,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB11-042.webp?v1"
+      }
+    },
+    "name": "Vegeta FB11-042",
+    "type": "Character",
+    "cost": 1
+  },
+  "FB11-043": {
+    "id": "FB11-043",
+    "face": {
+      "front": {
+        "name": "Vegeta FB11-043",
+        "type": "Character",
+        "cost": 2,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB11-043.webp?v1"
+      }
+    },
+    "name": "Vegeta FB11-043",
+    "type": "Character",
+    "cost": 2
+  },
+  "FB11-044": {
+    "id": "FB11-044",
+    "face": {
+      "front": {
+        "name": "Mai : Future FB11-044",
+        "type": "Character",
+        "cost": 1,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB11-044.webp?v1"
+      }
+    },
+    "name": "Mai : Future FB11-044",
+    "type": "Character",
+    "cost": 1
+  },
+  "FB11-045": {
+    "id": "FB11-045",
+    "face": {
+      "front": {
+        "name": "Mai : Future FB11-045",
+        "type": "Character",
+        "cost": 2,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB11-045.webp?v1"
+      }
+    },
+    "name": "Mai : Future FB11-045",
+    "type": "Character",
+    "cost": 2
+  },
+  "FB11-046": {
+    "id": "FB11-046",
+    "face": {
+      "front": {
+        "name": "Mai : Future FB11-046",
+        "type": "Character",
+        "cost": 1,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB11-046.webp?v1"
+      }
+    },
+    "name": "Mai : Future FB11-046",
+    "type": "Character",
+    "cost": 1
+  },
+  "FB11-047": {
+    "id": "FB11-047",
+    "face": {
+      "front": {
+        "name": "Yajirobe : Future FB11-047",
+        "type": "Character",
+        "cost": 2,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB11-047.webp?v1"
+      }
+    },
+    "name": "Yajirobe : Future FB11-047",
+    "type": "Character",
+    "cost": 2
+  },
+  "FB11-048": {
+    "id": "FB11-048",
+    "face": {
+      "front": {
+        "name": "Desperate Strike",
+        "type": "Extra",
+        "cost": 1,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB11-048.webp?v1"
+      }
+    },
+    "name": "Desperate Strike",
+    "type": "Extra",
+    "cost": 1
+  },
+  "FB11-049": {
+    "id": "FB11-049",
+    "face": {
+      "front": {
+        "name": "Goku Black FB11-049",
+        "type": "Leader",
+        "cost": 0,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB11-049_f.webp"
+      },
+      "back": {
+        "name": "Goku Black FB11-049",
+        "type": "Leader",
+        "cost": 0,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB11-049_b.webp"
+      }
+    },
+    "name": "Goku Black FB11-049",
+    "type": "Leader",
+    "cost": 0
+  },
+  "FB11-050": {
+    "id": "FB11-050",
+    "face": {
+      "front": {
+        "name": "Whis FB11-050",
+        "type": "Character",
+        "cost": 3,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB11-050.webp?v1"
+      }
+    },
+    "name": "Whis FB11-050",
+    "type": "Character",
+    "cost": 3
+  },
+  "FB11-051": {
+    "id": "FB11-051",
+    "face": {
+      "front": {
+        "name": "Goku Black FB11-051",
+        "type": "Character",
+        "cost": 1,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB11-051.webp?v1"
+      }
+    },
+    "name": "Goku Black FB11-051",
+    "type": "Character",
+    "cost": 1
+  },
+  "FB11-052": {
+    "id": "FB11-052",
+    "face": {
+      "front": {
+        "name": "Goku Black FB11-052",
+        "type": "Character",
+        "cost": 1,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB11-052.webp?v1"
+      }
+    },
+    "name": "Goku Black FB11-052",
+    "type": "Character",
+    "cost": 1
+  },
+  "FB11-053": {
+    "id": "FB11-053",
+    "face": {
+      "front": {
+        "name": "Goku Black FB11-053",
+        "type": "Character",
+        "cost": 3,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB11-053.webp?v1"
+      }
+    },
+    "name": "Goku Black FB11-053",
+    "type": "Character",
+    "cost": 3
+  },
+  "FB11-054": {
+    "id": "FB11-054",
+    "face": {
+      "front": {
+        "name": "Goku Black FB11-054",
+        "type": "Character",
+        "cost": 2,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB11-054.webp?v1"
+      }
+    },
+    "name": "Goku Black FB11-054",
+    "type": "Character",
+    "cost": 2
+  },
+  "FB11-055": {
+    "id": "FB11-055",
+    "face": {
+      "front": {
+        "name": "Goku Black FB11-055",
+        "type": "Character",
+        "cost": 3,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB11-055.webp?v1"
+      }
+    },
+    "name": "Goku Black FB11-055",
+    "type": "Character",
+    "cost": 3
+  },
+  "FB11-056": {
+    "id": "FB11-056",
+    "face": {
+      "front": {
+        "name": "Goku Black FB11-056",
+        "type": "Character",
+        "cost": 3,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB11-056.webp?v1"
+      }
+    },
+    "name": "Goku Black FB11-056",
+    "type": "Character",
+    "cost": 3
+  },
+  "FB11-057": {
+    "id": "FB11-057",
+    "face": {
+      "front": {
+        "name": "Goku Black FB11-057",
+        "type": "Character",
+        "cost": 4,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB11-057.webp?v1"
+      }
+    },
+    "name": "Goku Black FB11-057",
+    "type": "Character",
+    "cost": 4
+  },
+  "FB11-058": {
+    "id": "FB11-058",
+    "face": {
+      "front": {
+        "name": "Goku Black FB11-058",
+        "type": "Character",
+        "cost": 7,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB11-058.webp?v1"
+      }
+    },
+    "name": "Goku Black FB11-058",
+    "type": "Character",
+    "cost": 7
+  },
+  "FB11-059": {
+    "id": "FB11-059",
+    "face": {
+      "front": {
+        "name": "Gowasu FB11-059",
+        "type": "Character",
+        "cost": 1,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB11-059.webp?v1"
+      }
+    },
+    "name": "Gowasu FB11-059",
+    "type": "Character",
+    "cost": 1
+  },
+  "FB11-060": {
+    "id": "FB11-060",
+    "face": {
+      "front": {
+        "name": "Gowasu FB11-060",
+        "type": "Character",
+        "cost": 1,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB11-060.webp?v1"
+      }
+    },
+    "name": "Gowasu FB11-060",
+    "type": "Character",
+    "cost": 1
+  },
+  "FB11-061": {
+    "id": "FB11-061",
+    "face": {
+      "front": {
+        "name": "Zamasu FB11-061",
+        "type": "Character",
+        "cost": 1,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB11-061.webp?v1"
+      }
+    },
+    "name": "Zamasu FB11-061",
+    "type": "Character",
+    "cost": 1
+  },
+  "FB11-062": {
+    "id": "FB11-062",
+    "face": {
+      "front": {
+        "name": "Zamasu FB11-062",
+        "type": "Character",
+        "cost": 1,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB11-062.webp?v1"
+      }
+    },
+    "name": "Zamasu FB11-062",
+    "type": "Character",
+    "cost": 1
+  },
+  "FB11-063": {
+    "id": "FB11-063",
+    "face": {
+      "front": {
+        "name": "Zamasu FB11-063",
+        "type": "Character",
+        "cost": 1,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB11-063.webp?v1"
+      }
+    },
+    "name": "Zamasu FB11-063",
+    "type": "Character",
+    "cost": 1
+  },
+  "FB11-064": {
+    "id": "FB11-064",
+    "face": {
+      "front": {
+        "name": "Cell FB11-064",
+        "type": "Character",
+        "cost": 3,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB11-064.webp?v1"
+      }
+    },
+    "name": "Cell FB11-064",
+    "type": "Character",
+    "cost": 3
+  },
+  "FB11-065": {
+    "id": "FB11-065",
+    "face": {
+      "front": {
+        "name": "Zen-Oh FB11-065",
+        "type": "Character",
+        "cost": 2,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB11-065.webp?v1"
+      }
+    },
+    "name": "Zen-Oh FB11-065",
+    "type": "Character",
+    "cost": 2
+  },
+  "FB11-066": {
+    "id": "FB11-066",
+    "face": {
+      "front": {
+        "name": "Son Goku FB11-066",
+        "type": "Character",
+        "cost": 1,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB11-066.webp?v1"
+      }
+    },
+    "name": "Son Goku FB11-066",
+    "type": "Character",
+    "cost": 1
+  },
+  "FB11-067": {
+    "id": "FB11-067",
+    "face": {
+      "front": {
+        "name": "Son Gohan : Adolescence FB11-067",
+        "type": "Character",
+        "cost": 3,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB11-067.webp?v1"
+      }
+    },
+    "name": "Son Gohan : Adolescence FB11-067",
+    "type": "Character",
+    "cost": 3
+  },
+  "FB11-068": {
+    "id": "FB11-068",
+    "face": {
+      "front": {
+        "name": "Son Gohan Youth/Piccolo FB11-068",
+        "type": "Character",
+        "cost": 3,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB11-068.webp?v1"
+      }
+    },
+    "name": "Son Gohan Youth/Piccolo FB11-068",
+    "type": "Character",
+    "cost": 3
+  },
+  "FB11-069": {
+    "id": "FB11-069",
+    "face": {
+      "front": {
+        "name": "Piccolo FB11-069",
+        "type": "Character",
+        "cost": 5,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB11-069.webp?v1"
+      }
+    },
+    "name": "Piccolo FB11-069",
+    "type": "Character",
+    "cost": 5
+  },
+  "FB11-070": {
+    "id": "FB11-070",
+    "face": {
+      "front": {
+        "name": "Beerus FB11-070",
+        "type": "Character",
+        "cost": 4,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB11-070.webp?v1"
+      }
+    },
+    "name": "Beerus FB11-070",
+    "type": "Character",
+    "cost": 4
+  },
+  "FB11-071": {
+    "id": "FB11-071",
+    "face": {
+      "front": {
+        "name": "Beautiful Calamity FB11-071",
+        "type": "Extra",
+        "cost": 1,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB11-071.webp?v1"
+      }
+    },
+    "name": "Beautiful Calamity FB11-071",
+    "type": "Extra",
+    "cost": 1
+  },
+  "FB11-072": {
+    "id": "FB11-072",
+    "face": {
+      "front": {
+        "name": "The Zero Mortal Project",
+        "type": "Extra",
+        "cost": 2,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB11-072.webp?v1"
+      }
+    },
+    "name": "The Zero Mortal Project",
+    "type": "Extra",
+    "cost": 2
+  },
+  "FB11-073": {
+    "id": "FB11-073",
+    "face": {
+      "front": {
+        "name": "Shallot/Giblet FB11-073",
+        "type": "Leader",
+        "cost": 0,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB11-073_f.webp"
+      },
+      "back": {
+        "name": "Shallot/Giblet FB11-073",
+        "type": "Leader",
+        "cost": 0,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB11-073_b.webp"
+      }
+    },
+    "name": "Shallot/Giblet FB11-073",
+    "type": "Leader",
+    "cost": 0
+  },
+  "FB11-074": {
+    "id": "FB11-074",
+    "face": {
+      "front": {
+        "name": "Whis FB11-074",
+        "type": "Character",
+        "cost": 1,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB11-074.webp?v1"
+      }
+    },
+    "name": "Whis FB11-074",
+    "type": "Character",
+    "cost": 1
+  },
+  "FB11-075": {
+    "id": "FB11-075",
+    "face": {
+      "front": {
+        "name": "Cabba FB11-075",
+        "type": "Character",
+        "cost": 1,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB11-075.webp?v1"
+      }
+    },
+    "name": "Cabba FB11-075",
+    "type": "Character",
+    "cost": 1
+  },
+  "FB11-076": {
+    "id": "FB11-076",
+    "face": {
+      "front": {
+        "name": "Gokua FB11-076",
+        "type": "Character",
+        "cost": 2,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB11-076.webp?v1"
+      }
+    },
+    "name": "Gokua FB11-076",
+    "type": "Character",
+    "cost": 2
+  },
+  "FB11-077": {
+    "id": "FB11-077",
+    "face": {
+      "front": {
+        "name": "Goku Black FB11-077",
+        "type": "Character",
+        "cost": 2,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB11-077.webp?v1"
+      }
+    },
+    "name": "Goku Black FB11-077",
+    "type": "Character",
+    "cost": 2
+  },
+  "FB11-078": {
+    "id": "FB11-078",
+    "face": {
+      "front": {
+        "name": "Zahha FB11-078",
+        "type": "Character",
+        "cost": 1,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB11-078.webp?v1"
+      }
+    },
+    "name": "Zahha FB11-078",
+    "type": "Character",
+    "cost": 1
+  },
+  "FB11-079": {
+    "id": "FB11-079",
+    "face": {
+      "front": {
+        "name": "Zahha FB11-079",
+        "type": "Character",
+        "cost": 5,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB11-079.webp?v1"
+      }
+    },
+    "name": "Zahha FB11-079",
+    "type": "Character",
+    "cost": 5
+  },
+  "FB11-080": {
+    "id": "FB11-080",
+    "face": {
+      "front": {
+        "name": "Zangya FB11-080",
+        "type": "Character",
+        "cost": 2,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB11-080.webp?v1"
+      }
+    },
+    "name": "Zangya FB11-080",
+    "type": "Character",
+    "cost": 2
+  },
+  "FB11-081": {
+    "id": "FB11-081",
+    "face": {
+      "front": {
+        "name": "Giblet FB11-081",
+        "type": "Character",
+        "cost": 2,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB11-081.webp?v1"
+      }
+    },
+    "name": "Giblet FB11-081",
+    "type": "Character",
+    "cost": 2
+  },
+  "FB11-082": {
+    "id": "FB11-082",
+    "face": {
+      "front": {
+        "name": "Giblet FB11-082",
+        "type": "Character",
+        "cost": 2,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB11-082.webp?v1"
+      }
+    },
+    "name": "Giblet FB11-082",
+    "type": "Character",
+    "cost": 2
+  },
+  "FB11-083": {
+    "id": "FB11-083",
+    "face": {
+      "front": {
+        "name": "Giblet FB11-083",
+        "type": "Character",
+        "cost": 2,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB11-083.webp?v1"
+      }
+    },
+    "name": "Giblet FB11-083",
+    "type": "Character",
+    "cost": 2
+  },
+  "FB11-084": {
+    "id": "FB11-084",
+    "face": {
+      "front": {
+        "name": "Giblet FB11-084",
+        "type": "Character",
+        "cost": 5,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB11-084.webp?v1"
+      }
+    },
+    "name": "Giblet FB11-084",
+    "type": "Character",
+    "cost": 5
+  },
+  "FB11-085": {
+    "id": "FB11-085",
+    "face": {
+      "front": {
+        "name": "Shallot FB11-085",
+        "type": "Character",
+        "cost": 2,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB11-085.webp?v1"
+      }
+    },
+    "name": "Shallot FB11-085",
+    "type": "Character",
+    "cost": 2
+  },
+  "FB11-086": {
+    "id": "FB11-086",
+    "face": {
+      "front": {
+        "name": "Shallot FB11-086",
+        "type": "Character",
+        "cost": 2,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB11-086.webp?v1"
+      }
+    },
+    "name": "Shallot FB11-086",
+    "type": "Character",
+    "cost": 2
+  },
+  "FB11-087": {
+    "id": "FB11-087",
+    "face": {
+      "front": {
+        "name": "Shallot FB11-087",
+        "type": "Character",
+        "cost": 2,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB11-087.webp?v1"
+      }
+    },
+    "name": "Shallot FB11-087",
+    "type": "Character",
+    "cost": 2
+  },
+  "FB11-088": {
+    "id": "FB11-088",
+    "face": {
+      "front": {
+        "name": "Shallot FB11-088",
+        "type": "Character",
+        "cost": 5,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB11-088.webp?v1"
+      }
+    },
+    "name": "Shallot FB11-088",
+    "type": "Character",
+    "cost": 5
+  },
+  "FB11-089": {
+    "id": "FB11-089",
+    "face": {
+      "front": {
+        "name": "Son Goku FB11-089",
+        "type": "Character",
+        "cost": 2,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB11-089.webp?v1"
+      }
+    },
+    "name": "Son Goku FB11-089",
+    "type": "Character",
+    "cost": 2
+  },
+  "FB11-090": {
+    "id": "FB11-090",
+    "face": {
+      "front": {
+        "name": "Son Goku FB11-090",
+        "type": "Character",
+        "cost": 5,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB11-090.webp?v1"
+      }
+    },
+    "name": "Son Goku FB11-090",
+    "type": "Character",
+    "cost": 5
+  },
+  "FB11-091": {
+    "id": "FB11-091",
+    "face": {
+      "front": {
+        "name": "Son Gohan : Adolescence FB11-091",
+        "type": "Character",
+        "cost": 2,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB11-091.webp?v1"
+      }
+    },
+    "name": "Son Gohan : Adolescence FB11-091",
+    "type": "Character",
+    "cost": 2
+  },
+  "FB11-092": {
+    "id": "FB11-092",
+    "face": {
+      "front": {
+        "name": "Bido FB11-092",
+        "type": "Character",
+        "cost": 2,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB11-092.webp?v1"
+      }
+    },
+    "name": "Bido FB11-092",
+    "type": "Character",
+    "cost": 2
+  },
+  "FB11-093": {
+    "id": "FB11-093",
+    "face": {
+      "front": {
+        "name": "Beerus FB11-093",
+        "type": "Character",
+        "cost": 7,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB11-093.webp?v1"
+      }
+    },
+    "name": "Beerus FB11-093",
+    "type": "Character",
+    "cost": 7
+  },
+  "FB11-094": {
+    "id": "FB11-094",
+    "face": {
+      "front": {
+        "name": "Bulma FB11-094",
+        "type": "Character",
+        "cost": 1,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB11-094.webp?v1"
+      }
+    },
+    "name": "Bulma FB11-094",
+    "type": "Character",
+    "cost": 1
+  },
+  "FB11-095": {
+    "id": "FB11-095",
+    "face": {
+      "front": {
+        "name": "Vegeta FB11-095",
+        "type": "Character",
+        "cost": 2,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB11-095.webp?v1"
+      }
+    },
+    "name": "Vegeta FB11-095",
+    "type": "Character",
+    "cost": 2
+  },
+  "FB11-096": {
+    "id": "FB11-096",
+    "face": {
+      "front": {
+        "name": "Omnipotence Crystallized",
+        "type": "Extra",
+        "cost": 2,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB11-096.webp?v1"
+      }
+    },
+    "name": "Omnipotence Crystallized",
+    "type": "Extra",
+    "cost": 2
+  },
+  "FB11-097": {
+    "id": "FB11-097",
+    "face": {
+      "front": {
+        "name": "Bardock FB11-097",
+        "type": "Leader",
+        "cost": 0,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB11-097_f.webp"
+      },
+      "back": {
+        "name": "Bardock FB11-097",
+        "type": "Leader",
+        "cost": 0,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB11-097_b.webp"
+      }
+    },
+    "name": "Bardock FB11-097",
+    "type": "Leader",
+    "cost": 0
+  },
+  "FB11-098": {
+    "id": "FB11-098",
+    "face": {
+      "front": {
+        "name": "Ipana FB11-098",
+        "type": "Character",
+        "cost": 1,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB11-098.webp?v1"
+      }
+    },
+    "name": "Ipana FB11-098",
+    "type": "Character",
+    "cost": 1
+  },
+  "FB11-099": {
+    "id": "FB11-099",
+    "face": {
+      "front": {
+        "name": "Fasha FB11-099",
+        "type": "Character",
+        "cost": 2,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB11-099.webp?v1"
+      }
+    },
+    "name": "Fasha FB11-099",
+    "type": "Character",
+    "cost": 2
+  },
+  "FB11-100": {
+    "id": "FB11-100",
+    "face": {
+      "front": {
+        "name": "Fasha (Great Ape) FB11-100",
+        "type": "Character",
+        "cost": 3,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB11-100.webp?v1"
+      }
+    },
+    "name": "Fasha (Great Ape) FB11-100",
+    "type": "Character",
+    "cost": 3
+  },
+  "FB11-101": {
+    "id": "FB11-101",
+    "face": {
+      "front": {
+        "name": "Cell FB11-101",
+        "type": "Character",
+        "cost": 4,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB11-101.webp?v1"
+      }
+    },
+    "name": "Cell FB11-101",
+    "type": "Character",
+    "cost": 4
+  },
+  "FB11-102": {
+    "id": "FB11-102",
+    "face": {
+      "front": {
+        "name": "Cell FB11-102",
+        "type": "Character",
+        "cost": 6,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB11-102.webp?v1"
+      }
+    },
+    "name": "Cell FB11-102",
+    "type": "Character",
+    "cost": 6
+  },
+  "FB11-103": {
+    "id": "FB11-103",
+    "face": {
+      "front": {
+        "name": "Cell FB11-103",
+        "type": "Character",
+        "cost": 7,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB11-103.webp?v1"
+      }
+    },
+    "name": "Cell FB11-103",
+    "type": "Character",
+    "cost": 7
+  },
+  "FB11-104": {
+    "id": "FB11-104",
+    "face": {
+      "front": {
+        "name": "Son Goku FB11-104",
+        "type": "Character",
+        "cost": 1,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB11-104.webp?v1"
+      }
+    },
+    "name": "Son Goku FB11-104",
+    "type": "Character",
+    "cost": 1
+  },
+  "FB11-105": {
+    "id": "FB11-105",
+    "face": {
+      "front": {
+        "name": "Son Goku FB11-105",
+        "type": "Character",
+        "cost": 6,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB11-105.webp?v1"
+      }
+    },
+    "name": "Son Goku FB11-105",
+    "type": "Character",
+    "cost": 6
+  },
+  "FB11-106": {
+    "id": "FB11-106",
+    "face": {
+      "front": {
+        "name": "Tora FB11-106",
+        "type": "Character",
+        "cost": 2,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB11-106.webp?v1"
+      }
+    },
+    "name": "Tora FB11-106",
+    "type": "Character",
+    "cost": 2
+  },
+  "FB11-107": {
+    "id": "FB11-107",
+    "face": {
+      "front": {
+        "name": "Tora (great Ape) FB11-107",
+        "type": "Character",
+        "cost": 3,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB11-107.webp?v1"
+      }
+    },
+    "name": "Tora (great Ape) FB11-107",
+    "type": "Character",
+    "cost": 3
+  },
+  "FB11-108": {
+    "id": "FB11-108",
+    "face": {
+      "front": {
+        "name": "Borgos FB11-108",
+        "type": "Character",
+        "cost": 2,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB11-108.webp?v1"
+      }
+    },
+    "name": "Borgos FB11-108",
+    "type": "Character",
+    "cost": 2
+  },
+  "FB11-109": {
+    "id": "FB11-109",
+    "face": {
+      "front": {
+        "name": "Borgos (Great Ape) FB11-109",
+        "type": "Character",
+        "cost": 3,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB11-109.webp?v1"
+      }
+    },
+    "name": "Borgos (Great Ape) FB11-109",
+    "type": "Character",
+    "cost": 3
+  },
+  "FB11-110": {
+    "id": "FB11-110",
+    "face": {
+      "front": {
+        "name": "Bardock FB11-110",
+        "type": "Character",
+        "cost": 1,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB11-110.webp?v1"
+      }
+    },
+    "name": "Bardock FB11-110",
+    "type": "Character",
+    "cost": 1
+  },
+  "FB11-111": {
+    "id": "FB11-111",
+    "face": {
+      "front": {
+        "name": "Bardock FB11-111",
+        "type": "Character",
+        "cost": 2,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB11-111.webp?v1"
+      }
+    },
+    "name": "Bardock FB11-111",
+    "type": "Character",
+    "cost": 2
+  },
+  "FB11-112": {
+    "id": "FB11-112",
+    "face": {
+      "front": {
+        "name": "Bardock FB11-112",
+        "type": "Character",
+        "cost": 3,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB11-112.webp?v1"
+      }
+    },
+    "name": "Bardock FB11-112",
+    "type": "Character",
+    "cost": 3
+  },
+  "FB11-113": {
+    "id": "FB11-113",
+    "face": {
+      "front": {
+        "name": "Bardock (Great Ape) FB11-113",
+        "type": "Character",
+        "cost": 3,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB11-113.webp?v1"
+      }
+    },
+    "name": "Bardock (Great Ape) FB11-113",
+    "type": "Character",
+    "cost": 3
+  },
+  "FB11-114": {
+    "id": "FB11-114",
+    "face": {
+      "front": {
+        "name": "Bardock's Crew FB11-114",
+        "type": "Character",
+        "cost": 2,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB11-114.webp?v1"
+      }
+    },
+    "name": "Bardock's Crew FB11-114",
+    "type": "Character",
+    "cost": 2
+  },
+  "FB11-115": {
+    "id": "FB11-115",
+    "face": {
+      "front": {
+        "name": "Bardock's Crew FB11-115",
+        "type": "Character",
+        "cost": 7,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB11-115.webp?v1"
+      }
+    },
+    "name": "Bardock's Crew FB11-115",
+    "type": "Character",
+    "cost": 7
+  },
+  "FB11-116": {
+    "id": "FB11-116",
+    "face": {
+      "front": {
+        "name": "Shugesh FB11-116",
+        "type": "Character",
+        "cost": 2,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB11-116.webp?v1"
+      }
+    },
+    "name": "Shugesh FB11-116",
+    "type": "Character",
+    "cost": 2
+  },
+  "FB11-117": {
+    "id": "FB11-117",
+    "face": {
+      "front": {
+        "name": "Shugesh (Great Ape) FB11-117",
+        "type": "Character",
+        "cost": 3,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB11-117.webp?v1"
+      }
+    },
+    "name": "Shugesh (Great Ape) FB11-117",
+    "type": "Character",
+    "cost": 3
+  },
+  "FB11-118": {
+    "id": "FB11-118",
+    "face": {
+      "front": {
+        "name": "Solitary Avenger",
+        "type": "Extra",
+        "cost": 4,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB11-118.webp?v1"
+      }
+    },
+    "name": "Solitary Avenger",
+    "type": "Extra",
+    "cost": 4
+  },
+  "FB11-119": {
+    "id": "FB11-119",
+    "face": {
+      "front": {
+        "name": "Bloodstained Vow",
+        "type": "Extra",
+        "cost": 2,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB11-119.webp?v1"
+      }
+    },
+    "name": "Bloodstained Vow",
+    "type": "Extra",
+    "cost": 2
+  },
+  "FB11-120": {
+    "id": "FB11-120",
+    "face": {
+      "front": {
+        "name": "Rebellious Saiyan",
+        "type": "Extra",
+        "cost": 2,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB11-120.webp?v1"
+      }
+    },
+    "name": "Rebellious Saiyan",
+    "type": "Extra",
+    "cost": 2
+  },
+  "FB11-121": {
+    "id": "FB11-121",
+    "face": {
+      "front": {
+        "name": "Son Goku FB11-121",
+        "type": "Character",
+        "cost": 5,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB11-121.webp?v1"
+      }
+    },
+    "name": "Son Goku FB11-121",
+    "type": "Character",
+    "cost": 5
+  },
+  "FB11-122": {
+    "id": "FB11-122",
+    "face": {
+      "front": {
+        "name": "Shallet FB11-122",
+        "type": "Character",
+        "cost": 6,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB11-122.webp?v1"
+      }
+    },
+    "name": "Shallet FB11-122",
+    "type": "Character",
+    "cost": 6
+  },
+  "FB11-123": {
+    "id": "FB11-123",
+    "face": {
+      "front": {
+        "name": "Bardock FB11-123",
+        "type": "Character",
+        "cost": 3,
+        "image": "https://www.dbs-cardgame.com/fw/images/cards/card/en/FB11-123.webp?v1"
+      }
+    },
+    "name": "Bardock FB11-123",
+    "type": "Character",
+    "cost": 3
   }
 }
